@@ -1,0 +1,534 @@
+{
+ "map_id": "event_28990174652c8e12",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 0,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "",
+ "require_id": "",
+ "stamina_cost": 2,
+ "coordinate": "500,-2300",
+ "step_count": 33,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "event_28990174652c8e12",
+   "position": 0,
+   "capture": 20
+  },
+  {
+   "map_id": "event_28990174652c8e12",
+   "position": 1,
+   "capture": 20
+  },
+  {
+   "map_id": "event_28990174652c8e12",
+   "position": 2,
+   "capture": 20
+  },
+  {
+   "map_id": "event_28990174652c8e12",
+   "position": 3,
+   "capture": 20
+  },
+  {
+   "map_id": "event_28990174652c8e12",
+   "position": 4,
+   "capture": 20
+  },
+  {
+   "map_id": "event_28990174652c8e12",
+   "position": 5,
+   "capture": 20
+  },
+  {
+   "map_id": "event_28990174652c8e12",
+   "position": 6,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "sayonarahatsukoi",
+    "lostcivilization",
+    "goodtek",
+    "rise",
+    "lucifer",
+    "fairytale",
+    "babaroque",
+    "snowwhite",
+    "shadesoflight",
+    "vexaria",
+    "qualia",
+    "dement",
+    "dandelion",
+    "anokumene",
+    "infinityheaven",
+    "brandnewworld",
+    "chronostasis",
+    "kanagawa",
+    "clotho",
+    "ignotus",
+    "harutopia",
+    "rabbitintheblackroom",
+    "dreaminattraction",
+    "redandblue",
+    "onelastdrive",
+    "syro",
+    "reinvent",
+    "blaster",
+    "cyberneciacatharsis",
+    "inkarusi",
+    "suomi",
+    "bookmaker",
+    "darakunosono",
+    "nhelv",
+    "espebranch",
+    "purgatorium",
+    "rugie",
+    "revixy",
+    "grimheart",
+    "vector",
+    "supernova",
+    "diode",
+    "freefall",
+    "monochromeprincess",
+    "senkyou",
+    "worldexecuteme",
+    "oblivia",
+    "sakurafubuki",
+    "nulctrl",
+    "avril",
+    "ddd",
+    "nekonote",
+    "sanskia",
+    "altair",
+    "mukishitsu",
+    "trapcrow",
+    "dialnote",
+    "remindthesouls",
+    "theformula",
+    "jingle",
+    "epicurus",
+    "satisfaction",
+    "dematerialized",
+    "caramelpop"
+   ]
+  },
+  {
+   "map_id": "event_28990174652c8e12",
+   "position": 7,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "sayonarahatsukoi",
+    "lostcivilization",
+    "goodtek",
+    "rise",
+    "lucifer",
+    "fairytale",
+    "babaroque",
+    "snowwhite",
+    "shadesoflight",
+    "vexaria",
+    "qualia",
+    "dement",
+    "dandelion",
+    "anokumene",
+    "infinityheaven",
+    "brandnewworld",
+    "chronostasis",
+    "kanagawa",
+    "clotho",
+    "ignotus",
+    "harutopia",
+    "rabbitintheblackroom",
+    "dreaminattraction",
+    "redandblue",
+    "onelastdrive",
+    "syro",
+    "reinvent",
+    "blaster",
+    "cyberneciacatharsis",
+    "inkarusi",
+    "suomi",
+    "bookmaker",
+    "darakunosono",
+    "nhelv",
+    "espebranch",
+    "purgatorium",
+    "rugie",
+    "revixy",
+    "grimheart",
+    "vector",
+    "supernova",
+    "diode",
+    "freefall",
+    "monochromeprincess",
+    "senkyou",
+    "worldexecuteme",
+    "oblivia",
+    "sakurafubuki",
+    "nulctrl",
+    "avril",
+    "ddd",
+    "nekonote",
+    "sanskia",
+    "altair",
+    "mukishitsu",
+    "trapcrow",
+    "dialnote",
+    "remindthesouls",
+    "theformula",
+    "jingle",
+    "epicurus",
+    "satisfaction",
+    "dematerialized",
+    "caramelpop"
+   ]
+  },
+  {
+   "map_id": "event_28990174652c8e12",
+   "position": 8,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "sayonarahatsukoi",
+    "lostcivilization",
+    "goodtek",
+    "rise",
+    "lucifer",
+    "fairytale",
+    "babaroque",
+    "snowwhite",
+    "shadesoflight",
+    "vexaria",
+    "qualia",
+    "dement",
+    "dandelion",
+    "anokumene",
+    "infinityheaven",
+    "brandnewworld",
+    "chronostasis",
+    "kanagawa",
+    "clotho",
+    "ignotus",
+    "harutopia",
+    "rabbitintheblackroom",
+    "dreaminattraction",
+    "redandblue",
+    "onelastdrive",
+    "syro",
+    "reinvent",
+    "blaster",
+    "cyberneciacatharsis",
+    "inkarusi",
+    "suomi",
+    "bookmaker",
+    "darakunosono",
+    "nhelv",
+    "espebranch",
+    "purgatorium",
+    "rugie",
+    "revixy",
+    "grimheart",
+    "vector",
+    "supernova",
+    "diode",
+    "freefall",
+    "monochromeprincess",
+    "senkyou",
+    "worldexecuteme",
+    "oblivia",
+    "sakurafubuki",
+    "nulctrl",
+    "avril",
+    "ddd",
+    "nekonote",
+    "sanskia",
+    "altair",
+    "mukishitsu",
+    "trapcrow",
+    "dialnote",
+    "remindthesouls",
+    "theformula",
+    "jingle",
+    "epicurus",
+    "satisfaction",
+    "dematerialized",
+    "caramelpop"
+   ]
+  },
+  {
+   "map_id": "event_28990174652c8e12",
+   "position": 9,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "sayonarahatsukoi",
+    "lostcivilization",
+    "goodtek",
+    "rise",
+    "lucifer",
+    "fairytale",
+    "babaroque",
+    "snowwhite",
+    "shadesoflight",
+    "vexaria",
+    "qualia",
+    "dement",
+    "dandelion",
+    "anokumene",
+    "infinityheaven",
+    "brandnewworld",
+    "chronostasis",
+    "kanagawa",
+    "clotho",
+    "ignotus",
+    "harutopia",
+    "rabbitintheblackroom",
+    "dreaminattraction",
+    "redandblue",
+    "onelastdrive",
+    "syro",
+    "reinvent",
+    "blaster",
+    "cyberneciacatharsis",
+    "inkarusi",
+    "suomi",
+    "bookmaker",
+    "darakunosono",
+    "nhelv",
+    "espebranch",
+    "purgatorium",
+    "rugie",
+    "revixy",
+    "grimheart",
+    "vector",
+    "supernova",
+    "diode",
+    "freefall",
+    "monochromeprincess",
+    "senkyou",
+    "worldexecuteme",
+    "oblivia",
+    "sakurafubuki",
+    "nulctrl",
+    "avril",
+    "ddd",
+    "nekonote",
+    "sanskia",
+    "altair",
+    "mukishitsu",
+    "trapcrow",
+    "dialnote",
+    "remindthesouls",
+    "theformula",
+    "jingle",
+    "epicurus",
+    "satisfaction",
+    "dematerialized",
+    "caramelpop"
+   ]
+  },
+  {
+   "map_id": "event_28990174652c8e12",
+   "position": 10,
+   "capture": 20,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 60
+    }
+   ]
+  },
+  {
+   "map_id": "event_28990174652c8e12",
+   "position": 11,
+   "capture": 20,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 60
+    }
+   ]
+  },
+  {
+   "map_id": "event_28990174652c8e12",
+   "position": 12,
+   "capture": 20,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 60
+    }
+   ]
+  },
+  {
+   "map_id": "event_28990174652c8e12",
+   "position": 13,
+   "capture": 20,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 60
+    }
+   ]
+  },
+  {
+   "map_id": "event_28990174652c8e12",
+   "position": 14,
+   "capture": 20,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 60
+    }
+   ]
+  },
+  {
+   "map_id": "event_28990174652c8e12",
+   "position": 15,
+   "capture": 20,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 60
+    }
+   ]
+  },
+  {
+   "map_id": "event_28990174652c8e12",
+   "position": 16,
+   "capture": 10,
+   "step_type": [
+    "speedlimit"
+   ],
+   "speed_limit_value": 40
+  },
+  {
+   "map_id": "event_28990174652c8e12",
+   "position": 17,
+   "capture": 10,
+   "step_type": [
+    "speedlimit"
+   ],
+   "speed_limit_value": 40
+  },
+  {
+   "map_id": "event_28990174652c8e12",
+   "position": 18,
+   "capture": 10,
+   "step_type": [
+    "speedlimit"
+   ],
+   "speed_limit_value": 40
+  },
+  {
+   "map_id": "event_28990174652c8e12",
+   "position": 19,
+   "capture": 10,
+   "step_type": [
+    "speedlimit"
+   ],
+   "speed_limit_value": 40
+  },
+  {
+   "map_id": "event_28990174652c8e12",
+   "position": 20,
+   "capture": 20
+  },
+  {
+   "map_id": "event_28990174652c8e12",
+   "position": 21,
+   "capture": 20
+  },
+  {
+   "map_id": "event_28990174652c8e12",
+   "position": 22,
+   "capture": 20
+  },
+  {
+   "map_id": "event_28990174652c8e12",
+   "position": 23,
+   "capture": 20
+  },
+  {
+   "map_id": "event_28990174652c8e12",
+   "position": 24,
+   "capture": 20
+  },
+  {
+   "map_id": "event_28990174652c8e12",
+   "position": 25,
+   "capture": 20
+  },
+  {
+   "map_id": "event_28990174652c8e12",
+   "position": 26,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "event_28990174652c8e12",
+   "position": 27,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "event_28990174652c8e12",
+   "position": 28,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "event_28990174652c8e12",
+   "position": 29,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "event_28990174652c8e12",
+   "position": 30,
+   "capture": 20
+  },
+  {
+   "map_id": "event_28990174652c8e12",
+   "position": 31,
+   "capture": 20,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_28990174652c8e12",
+   "position": 32,
+   "capture": 0,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "givemeanightmare"
+    }
+   ]
+  }
+ ]
+}

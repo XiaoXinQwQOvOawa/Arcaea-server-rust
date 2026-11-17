@@ -1,0 +1,421 @@
+{
+ "map_id": "event_998f22ceb3c6060b",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 0,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "",
+ "require_id": "",
+ "stamina_cost": 2,
+ "coordinate": "500,-7300",
+ "step_count": 36,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "event_998f22ceb3c6060b",
+   "position": 0,
+   "capture": 0,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "someday",
+    "altair",
+    "besideyou",
+    "nexttoyou",
+    "iwantyou"
+   ]
+  },
+  {
+   "map_id": "event_998f22ceb3c6060b",
+   "position": 1,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "someday",
+    "altair",
+    "besideyou",
+    "nexttoyou",
+    "iwantyou",
+    "wontbackdown",
+    "ladymadestar",
+    "endmoonlight",
+    "oblivion",
+    "uad",
+    "nightmare",
+    "tictactoe",
+    "dontdie",
+    "syriana",
+    "liar",
+    "blythe",
+    "wereallgonnadie",
+    "miles"
+   ]
+  },
+  {
+   "map_id": "event_998f22ceb3c6060b",
+   "position": 2,
+   "capture": 20
+  },
+  {
+   "map_id": "event_998f22ceb3c6060b",
+   "position": 3,
+   "capture": 30
+  },
+  {
+   "map_id": "event_998f22ceb3c6060b",
+   "position": 4,
+   "capture": 0,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "event_998f22ceb3c6060b",
+   "position": 5,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "someday",
+    "altair",
+    "besideyou",
+    "nexttoyou",
+    "iwantyou",
+    "wontbackdown",
+    "ladymadestar",
+    "endmoonlight",
+    "oblivion",
+    "uad",
+    "nightmare",
+    "tictactoe",
+    "dontdie",
+    "syriana",
+    "liar",
+    "blythe",
+    "wereallgonnadie",
+    "miles"
+   ]
+  },
+  {
+   "map_id": "event_998f22ceb3c6060b",
+   "position": 6,
+   "capture": 20
+  },
+  {
+   "map_id": "event_998f22ceb3c6060b",
+   "position": 7,
+   "capture": 30
+  },
+  {
+   "map_id": "event_998f22ceb3c6060b",
+   "position": 8,
+   "capture": 0,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 200
+    }
+   ]
+  },
+  {
+   "map_id": "event_998f22ceb3c6060b",
+   "position": 9,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "someday",
+    "altair",
+    "besideyou",
+    "nexttoyou",
+    "iwantyou",
+    "wontbackdown",
+    "ladymadestar",
+    "endmoonlight",
+    "oblivion",
+    "uad",
+    "nightmare",
+    "tictactoe",
+    "dontdie",
+    "syriana",
+    "liar",
+    "blythe",
+    "wereallgonnadie",
+    "miles"
+   ]
+  },
+  {
+   "map_id": "event_998f22ceb3c6060b",
+   "position": 10,
+   "capture": 20
+  },
+  {
+   "map_id": "event_998f22ceb3c6060b",
+   "position": 11,
+   "capture": 30
+  },
+  {
+   "map_id": "event_998f22ceb3c6060b",
+   "position": 12,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_998f22ceb3c6060b",
+   "position": 13,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "someday",
+    "altair",
+    "besideyou",
+    "nexttoyou",
+    "iwantyou",
+    "wontbackdown",
+    "ladymadestar",
+    "endmoonlight",
+    "oblivion",
+    "uad",
+    "nightmare",
+    "tictactoe",
+    "dontdie",
+    "syriana",
+    "liar",
+    "blythe",
+    "wereallgonnadie",
+    "miles"
+   ]
+  },
+  {
+   "map_id": "event_998f22ceb3c6060b",
+   "position": 14,
+   "capture": 20
+  },
+  {
+   "map_id": "event_998f22ceb3c6060b",
+   "position": 15,
+   "capture": 30
+  },
+  {
+   "map_id": "event_998f22ceb3c6060b",
+   "position": 16,
+   "capture": 0,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 400
+    }
+   ]
+  },
+  {
+   "map_id": "event_998f22ceb3c6060b",
+   "position": 17,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "someday",
+    "altair",
+    "besideyou",
+    "nexttoyou",
+    "iwantyou",
+    "wontbackdown",
+    "ladymadestar",
+    "endmoonlight",
+    "oblivion",
+    "uad",
+    "nightmare",
+    "tictactoe",
+    "dontdie",
+    "syriana",
+    "liar",
+    "blythe",
+    "wereallgonnadie",
+    "miles"
+   ]
+  },
+  {
+   "map_id": "event_998f22ceb3c6060b",
+   "position": 18,
+   "capture": 20
+  },
+  {
+   "map_id": "event_998f22ceb3c6060b",
+   "position": 19,
+   "capture": 30
+  },
+  {
+   "map_id": "event_998f22ceb3c6060b",
+   "position": 20,
+   "capture": 0,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 500
+    }
+   ]
+  },
+  {
+   "map_id": "event_998f22ceb3c6060b",
+   "position": 21,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "someday",
+    "altair",
+    "besideyou",
+    "nexttoyou",
+    "iwantyou",
+    "wontbackdown",
+    "ladymadestar",
+    "endmoonlight",
+    "oblivion",
+    "uad",
+    "nightmare",
+    "tictactoe",
+    "dontdie",
+    "syriana",
+    "liar",
+    "blythe",
+    "wereallgonnadie",
+    "miles"
+   ]
+  },
+  {
+   "map_id": "event_998f22ceb3c6060b",
+   "position": 22,
+   "capture": 20
+  },
+  {
+   "map_id": "event_998f22ceb3c6060b",
+   "position": 23,
+   "capture": 30
+  },
+  {
+   "map_id": "event_998f22ceb3c6060b",
+   "position": 24,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "event_998f22ceb3c6060b",
+   "position": 25,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "someday",
+    "altair",
+    "besideyou",
+    "nexttoyou",
+    "iwantyou",
+    "wontbackdown",
+    "ladymadestar",
+    "endmoonlight",
+    "oblivion",
+    "uad",
+    "nightmare",
+    "tictactoe",
+    "dontdie",
+    "syriana",
+    "liar",
+    "blythe",
+    "wereallgonnadie",
+    "miles"
+   ]
+  },
+  {
+   "map_id": "event_998f22ceb3c6060b",
+   "position": 26,
+   "capture": 20
+  },
+  {
+   "map_id": "event_998f22ceb3c6060b",
+   "position": 27,
+   "capture": 30
+  },
+  {
+   "map_id": "event_998f22ceb3c6060b",
+   "position": 28,
+   "capture": 0,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "someday"
+    }
+   ]
+  },
+  {
+   "map_id": "event_998f22ceb3c6060b",
+   "position": 29,
+   "capture": 30,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_998f22ceb3c6060b",
+   "position": 30,
+   "capture": 40
+  },
+  {
+   "map_id": "event_998f22ceb3c6060b",
+   "position": 31,
+   "capture": 50
+  },
+  {
+   "map_id": "event_998f22ceb3c6060b",
+   "position": 32,
+   "capture": 60
+  },
+  {
+   "map_id": "event_998f22ceb3c6060b",
+   "position": 33,
+   "capture": 70
+  },
+  {
+   "map_id": "event_998f22ceb3c6060b",
+   "position": 34,
+   "capture": 80,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "someday",
+    "altair",
+    "besideyou",
+    "nexttoyou",
+    "iwantyou"
+   ]
+  },
+  {
+   "map_id": "event_998f22ceb3c6060b",
+   "position": 35,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_course_skip_purchase",
+     "amount": 1
+    }
+   ]
+  }
+ ]
+}

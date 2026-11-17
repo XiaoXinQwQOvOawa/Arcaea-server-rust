@@ -1,0 +1,837 @@
+{
+ "map_id": "event_c12f3d3a7dca4234",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 0,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "single",
+ "require_id": "ultradiaxon",
+ "requires": [
+  {
+   "type": "single",
+   "id": "ultradiaxon"
+  }
+ ],
+ "stamina_cost": 2,
+ "coordinate": "-1000,-9800",
+ "step_count": 62,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 0,
+   "capture": 60,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "ultradiaxon",
+    "ignotus",
+    "redandblue",
+    "singularity",
+    "dropdead",
+    "maliciousmischance",
+    "ifi",
+    "hivemind"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 1,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "grimheart",
+    "ultradiaxon",
+    "felys",
+    "maliciousmischance"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 2,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "brandnewworld",
+    "ultradiaxon",
+    "hearditsaid",
+    "antithese"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 3,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "shadesoflight",
+    "ultradiaxon",
+    "phantasia",
+    "filament"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 4,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "inkarusi",
+    "ultradiaxon",
+    "avantraze",
+    "dynitikos"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 5,
+   "capture": 17,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 410
+    }
+   ],
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "sayonarahatsukoi",
+    "ultradiaxon",
+    "astraltale",
+    "letsrock"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 6,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "blaster",
+    "ultradiaxon",
+    "masqueradelegion",
+    "init"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 7,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "supernova",
+    "ultradiaxon",
+    "crimsonthrone",
+    "xanatos"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 8,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "altair",
+    "ultradiaxon",
+    "alterale",
+    "laqryma"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 9,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "snowwhite",
+    "ultradiaxon",
+    "sulfur",
+    "sacrifice"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 10,
+   "capture": 17,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ],
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "dement",
+    "ultradiaxon",
+    "fallensquare",
+    "eccentrictale"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 11,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "sanskia",
+    "ultradiaxon",
+    "fluffyflash",
+    "galacticlove"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 12,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "syro",
+    "ultradiaxon",
+    "memoryfactory",
+    "lifeispiano"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 13,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "vector",
+    "ultradiaxon",
+    "equilibrium",
+    "scarletcage"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 14,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "redandblue",
+    "ultradiaxon",
+    "quonwacca",
+    "soundwitch"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 15,
+   "capture": 17,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 410
+    }
+   ],
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "mukishitsu",
+    "ultradiaxon",
+    "lumia",
+    "worldfragments"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 16,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "espebranch",
+    "ultradiaxon",
+    "lethalvoltage",
+    "morningloom"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 17,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "rise",
+    "ultradiaxon",
+    "cosmopop",
+    "ouverture"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 18,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "babaroque",
+    "ultradiaxon",
+    "hallofmirrors",
+    "gengaozo"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 19,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "harutopia",
+    "ultradiaxon",
+    "bluerose",
+    "drg"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 20,
+   "capture": 17,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ],
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "jingle",
+    "ultradiaxon",
+    "hivemind",
+    "aurgelmir"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 21,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "lostcivilization",
+    "ultradiaxon",
+    "specta",
+    "attraqtia"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 22,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "vexaria",
+    "ultradiaxon",
+    "awakeninruins",
+    "summerfireworks"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 23,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "dialnote",
+    "ultradiaxon",
+    "alicealamode",
+    "bassline"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 24,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "kanagawa",
+    "ultradiaxon",
+    "dreamgoeson",
+    "givemeanightmare"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 25,
+   "capture": 17,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 410
+    }
+   ],
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "cyberneciacatharsis",
+    "ultradiaxon",
+    "blacklotus",
+    "stager"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 26,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "fairytale",
+    "ultradiaxon",
+    "pupa",
+    "devillicsphere"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 27,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "bookmaker",
+    "ultradiaxon",
+    "corruption",
+    "moonheart"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 28,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "onelastdrive",
+    "ultradiaxon",
+    "omegafour",
+    "seventhsense"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 29,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "chronostasis",
+    "ultradiaxon",
+    "tsukinimurakumo",
+    "feelssoright"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 30,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "dreaminattraction",
+    "ultradiaxon",
+    "rgb",
+    "transientspace"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 31,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "darakunosono",
+    "ultradiaxon",
+    "matenrou",
+    "divinelight"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 32,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "anokumene",
+    "ultradiaxon",
+    "vandalism",
+    "lightningscrew"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 33,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "revixy",
+    "ultradiaxon",
+    "stratoliner",
+    "romancewars"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 34,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "oblivia",
+    "ultradiaxon",
+    "kissinglucifer",
+    "farawaylight"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 35,
+   "capture": 17,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 410
+    }
+   ],
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "remindthesouls",
+    "ultradiaxon",
+    "bbkkbkk",
+    "vindication"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 36,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "infinityheaven",
+    "ultradiaxon",
+    "chaos",
+    "yourvoiceso"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 37,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "senkyou",
+    "ultradiaxon",
+    "primitivelights",
+    "headbonkache"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 38,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "sakurafubuki",
+    "ultradiaxon",
+    "kyorenromance",
+    "firstsnow"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 39,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "suomi",
+    "ultradiaxon",
+    "neowings",
+    "cosmica"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 40,
+   "capture": 17,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ],
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "purgatorium",
+    "ultradiaxon",
+    "thesurvivor",
+    "blockedlibrary"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 41,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "freefall",
+    "ultradiaxon",
+    "ifi",
+    "carminescythe"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 42,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "diode",
+    "ultradiaxon",
+    "withu",
+    "overdrive"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 43,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "ignotus",
+    "ultradiaxon",
+    "saintorsinner",
+    "tothemilkyway"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 44,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "dandelion",
+    "ultradiaxon",
+    "metamysteria",
+    "enchantedlove"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 45,
+   "capture": 17,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 410
+    }
+   ],
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "qualia",
+    "ultradiaxon",
+    "impurebird",
+    "flashback"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 46,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "trapcrow",
+    "ultradiaxon",
+    "worldvanquisher",
+    "genesischunithm"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 47,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "goodtek",
+    "ultradiaxon",
+    "protoflicker",
+    "aterlbus"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 48,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "theformula",
+    "ultradiaxon",
+    "axiumcrisis",
+    "altale"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 49,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "clotho",
+    "ultradiaxon",
+    "unknownlevels",
+    "infinity"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 50,
+   "capture": 17,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ],
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "rabbitintheblackroom",
+    "ultradiaxon",
+    "genocider",
+    "qovat"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 51,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "reinvent",
+    "ultradiaxon",
+    "coastalhighway",
+    "flyburg"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 52,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "rugie",
+    "ultradiaxon",
+    "odysseia",
+    "heartjackin"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 53,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "worldexecuteme",
+    "ultradiaxon",
+    "eveninginscarlet",
+    "cycles"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 54,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "nhelv",
+    "ultradiaxon",
+    "teriqma",
+    "fantasy"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 55,
+   "capture": 17,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 410
+    }
+   ],
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "lucifer",
+    "ultradiaxon",
+    "antagonism",
+    "galaxyfriends"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 56,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "monochromeprincess",
+    "ultradiaxon",
+    "aprilshowers",
+    "gothiveofra"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 57,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "nulctrl",
+    "ultradiaxon",
+    "dreadnought",
+    "genesischunithm"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 58,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "avril",
+    "ultradiaxon",
+    "capella",
+    "battlenoone"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 59,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "ddd",
+    "ultradiaxon",
+    "aiueoon",
+    "ultimatetaste"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 60,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "nekonote",
+    "ultradiaxon",
+    "technicolour",
+    "vividtheory"
+   ]
+  },
+  {
+   "map_id": "event_c12f3d3a7dca4234",
+   "position": 61,
+   "capture": 0,
+   "items": [
+    {
+     "type": "character",
+     "id": "75"
+    }
+   ]
+  }
+ ]
+}

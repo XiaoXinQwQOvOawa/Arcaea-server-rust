@@ -1,0 +1,425 @@
+{
+ "map_id": "chapter_1_scenery",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 1,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": true,
+ "require_type": "chapter_step",
+ "require_id": "",
+ "require_value": 455,
+ "stamina_cost": 2,
+ "coordinate": "-500,0",
+ "step_count": 51,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 0,
+   "capture": 5
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 1,
+   "capture": 5
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 2,
+   "capture": 5
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 3,
+   "capture": 5
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 4,
+   "capture": 5
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 5,
+   "capture": 6,
+   "items": [
+    {
+     "type": "world_unlock",
+     "id": "scenery_chap1"
+    }
+   ]
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 6,
+   "capture": 6
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 7,
+   "capture": 6,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "shadesoflight"
+   ]
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 8,
+   "capture": 6,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "shadesoflight"
+   ]
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 9,
+   "capture": 6
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 10,
+   "capture": 7,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 70
+    }
+   ]
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 11,
+   "capture": 7
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 12,
+   "capture": 7,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "anokumene"
+   ]
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 13,
+   "capture": 7,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "anokumene"
+   ]
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 14,
+   "capture": 7
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 15,
+   "capture": 8,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 80
+    }
+   ]
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 16,
+   "capture": 8
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 17,
+   "capture": 8,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "goodtek"
+   ]
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 18,
+   "capture": 8,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "goodtek"
+   ]
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 19,
+   "capture": 8
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 20,
+   "capture": 9,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 90
+    }
+   ]
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 21,
+   "capture": 9
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 22,
+   "capture": 9,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "qualia"
+   ]
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 23,
+   "capture": 9,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "qualia"
+   ]
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 24,
+   "capture": 9
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 25,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 26,
+   "capture": 10
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 27,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "kanagawa"
+   ]
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 28,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "kanagawa"
+   ]
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 29,
+   "capture": 10
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 30,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 110
+    }
+   ]
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 31,
+   "capture": 11
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 32,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "ignotus"
+   ]
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 33,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "ignotus"
+   ]
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 34,
+   "capture": 11
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 35,
+   "capture": 12,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 120
+    }
+   ]
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 36,
+   "capture": 12
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 37,
+   "capture": 12,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "dreaminattraction"
+   ]
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 38,
+   "capture": 12,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "dreaminattraction"
+   ]
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 39,
+   "capture": 12
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 40,
+   "capture": 13,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 130
+    }
+   ]
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 41,
+   "capture": 13
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 42,
+   "capture": 13,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "redandblue"
+   ]
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 43,
+   "capture": 13,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "redandblue"
+   ]
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 44,
+   "capture": 13
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 45,
+   "capture": 14,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 4
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 46,
+   "capture": 14
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 47,
+   "capture": 14,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "kanagawa",
+    "ignotus",
+    "dreaminattraction",
+    "redandblue"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 48,
+   "capture": 14,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "kanagawa",
+    "ignotus",
+    "dreaminattraction",
+    "redandblue"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 49,
+   "capture": 14
+  },
+  {
+   "map_id": "chapter_1_scenery",
+   "position": 50,
+   "capture": 0,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 250
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "",
+   "type": "chapter_step",
+   "value": 455
+  }
+ ]
+}

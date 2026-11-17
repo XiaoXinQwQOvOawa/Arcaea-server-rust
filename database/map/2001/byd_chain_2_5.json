@@ -1,0 +1,120 @@
+{
+ "map_id": "byd_chain_2_5",
+ "is_legacy": false,
+ "is_beyond": true,
+ "beyond_health": 400,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 2001,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "chart_unlock",
+ "require_id": [
+  "einherjar3",
+  "purpleverse3",
+  "viciousheroism2"
+ ],
+ "require_value": 1,
+ "stamina_cost": 3,
+ "coordinate": "0,0",
+ "step_count": 9,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "byd_chain_2_5",
+   "position": 0,
+   "capture": 50
+  },
+  {
+   "map_id": "byd_chain_2_5",
+   "position": 1,
+   "capture": 50
+  },
+  {
+   "map_id": "byd_chain_2_5",
+   "position": 2,
+   "capture": 50
+  },
+  {
+   "map_id": "byd_chain_2_5",
+   "position": 3,
+   "capture": 50
+  },
+  {
+   "map_id": "byd_chain_2_5",
+   "position": 4,
+   "capture": 50,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "map_id": "byd_chain_2_5",
+   "position": 5,
+   "capture": 50,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 3
+    }
+   ]
+  },
+  {
+   "map_id": "byd_chain_2_5",
+   "position": 6,
+   "capture": 50,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "byd_chain_2_5",
+   "position": 7,
+   "capture": 50,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "byd_chain_2_5",
+   "position": 8,
+   "capture": 0,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "viciousheroism3"
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "einherjar3",
+   "type": "chart_unlock"
+  },
+  {
+   "id": "purpleverse3",
+   "type": "chart_unlock"
+  },
+  {
+   "id": "viciousheroism2",
+   "type": "chart_unlock"
+  }
+ ],
+ "chain_info": {
+  "id": "beyond_chain_2",
+  "index": 4
+ },
+ "disable_over": true,
+ "new_law": "antiheroism"
+}

@@ -1,0 +1,131 @@
+{
+ "map_id": "solitarydream",
+ "is_legacy": true,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 5,
+ "available_from": -1,
+ "available_to": 2106124800000,
+ "is_repeatable": false,
+ "require_type": "pack",
+ "require_id": "core",
+ "require_value": 1,
+ "stamina_cost": 1,
+ "coordinate": "-250,0",
+ "step_count": 10,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "solitarydream",
+   "position": 0,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "sheriruth"
+   ]
+  },
+  {
+   "map_id": "solitarydream",
+   "position": 1,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "pragmatism"
+   ]
+  },
+  {
+   "map_id": "solitarydream",
+   "position": 2,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "essenceoftwilight"
+   ]
+  },
+  {
+   "map_id": "solitarydream",
+   "position": 3,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "relentless"
+   ]
+  },
+  {
+   "map_id": "solitarydream",
+   "position": 4,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "memoryfactory"
+   ]
+  },
+  {
+   "map_id": "solitarydream",
+   "position": 5,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "lumia"
+   ]
+  },
+  {
+   "map_id": "solitarydream",
+   "position": 6,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "viyella"
+   ]
+  },
+  {
+   "map_id": "solitarydream",
+   "position": 7,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "hearditsaid"
+   ]
+  },
+  {
+   "map_id": "solitarydream",
+   "position": 8,
+   "capture": 74,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "viyella",
+    "hearditsaid",
+    "memoryfactory",
+    "relentless",
+    "essenceoftwilight",
+    "pragmatism",
+    "sheriruth",
+    "lumia",
+    "solitarydream"
+   ],
+   "restrict_difficulty": 4,
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "solitarydream",
+   "position": 9,
+   "capture": 0,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "solitarydream"
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "core",
+   "type": "pack"
+  }
+ ]
+}

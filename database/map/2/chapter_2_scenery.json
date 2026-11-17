@@ -1,0 +1,381 @@
+{
+ "map_id": "chapter_2_scenery",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 2,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": true,
+ "require_type": "chapter_step",
+ "require_id": "",
+ "require_value": 105,
+ "stamina_cost": 2,
+ "coordinate": "0,-50",
+ "step_count": 51,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 0,
+   "capture": 5
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 1,
+   "capture": 5
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 2,
+   "capture": 5
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 3,
+   "capture": 5
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 4,
+   "capture": 5
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 5,
+   "capture": 10,
+   "items": [
+    {
+     "type": "world_unlock",
+     "id": "scenery_chap2"
+    }
+   ]
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 6,
+   "capture": 10
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 7,
+   "capture": 10
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 8,
+   "capture": 10
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 9,
+   "capture": 10
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 10,
+   "capture": 15,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "syro",
+    "blaster",
+    "cyberneciacatharsis"
+   ]
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 11,
+   "capture": 15,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 12,
+   "capture": 15,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 13,
+   "capture": 15,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 14,
+   "capture": 15,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 15,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "syro",
+    "blaster",
+    "cyberneciacatharsis"
+   ]
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 16,
+   "capture": 10
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 17,
+   "capture": 10
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 18,
+   "capture": 10
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 19,
+   "capture": 10
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 20,
+   "capture": 5,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 21,
+   "capture": 5
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 22,
+   "capture": 5
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 23,
+   "capture": 5
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 24,
+   "capture": 5
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 25,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "syro",
+    "blaster",
+    "cyberneciacatharsis"
+   ]
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 26,
+   "capture": 10
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 27,
+   "capture": 10
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 28,
+   "capture": 10
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 29,
+   "capture": 10
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 30,
+   "capture": 15,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "syro"
+   ]
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 31,
+   "capture": 15,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 32,
+   "capture": 15,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 33,
+   "capture": 15,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 34,
+   "capture": 15,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 35,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "blaster"
+   ]
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 36,
+   "capture": 10
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 37,
+   "capture": 10
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 38,
+   "capture": 10
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 39,
+   "capture": 10
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 40,
+   "capture": 5,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 41,
+   "capture": 5
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 42,
+   "capture": 5
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 43,
+   "capture": 5
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 44,
+   "capture": 5
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 45,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "cyberneciacatharsis"
+   ]
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 46,
+   "capture": 10
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 47,
+   "capture": 10
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 48,
+   "capture": 10
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 49,
+   "capture": 10
+  },
+  {
+   "map_id": "chapter_2_scenery",
+   "position": 50,
+   "capture": 0,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 150
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "",
+   "type": "chapter_step",
+   "value": 105
+  }
+ ]
+}

@@ -1,0 +1,680 @@
+{
+ "map_id": "eternal_memory",
+ "is_legacy": true,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 7,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "pack",
+ "require_id": "core",
+ "require_value": 1,
+ "stamina_cost": 1,
+ "coordinate": "-300,-160",
+ "step_count": 66,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "eternal_memory",
+   "position": 0,
+   "capture": 10
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 1,
+   "capture": 10
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 2,
+   "capture": 10
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 3,
+   "capture": 10
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 4,
+   "capture": 10
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 5,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 6,
+   "capture": 10
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 7,
+   "capture": 10
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 8,
+   "capture": 10
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 9,
+   "capture": 10
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 10,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 11,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "viyella",
+    "hearditsaid",
+    "memoryfactory",
+    "relentless",
+    "essenceoftwilight",
+    "pragmatism",
+    "sheriruth",
+    "lumia",
+    "solitarydream"
+   ],
+   "restrict_difficulty": 4
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 12,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "viyella",
+    "hearditsaid",
+    "memoryfactory",
+    "relentless",
+    "essenceoftwilight",
+    "pragmatism",
+    "sheriruth",
+    "lumia",
+    "solitarydream"
+   ],
+   "restrict_difficulty": 4
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 13,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "viyella",
+    "hearditsaid",
+    "memoryfactory",
+    "relentless",
+    "essenceoftwilight",
+    "pragmatism",
+    "sheriruth",
+    "lumia",
+    "solitarydream"
+   ],
+   "restrict_difficulty": 4
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 14,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "viyella",
+    "hearditsaid",
+    "memoryfactory",
+    "relentless",
+    "essenceoftwilight",
+    "pragmatism",
+    "sheriruth",
+    "lumia",
+    "solitarydream"
+   ],
+   "restrict_difficulty": 4
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 15,
+   "capture": 10,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 4,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 16,
+   "capture": 10
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 17,
+   "capture": 10
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 18,
+   "capture": 10
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 19,
+   "capture": 10
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 20,
+   "capture": 10,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 21,
+   "capture": 10
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 22,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "viyella"
+   ]
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 23,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "hearditsaid"
+   ]
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 24,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "memoryfactory"
+   ]
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 25,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "relentless"
+   ]
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 26,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "lumia"
+   ]
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 27,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "essenceoftwilight"
+   ]
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 28,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 29,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "viyella"
+   ]
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 30,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "hearditsaid"
+   ]
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 31,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "memoryfactory"
+   ]
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 32,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "relentless"
+   ]
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 33,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "lumia"
+   ]
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 34,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "essenceoftwilight"
+   ]
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 35,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 200
+    }
+   ]
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 36,
+   "capture": 10
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 37,
+   "capture": 10
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 38,
+   "capture": 10
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 39,
+   "capture": 10
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 40,
+   "capture": 10,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 41,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "viyella",
+    "hearditsaid",
+    "memoryfactory",
+    "relentless",
+    "essenceoftwilight",
+    "pragmatism",
+    "sheriruth",
+    "lumia",
+    "solitarydream"
+   ],
+   "restrict_difficulty": 4
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 42,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 43,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "viyella",
+    "hearditsaid",
+    "memoryfactory",
+    "relentless",
+    "essenceoftwilight",
+    "pragmatism",
+    "sheriruth",
+    "lumia",
+    "solitarydream"
+   ],
+   "restrict_difficulty": 4
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 44,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 45,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "viyella",
+    "hearditsaid",
+    "memoryfactory",
+    "relentless",
+    "essenceoftwilight",
+    "pragmatism",
+    "sheriruth",
+    "lumia",
+    "solitarydream"
+   ],
+   "restrict_difficulty": 4
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 46,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 47,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "viyella",
+    "hearditsaid",
+    "memoryfactory",
+    "relentless",
+    "essenceoftwilight",
+    "pragmatism",
+    "sheriruth",
+    "lumia",
+    "solitarydream"
+   ],
+   "restrict_difficulty": 4
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 48,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 49,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "viyella",
+    "hearditsaid",
+    "memoryfactory",
+    "relentless",
+    "essenceoftwilight",
+    "pragmatism",
+    "sheriruth",
+    "lumia",
+    "solitarydream"
+   ],
+   "restrict_difficulty": 4
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 50,
+   "capture": 10,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 4,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 1000
+    }
+   ]
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 51,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "viyella"
+   ]
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 52,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 53,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "hearditsaid"
+   ]
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 54,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 55,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "memoryfactory"
+   ]
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 56,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 57,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "relentless"
+   ]
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 58,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 59,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "lumia"
+   ]
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 60,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 61,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "essenceoftwilight"
+   ]
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 62,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 63,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "pragmatism"
+   ]
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 64,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "pragmatism"
+   ]
+  },
+  {
+   "map_id": "eternal_memory",
+   "position": 65,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_course_skip_purchase",
+     "amount": 1
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "core",
+   "type": "pack"
+  }
+ ]
+}

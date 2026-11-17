@@ -1,0 +1,962 @@
+{
+ "map_id": "event_b6c9d6edec1bc337",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 0,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "pack",
+ "require_id": "chunithm",
+ "requires": [
+  {
+   "type": "pack",
+   "id": "chunithm"
+  }
+ ],
+ "stamina_cost": 2,
+ "coordinate": "-500,-9300",
+ "step_count": 106,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 0,
+   "capture": 8
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 1,
+   "capture": 9
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 2,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 80
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 3,
+   "capture": 12,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 80
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 4,
+   "capture": 13
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 5,
+   "capture": 15,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 6,
+   "capture": 15,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 80
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 7,
+   "capture": 15
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 8,
+   "capture": 15
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 9,
+   "capture": 15,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 80
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 10,
+   "capture": 15,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 11,
+   "capture": 13
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 12,
+   "capture": 12
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 13,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "worldvanquisher"
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 14,
+   "capture": 9,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "worldvanquisher"
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 15,
+   "capture": 8,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 16,
+   "capture": 8,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 80
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 17,
+   "capture": 8
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 18,
+   "capture": 8
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 19,
+   "capture": 8,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 80
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 20,
+   "capture": 8,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 21,
+   "capture": 9
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 22,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 80
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 23,
+   "capture": 12,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 80
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 24,
+   "capture": 13
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 25,
+   "capture": 18,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 280
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 26,
+   "capture": 18,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "garakuta"
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 27,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "garakuta"
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 28,
+   "capture": 4,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "garakuta"
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 29,
+   "capture": 4,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "garakuta"
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 30,
+   "capture": 8,
+   "items": [
+    {
+     "type": "character",
+     "id": "27"
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 31,
+   "capture": 10
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 32,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 90
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 33,
+   "capture": 13,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 90
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 34,
+   "capture": 14
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 35,
+   "capture": 15,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 280
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 36,
+   "capture": 15
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 37,
+   "capture": 15,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 90
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 38,
+   "capture": 15,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 90
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 39,
+   "capture": 15
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 40,
+   "capture": 15,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 41,
+   "capture": 14
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 42,
+   "capture": 13
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 43,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "ikazuchi"
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 44,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "ikazuchi"
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 45,
+   "capture": 8,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 46,
+   "capture": 8,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 90
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 47,
+   "capture": 8
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 48,
+   "capture": 8
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 49,
+   "capture": 8,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 90
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 50,
+   "capture": 8,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 51,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 90
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 52,
+   "capture": 11
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 53,
+   "capture": 13
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 54,
+   "capture": 14,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 90
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 55,
+   "capture": 15,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 56,
+   "capture": 9
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 57,
+   "capture": 3,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "ikazuchi"
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 58,
+   "capture": 1,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "worldvanquisher"
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 59,
+   "capture": 15,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "garakuta"
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 60,
+   "capture": 6,
+   "items": [
+    {
+     "type": "character",
+     "id": "29"
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 61,
+   "capture": 8
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 62,
+   "capture": 9,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 63,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 64,
+   "capture": 12
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 65,
+   "capture": 13,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 66,
+   "capture": 13
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 67,
+   "capture": 13
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 68,
+   "capture": 13,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "garakuta",
+    "ikazuchi",
+    "worldvanquisher"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 69,
+   "capture": 13,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "garakuta",
+    "ikazuchi",
+    "worldvanquisher"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 70,
+   "capture": 13,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_chunithm",
+     "amount": 5
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 71,
+   "capture": 12,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 72,
+   "capture": 11
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 73,
+   "capture": 9
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 74,
+   "capture": 8,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 75,
+   "capture": 6,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 76,
+   "capture": 8
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 77,
+   "capture": 9,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 78,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 79,
+   "capture": 12
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 80,
+   "capture": 13,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 81,
+   "capture": 13
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 82,
+   "capture": 13
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 83,
+   "capture": 13,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "garakuta",
+    "ikazuchi",
+    "worldvanquisher"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 84,
+   "capture": 13,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "garakuta",
+    "ikazuchi",
+    "worldvanquisher"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 85,
+   "capture": 13,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_chunithm",
+     "amount": 5
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 86,
+   "capture": 12
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 87,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 88,
+   "capture": 9,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 89,
+   "capture": 8
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 90,
+   "capture": 6,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 3
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 91,
+   "capture": 8,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 92,
+   "capture": 9
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 93,
+   "capture": 11
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 94,
+   "capture": 12,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 95,
+   "capture": 13,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 96,
+   "capture": 13
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 97,
+   "capture": 13,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 98,
+   "capture": 13,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 99,
+   "capture": 13
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 100,
+   "capture": 13,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 3
+    }
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 101,
+   "capture": 12,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "garakuta",
+    "ikazuchi",
+    "worldvanquisher"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 102,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "garakuta",
+    "ikazuchi",
+    "worldvanquisher"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 103,
+   "capture": 9,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "garakuta",
+    "ikazuchi",
+    "worldvanquisher"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 104,
+   "capture": 8,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "garakuta",
+    "ikazuchi",
+    "worldvanquisher"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_b6c9d6edec1bc337",
+   "position": 105,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_chunithm",
+     "amount": 5
+    }
+   ]
+  }
+ ]
+}

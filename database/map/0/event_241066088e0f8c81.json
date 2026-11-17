@@ -1,0 +1,818 @@
+{
+ "map_id": "event_241066088e0f8c81",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 0,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "pack",
+ "require_id": "wacca_append_1",
+ "requires": [
+  {
+   "type": "pack",
+   "id": "wacca_append_1"
+  }
+ ],
+ "stamina_cost": 2,
+ "coordinate": "0,-2300",
+ "step_count": 106,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 0,
+   "capture": 60,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "ouverture",
+    "stratoliner",
+    "edenwacca",
+    "xtreme",
+    "metamysteria"
+   ]
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 1,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 2,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 3,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 4,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 5,
+   "capture": 0,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 6,
+   "capture": 70
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 7,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 8,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 9,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 10,
+   "capture": 0,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 200
+    }
+   ]
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 11,
+   "capture": 80
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 12,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 13,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 14,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 15,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 16,
+   "capture": 90,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "ouverture",
+    "stratoliner",
+    "quonwacca",
+    "withu",
+    "letyoudivermx",
+    "mazymetroplex",
+    "edenwacca",
+    "genocider",
+    "xtreme",
+    "metamysteria",
+    "sheriruthrmx"
+   ]
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 17,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 18,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 19,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 20,
+   "capture": 0,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 300
+    }
+   ]
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 21,
+   "capture": 100
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 22,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 23,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 24,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 25,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 26,
+   "capture": 110
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 27,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 28,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 29,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 30,
+   "capture": 0,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 400
+    }
+   ]
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 31,
+   "capture": 120,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "ouverture",
+    "stratoliner",
+    "edenwacca",
+    "xtreme",
+    "metamysteria",
+    "avantraze",
+    "ifi",
+    "arcahv",
+    "saikyostronger",
+    "letyoudivermx",
+    "sheriruthrmx"
+   ]
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 32,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 33,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 34,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 35,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 36,
+   "capture": 130
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 37,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 38,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 39,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 40,
+   "capture": 0,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 500
+    }
+   ]
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 41,
+   "capture": 140
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 42,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 43,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 44,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 45,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 46,
+   "capture": 150,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "ouverture",
+    "stratoliner",
+    "quonwacca",
+    "withu",
+    "letyoudivermx",
+    "mazymetroplex",
+    "edenwacca",
+    "genocider",
+    "xtreme",
+    "metamysteria",
+    "sheriruthrmx",
+    "avantraze",
+    "ifi",
+    "arcahv",
+    "saikyostronger"
+   ]
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 47,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 48,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 49,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 50,
+   "capture": 0,
+   "items": [
+    {
+     "type": "character",
+     "id": "73"
+    }
+   ]
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 51,
+   "capture": 50,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "letyoudivermx",
+    "withu",
+    "ouverture"
+   ]
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 52,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 53,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 54,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 55,
+   "capture": 0,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 600
+    }
+   ]
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 56,
+   "capture": 150,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "ouverture",
+    "stratoliner",
+    "quonwacca",
+    "withu",
+    "letyoudivermx",
+    "mazymetroplex",
+    "edenwacca",
+    "genocider",
+    "xtreme",
+    "metamysteria",
+    "sheriruthrmx",
+    "avantraze",
+    "ifi",
+    "arcahv",
+    "saikyostronger"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 57,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 58,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 59,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 60,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 61,
+   "capture": 140
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 62,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 63,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 64,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 65,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_wacca",
+     "amount": 5
+    }
+   ]
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 66,
+   "capture": 130
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 67,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 68,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 69,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 70,
+   "capture": 0,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 700
+    }
+   ]
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 71,
+   "capture": 120,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "ouverture",
+    "stratoliner",
+    "edenwacca",
+    "xtreme",
+    "metamysteria",
+    "avantraze",
+    "ifi",
+    "arcahv",
+    "saikyostronger",
+    "letyoudivermx",
+    "sheriruthrmx"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 72,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 73,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 74,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 75,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 76,
+   "capture": 110
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 77,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 78,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 79,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 80,
+   "capture": 0,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 800
+    }
+   ]
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 81,
+   "capture": 100
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 82,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 83,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 84,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 85,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_wacca",
+     "amount": 5
+    }
+   ]
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 86,
+   "capture": 90,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "ouverture",
+    "stratoliner",
+    "quonwacca",
+    "withu",
+    "letyoudivermx",
+    "mazymetroplex",
+    "edenwacca",
+    "genocider",
+    "xtreme",
+    "metamysteria",
+    "sheriruthrmx"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 87,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 88,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 89,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 90,
+   "capture": 0,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 900
+    }
+   ]
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 91,
+   "capture": 80
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 92,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 93,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 94,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 95,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 96,
+   "capture": 70
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 97,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 98,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 99,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 100,
+   "capture": 0,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 1000
+    }
+   ]
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 101,
+   "capture": 60,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "ouverture",
+    "stratoliner",
+    "edenwacca",
+    "xtreme",
+    "metamysteria"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 102,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 103,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 104,
+   "capture": 0
+  },
+  {
+   "map_id": "event_241066088e0f8c81",
+   "position": 105,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_wacca",
+     "amount": 5
+    }
+   ]
+  }
+ ]
+}

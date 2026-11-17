@@ -1,0 +1,165 @@
+{
+ "map_id": "byd_trappola",
+ "is_legacy": false,
+ "is_beyond": true,
+ "beyond_health": 250,
+ "character_affinity": [
+  10,
+  37,
+  7
+ ],
+ "affinity_multiplier": [
+  3,
+  2.7,
+  1.8
+ ],
+ "chapter": 1001,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "chart_unlock",
+ "require_id": "trappola2",
+ "require_value": 1,
+ "stamina_cost": 1,
+ "coordinate": "-650,400",
+ "step_count": 21,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "byd_trappola",
+   "position": 0,
+   "capture": 13
+  },
+  {
+   "map_id": "byd_trappola",
+   "position": 1,
+   "capture": 13
+  },
+  {
+   "map_id": "byd_trappola",
+   "position": 2,
+   "capture": 13
+  },
+  {
+   "map_id": "byd_trappola",
+   "position": 3,
+   "capture": 13
+  },
+  {
+   "map_id": "byd_trappola",
+   "position": 4,
+   "capture": 13
+  },
+  {
+   "map_id": "byd_trappola",
+   "position": 5,
+   "capture": 13,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 666
+    }
+   ]
+  },
+  {
+   "map_id": "byd_trappola",
+   "position": 6,
+   "capture": 13
+  },
+  {
+   "map_id": "byd_trappola",
+   "position": 7,
+   "capture": 13
+  },
+  {
+   "map_id": "byd_trappola",
+   "position": 8,
+   "capture": 13
+  },
+  {
+   "map_id": "byd_trappola",
+   "position": 9,
+   "capture": 13
+  },
+  {
+   "map_id": "byd_trappola",
+   "position": 10,
+   "capture": 12
+  },
+  {
+   "map_id": "byd_trappola",
+   "position": 11,
+   "capture": 12
+  },
+  {
+   "map_id": "byd_trappola",
+   "position": 12,
+   "capture": 12,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 666
+    }
+   ]
+  },
+  {
+   "map_id": "byd_trappola",
+   "position": 13,
+   "capture": 12
+  },
+  {
+   "map_id": "byd_trappola",
+   "position": 14,
+   "capture": 12
+  },
+  {
+   "map_id": "byd_trappola",
+   "position": 15,
+   "capture": 12
+  },
+  {
+   "map_id": "byd_trappola",
+   "position": 16,
+   "capture": 12
+  },
+  {
+   "map_id": "byd_trappola",
+   "position": 17,
+   "capture": 12
+  },
+  {
+   "map_id": "byd_trappola",
+   "position": 18,
+   "capture": 12
+  },
+  {
+   "map_id": "byd_trappola",
+   "position": 19,
+   "capture": 12,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "map_id": "byd_trappola",
+   "position": 20,
+   "capture": 0,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "trappola3"
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "trappola2",
+   "type": "chart_unlock"
+  }
+ ]
+}

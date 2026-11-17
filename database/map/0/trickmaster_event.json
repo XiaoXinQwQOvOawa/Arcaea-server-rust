@@ -1,0 +1,306 @@
+{
+ "map_id": "trickmaster_event",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 0,
+ "available_from": 1793232000000,
+ "available_to": 1795100400000,
+ "is_repeatable": false,
+ "require_type": "single",
+ "require_id": "trickmaster",
+ "require_value": 1,
+ "stamina_cost": 2,
+ "coordinate": "500,0",
+ "step_count": 36,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "trickmaster_event",
+   "position": 0,
+   "capture": 40,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "lazyaddiction",
+    "kokoro",
+    "dazzlehop",
+    "aidrew",
+    "fluffyflash",
+    "viyellastears",
+    "goodbyemerry",
+    "omegafour",
+    "lamia",
+    "liftoff",
+    "superambulance",
+    "dontfightmusic",
+    "andrevivemelody"
+   ]
+  },
+  {
+   "map_id": "trickmaster_event",
+   "position": 1,
+   "capture": 30
+  },
+  {
+   "map_id": "trickmaster_event",
+   "position": 2,
+   "capture": 20
+  },
+  {
+   "map_id": "trickmaster_event",
+   "position": 3,
+   "capture": 10
+  },
+  {
+   "map_id": "trickmaster_event",
+   "position": 4,
+   "capture": 0
+  },
+  {
+   "map_id": "trickmaster_event",
+   "position": 5,
+   "capture": 50,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "liftoff",
+    "superambulance",
+    "dontfightmusic",
+    "andrevivemelody"
+   ],
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 333
+    }
+   ]
+  },
+  {
+   "map_id": "trickmaster_event",
+   "position": 6,
+   "capture": 40
+  },
+  {
+   "map_id": "trickmaster_event",
+   "position": 7,
+   "capture": 30
+  },
+  {
+   "map_id": "trickmaster_event",
+   "position": 8,
+   "capture": 20
+  },
+  {
+   "map_id": "trickmaster_event",
+   "position": 9,
+   "capture": 10
+  },
+  {
+   "map_id": "trickmaster_event",
+   "position": 10,
+   "capture": 0,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 500
+    }
+   ]
+  },
+  {
+   "map_id": "trickmaster_event",
+   "position": 11,
+   "capture": 60,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "lazyaddiction",
+    "kokoro",
+    "dazzlehop",
+    "aidrew",
+    "fluffyflash",
+    "viyellastears",
+    "goodbyemerry",
+    "omegafour",
+    "lamia",
+    "liftoff",
+    "superambulance",
+    "dontfightmusic",
+    "andrevivemelody"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "trickmaster_event",
+   "position": 12,
+   "capture": 50
+  },
+  {
+   "map_id": "trickmaster_event",
+   "position": 13,
+   "capture": 40
+  },
+  {
+   "map_id": "trickmaster_event",
+   "position": 14,
+   "capture": 30
+  },
+  {
+   "map_id": "trickmaster_event",
+   "position": 15,
+   "capture": 20,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "trickmaster_event",
+   "position": 16,
+   "capture": 10
+  },
+  {
+   "map_id": "trickmaster_event",
+   "position": 17,
+   "capture": 0
+  },
+  {
+   "map_id": "trickmaster_event",
+   "position": 18,
+   "capture": 70,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "lazyaddiction",
+    "goodbyemerry",
+    "omegafour",
+    "liftoff",
+    "superambulance"
+   ]
+  },
+  {
+   "map_id": "trickmaster_event",
+   "position": 19,
+   "capture": 60
+  },
+  {
+   "map_id": "trickmaster_event",
+   "position": 20,
+   "capture": 50,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 666
+    }
+   ]
+  },
+  {
+   "map_id": "trickmaster_event",
+   "position": 21,
+   "capture": 40
+  },
+  {
+   "map_id": "trickmaster_event",
+   "position": 22,
+   "capture": 30
+  },
+  {
+   "map_id": "trickmaster_event",
+   "position": 23,
+   "capture": 20
+  },
+  {
+   "map_id": "trickmaster_event",
+   "position": 24,
+   "capture": 10
+  },
+  {
+   "map_id": "trickmaster_event",
+   "position": 25,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "trickmaster_event",
+   "position": 26,
+   "capture": 80,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "goodbyemerry",
+    "superambulance"
+   ]
+  },
+  {
+   "map_id": "trickmaster_event",
+   "position": 27,
+   "capture": 70
+  },
+  {
+   "map_id": "trickmaster_event",
+   "position": 28,
+   "capture": 60
+  },
+  {
+   "map_id": "trickmaster_event",
+   "position": 29,
+   "capture": 50
+  },
+  {
+   "map_id": "trickmaster_event",
+   "position": 30,
+   "capture": 40,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 1000
+    }
+   ]
+  },
+  {
+   "map_id": "trickmaster_event",
+   "position": 31,
+   "capture": 30
+  },
+  {
+   "map_id": "trickmaster_event",
+   "position": 32,
+   "capture": 20
+  },
+  {
+   "map_id": "trickmaster_event",
+   "position": 33,
+   "capture": 10
+  },
+  {
+   "map_id": "trickmaster_event",
+   "position": 34,
+   "capture": 0
+  },
+  {
+   "map_id": "trickmaster_event",
+   "position": 35,
+   "capture": 0,
+   "items": [
+    {
+     "type": "character",
+     "id": "100"
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "trickmaster",
+   "type": "single"
+  }
+ ]
+}

@@ -1,0 +1,477 @@
+{
+ "map_id": "event_22d5aeb24c232f18",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 0,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "",
+ "require_id": "",
+ "requires": [
+  {
+   "type": "chart_unlock",
+   "id": "tsukinimurakumo"
+  },
+  {
+   "type": "chart_unlock",
+   "id": "mantis"
+  },
+  {
+   "type": "chart_unlock",
+   "id": "worldfragments"
+  },
+  {
+   "type": "chart_unlock",
+   "id": "astrawalkthrough"
+  }
+ ],
+ "stamina_cost": 2,
+ "coordinate": "-1000,-2300",
+ "step_count": 56,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 0,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "vividtheory",
+    "onefr",
+    "gekka",
+    "givemeanightmare",
+    "blacklotus",
+    "faintlight",
+    "crossover",
+    "lapis",
+    "purpleverse",
+    "glow",
+    "enchantedlove",
+    "take",
+    "lifeispiano",
+    "turbocharger",
+    "kyogenkigo",
+    "hivemind",
+    "bluecomet",
+    "energysynergymatrix",
+    "gengaozo",
+    "tsukinimurakumo",
+    "mantis",
+    "worldfragments",
+    "astrawalkthrough",
+    "chronicle"
+   ]
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 1,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 2,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 3,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 4,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 5,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 200
+    }
+   ]
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 6,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 7,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 8,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 9,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 10,
+   "capture": 10,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 11,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 12,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 13,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 14,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 15,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "vividtheory",
+    "onefr",
+    "gekka",
+    "givemeanightmare",
+    "blacklotus",
+    "faintlight",
+    "crossover",
+    "lapis",
+    "purpleverse",
+    "glow",
+    "enchantedlove",
+    "take",
+    "lifeispiano",
+    "turbocharger",
+    "kyogenkigo",
+    "hivemind",
+    "bluecomet",
+    "energysynergymatrix",
+    "gengaozo",
+    "tsukinimurakumo",
+    "mantis",
+    "worldfragments",
+    "astrawalkthrough",
+    "chronicle"
+   ]
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 16,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 17,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 18,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 19,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 20,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 200
+    }
+   ]
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 21,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 22,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 23,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 24,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 25,
+   "capture": 10,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 26,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 27,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 28,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 29,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 30,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "vividtheory",
+    "onefr",
+    "gekka",
+    "givemeanightmare",
+    "blacklotus",
+    "faintlight",
+    "crossover",
+    "lapis",
+    "purpleverse",
+    "glow",
+    "enchantedlove",
+    "take",
+    "lifeispiano",
+    "turbocharger",
+    "kyogenkigo",
+    "hivemind",
+    "bluecomet",
+    "energysynergymatrix",
+    "gengaozo",
+    "tsukinimurakumo",
+    "mantis",
+    "worldfragments",
+    "astrawalkthrough",
+    "chronicle"
+   ]
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 31,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 32,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 33,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 34,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 35,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 200
+    }
+   ]
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 36,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 37,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 38,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 39,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 40,
+   "capture": 10,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 41,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 42,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 43,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 44,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 45,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "vividtheory",
+    "onefr",
+    "gekka",
+    "givemeanightmare",
+    "blacklotus",
+    "faintlight",
+    "crossover",
+    "lapis",
+    "purpleverse",
+    "glow",
+    "enchantedlove",
+    "take",
+    "lifeispiano",
+    "turbocharger",
+    "kyogenkigo",
+    "hivemind",
+    "bluecomet",
+    "energysynergymatrix",
+    "gengaozo",
+    "tsukinimurakumo",
+    "mantis",
+    "worldfragments",
+    "astrawalkthrough",
+    "chronicle"
+   ]
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 46,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 47,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 48,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 49,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 50,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 200
+    }
+   ]
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 51,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 52,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 53,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 54,
+   "capture": 10
+  },
+  {
+   "map_id": "event_22d5aeb24c232f18",
+   "position": 55,
+   "capture": 0,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "chronicle"
+    }
+   ]
+  }
+ ]
+}

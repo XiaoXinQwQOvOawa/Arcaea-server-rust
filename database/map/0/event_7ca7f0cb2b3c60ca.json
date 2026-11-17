@@ -1,0 +1,279 @@
+{
+ "map_id": "event_7ca7f0cb2b3c60ca",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 0,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "",
+ "require_id": "",
+ "stamina_cost": 2,
+ "coordinate": "-500,-6300",
+ "step_count": 26,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "event_7ca7f0cb2b3c60ca",
+   "position": 0,
+   "capture": 20
+  },
+  {
+   "map_id": "event_7ca7f0cb2b3c60ca",
+   "position": 1,
+   "capture": 20
+  },
+  {
+   "map_id": "event_7ca7f0cb2b3c60ca",
+   "position": 2,
+   "capture": 20
+  },
+  {
+   "map_id": "event_7ca7f0cb2b3c60ca",
+   "position": 3,
+   "capture": 20
+  },
+  {
+   "map_id": "event_7ca7f0cb2b3c60ca",
+   "position": 4,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "riotsystem",
+    "viyella",
+    "lostcivilization",
+    "vindication",
+    "lastcelebration",
+    "pragmatism",
+    "sheriruthrmx",
+    "viyellastears",
+    "seclusion",
+    "arcanaeden",
+    "arghena",
+    "grievouslady",
+    "withu",
+    "blaster",
+    "theultimacy",
+    "battlenoone"
+   ]
+  },
+  {
+   "map_id": "event_7ca7f0cb2b3c60ca",
+   "position": 5,
+   "capture": 20,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 400
+    }
+   ]
+  },
+  {
+   "map_id": "event_7ca7f0cb2b3c60ca",
+   "position": 6,
+   "capture": 40
+  },
+  {
+   "map_id": "event_7ca7f0cb2b3c60ca",
+   "position": 7,
+   "capture": 40
+  },
+  {
+   "map_id": "event_7ca7f0cb2b3c60ca",
+   "position": 8,
+   "capture": 40
+  },
+  {
+   "map_id": "event_7ca7f0cb2b3c60ca",
+   "position": 9,
+   "capture": 40,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "riotsystem",
+    "viyella",
+    "lostcivilization",
+    "vindication",
+    "lastcelebration",
+    "pragmatism",
+    "sheriruthrmx",
+    "viyellastears",
+    "seclusion",
+    "arcanaeden",
+    "arghena",
+    "grievouslady",
+    "battlenoone"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_7ca7f0cb2b3c60ca",
+   "position": 10,
+   "capture": 40,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 1000
+    }
+   ]
+  },
+  {
+   "map_id": "event_7ca7f0cb2b3c60ca",
+   "position": 11,
+   "capture": 20
+  },
+  {
+   "map_id": "event_7ca7f0cb2b3c60ca",
+   "position": 12,
+   "capture": 20
+  },
+  {
+   "map_id": "event_7ca7f0cb2b3c60ca",
+   "position": 13,
+   "capture": 20
+  },
+  {
+   "map_id": "event_7ca7f0cb2b3c60ca",
+   "position": 14,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "riotsystem",
+    "withu",
+    "blaster",
+    "theultimacy",
+    "battlenoone"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_7ca7f0cb2b3c60ca",
+   "position": 15,
+   "capture": 20,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 3
+    }
+   ]
+  },
+  {
+   "map_id": "event_7ca7f0cb2b3c60ca",
+   "position": 16,
+   "capture": 40
+  },
+  {
+   "map_id": "event_7ca7f0cb2b3c60ca",
+   "position": 17,
+   "capture": 40
+  },
+  {
+   "map_id": "event_7ca7f0cb2b3c60ca",
+   "position": 18,
+   "capture": 40,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "riotsystem"
+    }
+   ]
+  },
+  {
+   "map_id": "event_7ca7f0cb2b3c60ca",
+   "position": 19,
+   "capture": 40,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "riotsystem",
+    "viyella",
+    "lostcivilization",
+    "vindication",
+    "lastcelebration",
+    "pragmatism",
+    "sheriruthrmx",
+    "viyellastears",
+    "seclusion",
+    "arcanaeden",
+    "arghena",
+    "grievouslady",
+    "withu",
+    "blaster",
+    "theultimacy",
+    "battlenoone"
+   ]
+  },
+  {
+   "map_id": "event_7ca7f0cb2b3c60ca",
+   "position": 20,
+   "capture": 40,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_7ca7f0cb2b3c60ca",
+   "position": 21,
+   "capture": 60
+  },
+  {
+   "map_id": "event_7ca7f0cb2b3c60ca",
+   "position": 22,
+   "capture": 60
+  },
+  {
+   "map_id": "event_7ca7f0cb2b3c60ca",
+   "position": 23,
+   "capture": 60
+  },
+  {
+   "map_id": "event_7ca7f0cb2b3c60ca",
+   "position": 24,
+   "capture": 60,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "riotsystem",
+    "viyella",
+    "lostcivilization",
+    "vindication",
+    "lastcelebration",
+    "pragmatism",
+    "sheriruthrmx",
+    "viyellastears",
+    "seclusion",
+    "arcanaeden",
+    "arghena",
+    "grievouslady",
+    "withu",
+    "blaster",
+    "theultimacy",
+    "battlenoone"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_7ca7f0cb2b3c60ca",
+   "position": 25,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_course_skip_purchase",
+     "amount": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,778 @@
+{
+ "map_id": "event_966fe214898d227f",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 0,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "single",
+ "require_id": "buchigireberserker",
+ "requires": [
+  {
+   "type": "single",
+   "id": "buchigireberserker"
+  }
+ ],
+ "stamina_cost": 2,
+ "coordinate": "-500,-7300",
+ "step_count": 96,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 0,
+   "capture": 24,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin",
+    "omakeno",
+    "dxfullmetal",
+    "scarletlance",
+    "ouroboros",
+    "gothiveofra",
+    "buchigireberserker"
+   ]
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 1,
+   "capture": 23,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin",
+    "omakeno",
+    "dxfullmetal",
+    "scarletlance",
+    "ouroboros",
+    "gothiveofra",
+    "buchigireberserker"
+   ]
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 2,
+   "capture": 22,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin",
+    "omakeno",
+    "dxfullmetal",
+    "scarletlance",
+    "ouroboros",
+    "gothiveofra",
+    "buchigireberserker"
+   ]
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 3,
+   "capture": 21
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 4,
+   "capture": 20
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 5,
+   "capture": 19
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 6,
+   "capture": 18,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 7,
+   "capture": 17
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 8,
+   "capture": 16
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 9,
+   "capture": 15,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 200
+    }
+   ]
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 10,
+   "capture": 14
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 11,
+   "capture": 13
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 12,
+   "capture": 12,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "gothiveofra",
+    "buchigireberserker"
+   ]
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 13,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "gothiveofra",
+    "buchigireberserker"
+   ]
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 14,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "gothiveofra",
+    "buchigireberserker"
+   ]
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 15,
+   "capture": 9
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 16,
+   "capture": 8
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 17,
+   "capture": 7
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 18,
+   "capture": 6,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 200
+    }
+   ]
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 19,
+   "capture": 5
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 20,
+   "capture": 4
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 21,
+   "capture": 3
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 22,
+   "capture": 2
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 23,
+   "capture": 1,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_groove",
+     "amount": 5
+    }
+   ]
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 24,
+   "capture": 24,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin",
+    "omakeno",
+    "dxfullmetal",
+    "scarletlance",
+    "ouroboros",
+    "gothiveofra",
+    "buchigireberserker"
+   ]
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 25,
+   "capture": 23,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin",
+    "omakeno",
+    "dxfullmetal",
+    "scarletlance",
+    "ouroboros",
+    "gothiveofra",
+    "buchigireberserker"
+   ]
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 26,
+   "capture": 22,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin",
+    "omakeno",
+    "dxfullmetal",
+    "scarletlance",
+    "ouroboros",
+    "gothiveofra",
+    "buchigireberserker"
+   ]
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 27,
+   "capture": 21
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 28,
+   "capture": 20
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 29,
+   "capture": 19
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 30,
+   "capture": 18,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 31,
+   "capture": 17
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 32,
+   "capture": 16
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 33,
+   "capture": 15,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 200
+    }
+   ]
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 34,
+   "capture": 14
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 35,
+   "capture": 13
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 36,
+   "capture": 12,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "gothiveofra",
+    "buchigireberserker"
+   ]
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 37,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "gothiveofra",
+    "buchigireberserker"
+   ]
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 38,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "gothiveofra",
+    "buchigireberserker"
+   ]
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 39,
+   "capture": 9
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 40,
+   "capture": 8
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 41,
+   "capture": 7
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 42,
+   "capture": 6,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 200
+    }
+   ]
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 43,
+   "capture": 5
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 44,
+   "capture": 4
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 45,
+   "capture": 3
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 46,
+   "capture": 2
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 47,
+   "capture": 1,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_groove",
+     "amount": 5
+    }
+   ]
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 48,
+   "capture": 24,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin",
+    "omakeno",
+    "dxfullmetal",
+    "scarletlance",
+    "ouroboros",
+    "gothiveofra",
+    "buchigireberserker"
+   ]
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 49,
+   "capture": 23,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin",
+    "omakeno",
+    "dxfullmetal",
+    "scarletlance",
+    "ouroboros",
+    "gothiveofra",
+    "buchigireberserker"
+   ]
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 50,
+   "capture": 22,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin",
+    "omakeno",
+    "dxfullmetal",
+    "scarletlance",
+    "ouroboros",
+    "gothiveofra",
+    "buchigireberserker"
+   ]
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 51,
+   "capture": 21
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 52,
+   "capture": 20
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 53,
+   "capture": 19
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 54,
+   "capture": 18,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 55,
+   "capture": 17
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 56,
+   "capture": 16
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 57,
+   "capture": 15,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 268
+    }
+   ]
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 58,
+   "capture": 14
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 59,
+   "capture": 13
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 60,
+   "capture": 12,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "gothiveofra",
+    "buchigireberserker"
+   ]
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 61,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "gothiveofra",
+    "buchigireberserker"
+   ]
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 62,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "gothiveofra",
+    "buchigireberserker"
+   ]
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 63,
+   "capture": 9
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 64,
+   "capture": 8
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 65,
+   "capture": 7
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 66,
+   "capture": 6,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 268
+    }
+   ]
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 67,
+   "capture": 5
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 68,
+   "capture": 4
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 69,
+   "capture": 3
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 70,
+   "capture": 2
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 71,
+   "capture": 1,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 5
+    }
+   ]
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 72,
+   "capture": 24,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin",
+    "omakeno",
+    "dxfullmetal",
+    "scarletlance",
+    "ouroboros",
+    "gothiveofra",
+    "buchigireberserker"
+   ]
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 73,
+   "capture": 23,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin",
+    "omakeno",
+    "dxfullmetal",
+    "scarletlance",
+    "ouroboros",
+    "gothiveofra",
+    "buchigireberserker"
+   ]
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 74,
+   "capture": 22,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin",
+    "omakeno",
+    "dxfullmetal",
+    "scarletlance",
+    "ouroboros",
+    "gothiveofra",
+    "buchigireberserker"
+   ]
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 75,
+   "capture": 21
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 76,
+   "capture": 20
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 77,
+   "capture": 19
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 78,
+   "capture": 18,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 79,
+   "capture": 17
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 80,
+   "capture": 16
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 81,
+   "capture": 15,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 268
+    }
+   ]
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 82,
+   "capture": 14
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 83,
+   "capture": 13
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 84,
+   "capture": 12,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "gothiveofra",
+    "buchigireberserker"
+   ]
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 85,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "gothiveofra",
+    "buchigireberserker"
+   ]
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 86,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "gothiveofra",
+    "buchigireberserker"
+   ]
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 87,
+   "capture": 9
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 88,
+   "capture": 8
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 89,
+   "capture": 7
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 90,
+   "capture": 6,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 268
+    }
+   ]
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 91,
+   "capture": 5
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 92,
+   "capture": 4
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 93,
+   "capture": 3
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 94,
+   "capture": 2
+  },
+  {
+   "map_id": "event_966fe214898d227f",
+   "position": 95,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_groove",
+     "amount": 5
+    }
+   ]
+  }
+ ]
+}

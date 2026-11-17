@@ -1,0 +1,115 @@
+{
+ "map_id": "byd_moonheart",
+ "is_legacy": false,
+ "is_beyond": true,
+ "beyond_health": 200,
+ "character_affinity": [
+  4
+ ],
+ "affinity_multiplier": [
+  2.6
+ ],
+ "chapter": 1001,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "chart_unlock",
+ "require_id": "moonheart2",
+ "require_value": 1,
+ "stamina_cost": 1,
+ "coordinate": "900,-650",
+ "step_count": 8,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "byd_moonheart",
+   "position": 0,
+   "capture": 54
+  },
+  {
+   "map_id": "byd_moonheart",
+   "position": 1,
+   "capture": 13,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 120
+    }
+   ]
+  },
+  {
+   "map_id": "byd_moonheart",
+   "position": 2,
+   "capture": 13,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "byd_moonheart",
+   "position": 3,
+   "capture": 40,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 120
+    }
+   ]
+  },
+  {
+   "map_id": "byd_moonheart",
+   "position": 4,
+   "capture": 13,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 120
+    }
+   ]
+  },
+  {
+   "map_id": "byd_moonheart",
+   "position": 5,
+   "capture": 13,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "byd_moonheart",
+   "position": 6,
+   "capture": 54,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 120
+    }
+   ]
+  },
+  {
+   "map_id": "byd_moonheart",
+   "position": 7,
+   "capture": 0,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "moonheart3"
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "moonheart2",
+   "type": "chart_unlock"
+  }
+ ]
+}

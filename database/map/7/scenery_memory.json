@@ -1,0 +1,105 @@
+{
+ "map_id": "scenery_memory",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 7,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "chapter_step",
+ "require_id": "",
+ "require_value": 240,
+ "stamina_cost": 2,
+ "coordinate": "285,0",
+ "step_count": 7,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "scenery_memory",
+   "position": 0,
+   "capture": 6,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "scenery_memory",
+   "position": 1,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "scenery_memory",
+   "position": 2,
+   "capture": 1,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 3
+    }
+   ]
+  },
+  {
+   "map_id": "scenery_memory",
+   "position": 3,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "map_id": "scenery_memory",
+   "position": 4,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 5
+    }
+   ]
+  },
+  {
+   "map_id": "scenery_memory",
+   "position": 5,
+   "capture": 24,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 6
+    }
+   ]
+  },
+  {
+   "map_id": "scenery_memory",
+   "position": 6,
+   "capture": 0,
+   "items": [
+    {
+     "type": "world_unlock",
+     "id": "scenery_chap7"
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "",
+   "type": "chapter_step",
+   "value": 240
+  }
+ ]
+}

@@ -1,0 +1,623 @@
+{
+ "map_id": "event_754154d025ed6de1",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 0,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "",
+ "require_id": "",
+ "stamina_cost": 2,
+ "coordinate": "500,-5800",
+ "step_count": 52,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 0,
+   "capture": 20
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 1,
+   "capture": 24
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 2,
+   "capture": 20
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 3,
+   "capture": 25
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 4,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "seethelights",
+    "scarletlunar",
+    "dualdependency",
+    "lilly",
+    "extradimensional",
+    "dematerialized",
+    "altergate",
+    "chaosblast",
+    "disintegration",
+    "factorder",
+    "incompleteone",
+    "welcomequeen"
+   ]
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 5,
+   "capture": 24
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 6,
+   "capture": 20,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 300
+    }
+   ]
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 7,
+   "capture": 25
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 8,
+   "capture": 20
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 9,
+   "capture": 24
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 10,
+   "capture": 20,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 11,
+   "capture": 25
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 12,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "seethelights",
+    "scarletlunar",
+    "dualdependency",
+    "lilly",
+    "extradimensional",
+    "dematerialized",
+    "altergate",
+    "chaosblast",
+    "disintegration",
+    "factorder",
+    "incompleteone",
+    "welcomequeen"
+   ]
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 13,
+   "capture": 24
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 14,
+   "capture": 20,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 300
+    }
+   ]
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 15,
+   "capture": 25
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 16,
+   "capture": 20
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 17,
+   "capture": 24
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 18,
+   "capture": 20,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 19,
+   "capture": 25
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 20,
+   "capture": 3,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "seethelights",
+    "scarletlunar",
+    "dualdependency",
+    "lilly",
+    "extradimensional",
+    "dematerialized",
+    "altergate",
+    "chaosblast",
+    "disintegration",
+    "factorder",
+    "incompleteone",
+    "welcomequeen"
+   ]
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 21,
+   "capture": 15,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "seethelights",
+    "scarletlunar",
+    "dualdependency",
+    "lilly",
+    "extradimensional",
+    "dematerialized",
+    "altergate",
+    "chaosblast",
+    "disintegration",
+    "factorder",
+    "incompleteone",
+    "welcomequeen"
+   ]
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 22,
+   "capture": 1,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "seethelights",
+    "scarletlunar",
+    "dualdependency",
+    "lilly",
+    "extradimensional",
+    "dematerialized",
+    "altergate",
+    "chaosblast",
+    "disintegration",
+    "factorder",
+    "incompleteone",
+    "welcomequeen"
+   ]
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 23,
+   "capture": 12,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "seethelights",
+    "scarletlunar",
+    "dualdependency",
+    "lilly",
+    "extradimensional",
+    "dematerialized",
+    "altergate",
+    "chaosblast",
+    "disintegration",
+    "factorder",
+    "incompleteone",
+    "welcomequeen"
+   ]
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 24,
+   "capture": 5,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "seethelights",
+    "scarletlunar",
+    "dualdependency",
+    "lilly",
+    "extradimensional",
+    "dematerialized",
+    "altergate",
+    "chaosblast",
+    "disintegration",
+    "factorder",
+    "incompleteone",
+    "welcomequeen"
+   ]
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 25,
+   "capture": 19,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "seethelights",
+    "scarletlunar",
+    "dualdependency",
+    "lilly",
+    "extradimensional",
+    "dematerialized",
+    "altergate",
+    "chaosblast",
+    "disintegration",
+    "factorder",
+    "incompleteone",
+    "welcomequeen"
+   ]
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 26,
+   "capture": 3,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "seethelights",
+    "scarletlunar",
+    "dualdependency",
+    "lilly",
+    "extradimensional",
+    "dematerialized",
+    "altergate",
+    "chaosblast",
+    "disintegration",
+    "factorder",
+    "incompleteone",
+    "welcomequeen"
+   ]
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 27,
+   "capture": 5,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "seethelights",
+    "scarletlunar",
+    "dualdependency",
+    "lilly",
+    "extradimensional",
+    "dematerialized",
+    "altergate",
+    "chaosblast",
+    "disintegration",
+    "factorder",
+    "incompleteone",
+    "welcomequeen"
+   ]
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 28,
+   "capture": 14,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "seethelights",
+    "scarletlunar",
+    "dualdependency",
+    "lilly",
+    "extradimensional",
+    "dematerialized",
+    "altergate",
+    "chaosblast",
+    "disintegration",
+    "factorder",
+    "incompleteone",
+    "welcomequeen"
+   ]
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 29,
+   "capture": 3,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "seethelights",
+    "scarletlunar",
+    "dualdependency",
+    "lilly",
+    "extradimensional",
+    "dematerialized",
+    "altergate",
+    "chaosblast",
+    "disintegration",
+    "factorder",
+    "incompleteone",
+    "welcomequeen"
+   ]
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 30,
+   "capture": 5,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "seethelights",
+    "scarletlunar",
+    "dualdependency",
+    "lilly",
+    "extradimensional",
+    "dematerialized",
+    "altergate",
+    "chaosblast",
+    "disintegration",
+    "factorder",
+    "incompleteone",
+    "welcomequeen"
+   ]
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 31,
+   "capture": 20,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "disintegration"
+    }
+   ]
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 32,
+   "capture": 24
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 33,
+   "capture": 20,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 34,
+   "capture": 25
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 35,
+   "capture": 20
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 36,
+   "capture": 24
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 37,
+   "capture": 20,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 400
+    }
+   ]
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 38,
+   "capture": 25
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 39,
+   "capture": 20
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 40,
+   "capture": 24
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 41,
+   "capture": 20,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 400
+    }
+   ]
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 42,
+   "capture": 25
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 43,
+   "capture": 20
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 44,
+   "capture": 24
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 45,
+   "capture": 1,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "seethelights",
+    "scarletlunar",
+    "dualdependency",
+    "lilly",
+    "extradimensional",
+    "dematerialized",
+    "altergate",
+    "chaosblast",
+    "disintegration",
+    "factorder",
+    "incompleteone",
+    "welcomequeen"
+   ]
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 46,
+   "capture": 18,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "seethelights",
+    "scarletlunar",
+    "dualdependency",
+    "lilly",
+    "extradimensional",
+    "dematerialized",
+    "altergate",
+    "chaosblast",
+    "disintegration",
+    "factorder",
+    "incompleteone",
+    "welcomequeen"
+   ]
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 47,
+   "capture": 3,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "seethelights",
+    "scarletlunar",
+    "dualdependency",
+    "lilly",
+    "extradimensional",
+    "dematerialized",
+    "altergate",
+    "chaosblast",
+    "disintegration",
+    "factorder",
+    "incompleteone",
+    "welcomequeen"
+   ]
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 48,
+   "capture": 1,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "seethelights",
+    "scarletlunar",
+    "dualdependency",
+    "lilly",
+    "extradimensional",
+    "dematerialized",
+    "altergate",
+    "chaosblast",
+    "disintegration",
+    "factorder",
+    "incompleteone",
+    "welcomequeen"
+   ]
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 49,
+   "capture": 5,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "seethelights",
+    "scarletlunar",
+    "dualdependency",
+    "lilly",
+    "extradimensional",
+    "dematerialized",
+    "altergate",
+    "chaosblast",
+    "disintegration",
+    "factorder",
+    "incompleteone",
+    "welcomequeen"
+   ]
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 50,
+   "capture": 1,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "seethelights",
+    "scarletlunar",
+    "dualdependency",
+    "lilly",
+    "extradimensional",
+    "dematerialized",
+    "altergate",
+    "chaosblast",
+    "disintegration",
+    "factorder",
+    "incompleteone",
+    "welcomequeen"
+   ]
+  },
+  {
+   "map_id": "event_754154d025ed6de1",
+   "position": 51,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_course_skip_purchase",
+     "amount": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,659 @@
+{
+ "map_id": "avantraze_event",
+ "is_legacy": true,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 2,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "single",
+ "require_id": "avantraze",
+ "require_value": 1,
+ "stamina_cost": 1,
+ "coordinate": "120,200",
+ "step_count": 76,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "avantraze_event",
+   "position": 0,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "avantraze"
+   ]
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 1,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 2,
+   "capture": 20
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 3,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 4,
+   "capture": 20
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 5,
+   "capture": 10,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 6,
+   "capture": 20
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 7,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 8,
+   "capture": 20
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 9,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 10,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "avantraze"
+   ]
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 11,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 110
+    }
+   ]
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 12,
+   "capture": 20
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 13,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 110
+    }
+   ]
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 14,
+   "capture": 20
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 15,
+   "capture": 10,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 16,
+   "capture": 20
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 17,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 110
+    }
+   ]
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 18,
+   "capture": 20
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 19,
+   "capture": 10,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 20,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "avantraze"
+   ]
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 21,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 120
+    }
+   ]
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 22,
+   "capture": 20
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 23,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 120
+    }
+   ]
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 24,
+   "capture": 20
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 25,
+   "capture": 10,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 26,
+   "capture": 20
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 27,
+   "capture": 10,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 28,
+   "capture": 20
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 29,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 120
+    }
+   ]
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 30,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "avantraze"
+   ]
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 31,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 130
+    }
+   ]
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 32,
+   "capture": 20
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 33,
+   "capture": 10,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 34,
+   "capture": 20
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 35,
+   "capture": 10,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 36,
+   "capture": 20
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 37,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 130
+    }
+   ]
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 38,
+   "capture": 20
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 39,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 130
+    }
+   ]
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 40,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "avantraze"
+   ]
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 41,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 140
+    }
+   ]
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 42,
+   "capture": 20
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 43,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 140
+    }
+   ]
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 44,
+   "capture": 20
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 45,
+   "capture": 10,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 46,
+   "capture": 20
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 47,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 140
+    }
+   ]
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 48,
+   "capture": 20
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 49,
+   "capture": 10,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 50,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "avantraze"
+   ]
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 51,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 150
+    }
+   ]
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 52,
+   "capture": 20
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 53,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 150
+    }
+   ]
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 54,
+   "capture": 20
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 55,
+   "capture": 10,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 56,
+   "capture": 20
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 57,
+   "capture": 10,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 58,
+   "capture": 20
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 59,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 150
+    }
+   ]
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 60,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "avantraze"
+   ]
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 61,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 160
+    }
+   ]
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 62,
+   "capture": 20
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 63,
+   "capture": 10,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 64,
+   "capture": 20
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 65,
+   "capture": 10,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 66,
+   "capture": 20
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 67,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 160
+    }
+   ]
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 68,
+   "capture": 20
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 69,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 160
+    }
+   ]
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 70,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "avantraze"
+   ]
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 71,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 170
+    }
+   ]
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 72,
+   "capture": 20
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 73,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 170
+    }
+   ]
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 74,
+   "capture": 20
+  },
+  {
+   "map_id": "avantraze_event",
+   "position": 75,
+   "capture": 0,
+   "items": [
+    {
+     "type": "character",
+     "id": "33"
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "avantraze",
+   "type": "single"
+  }
+ ]
+}

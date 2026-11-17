@@ -1,0 +1,193 @@
+{
+ "map_id": "tempestissimo",
+ "is_legacy": true,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 5,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "pack",
+ "require_id": "vs",
+ "require_value": 1,
+ "stamina_cost": 0,
+ "coordinate": "-150,200",
+ "step_count": 16,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "tempestissimo",
+   "position": 0,
+   "capture": 8,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "tempestissimo"
+   ]
+  },
+  {
+   "map_id": "tempestissimo",
+   "position": 1,
+   "capture": 8,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "equilibrium",
+    "antagonism",
+    "lostdesire",
+    "dantalion",
+    "ifi",
+    "tempestissimo",
+    "arcahv"
+   ]
+  },
+  {
+   "map_id": "tempestissimo",
+   "position": 2,
+   "capture": 8,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "equilibrium",
+    "antagonism",
+    "lostdesire",
+    "dantalion",
+    "ifi",
+    "tempestissimo",
+    "arcahv"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "tempestissimo",
+   "position": 3,
+   "capture": 1,
+   "items": [
+    {
+     "type": "character",
+     "id": "35"
+    }
+   ]
+  },
+  {
+   "map_id": "tempestissimo",
+   "position": 4,
+   "capture": 1
+  },
+  {
+   "map_id": "tempestissimo",
+   "position": 5,
+   "capture": 1
+  },
+  {
+   "map_id": "tempestissimo",
+   "position": 6,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "equilibrium",
+    "antagonism",
+    "lostdesire",
+    "dantalion",
+    "ifi",
+    "tempestissimo",
+    "arcahv"
+   ]
+  },
+  {
+   "map_id": "tempestissimo",
+   "position": 7,
+   "capture": 3
+  },
+  {
+   "map_id": "tempestissimo",
+   "position": 8,
+   "capture": 5
+  },
+  {
+   "map_id": "tempestissimo",
+   "position": 9,
+   "capture": 7,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "equilibrium",
+    "antagonism",
+    "lostdesire",
+    "dantalion",
+    "ifi",
+    "tempestissimo",
+    "arcahv"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "tempestissimo",
+   "position": 10,
+   "capture": 8
+  },
+  {
+   "map_id": "tempestissimo",
+   "position": 11,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "equilibrium",
+    "antagonism",
+    "lostdesire",
+    "dantalion",
+    "ifi",
+    "tempestissimo",
+    "arcahv"
+   ]
+  },
+  {
+   "map_id": "tempestissimo",
+   "position": 12,
+   "capture": 12
+  },
+  {
+   "map_id": "tempestissimo",
+   "position": 13,
+   "capture": 13
+  },
+  {
+   "map_id": "tempestissimo",
+   "position": 14,
+   "capture": 15,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "equilibrium",
+    "antagonism",
+    "lostdesire",
+    "dantalion",
+    "ifi",
+    "tempestissimo",
+    "arcahv"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "tempestissimo",
+   "position": 15,
+   "capture": 0,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 1000
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "vs",
+   "type": "pack"
+  }
+ ],
+ "require_localunlock_challengeid": "tempestissimo"
+}

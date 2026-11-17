@@ -1,0 +1,518 @@
+{
+ "map_id": "event_654ff837aa19494d",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 0,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "",
+ "require_id": "",
+ "stamina_cost": 2,
+ "coordinate": "500,-5300",
+ "step_count": 54,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 0,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "blackmirror",
+    "rabbitintheblackroom",
+    "blackterritory",
+    "blacklotus",
+    "blackmind",
+    "hallofmirrors",
+    "givemeanightmare",
+    "yourbestnightmare"
+   ]
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 1,
+   "capture": 19
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 2,
+   "capture": 18
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 3,
+   "capture": 17
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 4,
+   "capture": 16
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 5,
+   "capture": 15,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 200
+    }
+   ]
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 6,
+   "capture": 14
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 7,
+   "capture": 13
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 8,
+   "capture": 12
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 9,
+   "capture": 11
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 10,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 200
+    }
+   ]
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 11,
+   "capture": 9
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 12,
+   "capture": 8
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 13,
+   "capture": 7
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 14,
+   "capture": 6,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 15,
+   "capture": 5,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "blackmirror",
+    "rabbitintheblackroom",
+    "blackterritory",
+    "blacklotus",
+    "blackmind",
+    "hallofmirrors",
+    "givemeanightmare",
+    "yourbestnightmare"
+   ]
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 16,
+   "capture": 4,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "blackmirror",
+    "rabbitintheblackroom",
+    "blackterritory",
+    "blacklotus",
+    "blackmind",
+    "hallofmirrors",
+    "givemeanightmare",
+    "yourbestnightmare"
+   ]
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 17,
+   "capture": 3,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "blackmirror",
+    "rabbitintheblackroom",
+    "blackterritory",
+    "blacklotus",
+    "blackmind",
+    "hallofmirrors",
+    "givemeanightmare",
+    "yourbestnightmare"
+   ]
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 18,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "blackmirror",
+    "rabbitintheblackroom",
+    "blackterritory",
+    "blacklotus",
+    "blackmind",
+    "hallofmirrors",
+    "givemeanightmare",
+    "yourbestnightmare"
+   ]
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 19,
+   "capture": 1,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "blackmirror",
+    "rabbitintheblackroom",
+    "blackterritory",
+    "blacklotus",
+    "blackmind",
+    "hallofmirrors",
+    "givemeanightmare",
+    "yourbestnightmare"
+   ]
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 20,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 21,
+   "capture": 1,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "blackmirror",
+    "rabbitintheblackroom",
+    "blackterritory",
+    "blacklotus",
+    "blackmind",
+    "hallofmirrors",
+    "givemeanightmare",
+    "yourbestnightmare"
+   ]
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 22,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "blackmirror",
+    "rabbitintheblackroom",
+    "blackterritory",
+    "blacklotus",
+    "blackmind",
+    "hallofmirrors",
+    "givemeanightmare",
+    "yourbestnightmare"
+   ]
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 23,
+   "capture": 3,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "blackmirror",
+    "rabbitintheblackroom",
+    "blackterritory",
+    "blacklotus",
+    "blackmind",
+    "hallofmirrors",
+    "givemeanightmare",
+    "yourbestnightmare"
+   ]
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 24,
+   "capture": 4,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "blackmirror",
+    "rabbitintheblackroom",
+    "blackterritory",
+    "blacklotus",
+    "blackmind",
+    "hallofmirrors",
+    "givemeanightmare",
+    "yourbestnightmare"
+   ]
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 25,
+   "capture": 5,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "blackmirror",
+    "rabbitintheblackroom",
+    "blackterritory",
+    "blacklotus",
+    "blackmind",
+    "hallofmirrors",
+    "givemeanightmare",
+    "yourbestnightmare"
+   ]
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 26,
+   "capture": 6,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 27,
+   "capture": 7
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 28,
+   "capture": 8
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 29,
+   "capture": 9
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 30,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 200
+    }
+   ]
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 31,
+   "capture": 11
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 32,
+   "capture": 12
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 33,
+   "capture": 13
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 34,
+   "capture": 14
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 35,
+   "capture": 15,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 200
+    }
+   ]
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 36,
+   "capture": 16
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 37,
+   "capture": 17
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 38,
+   "capture": 18
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 39,
+   "capture": 19
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 40,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "blackmirror",
+    "rabbitintheblackroom",
+    "blackterritory",
+    "blacklotus",
+    "blackmind",
+    "hallofmirrors",
+    "givemeanightmare",
+    "yourbestnightmare"
+   ]
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 41,
+   "capture": 21
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 42,
+   "capture": 22
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 43,
+   "capture": 23
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 44,
+   "capture": 24
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 45,
+   "capture": 25,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "blackmirror"
+    }
+   ],
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "blackmirror",
+    "crimsonquartz",
+    "gensounosatellite",
+    "hellohell",
+    "epicurus",
+    "hiirogekka",
+    "overdrive",
+    "matenrou",
+    "lostemotion",
+    "lostintheabyss",
+    "sacrifice",
+    "tsukinimurakumo",
+    "ultimatetaste"
+   ]
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 46,
+   "capture": 30
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 47,
+   "capture": 35
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 48,
+   "capture": 40
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 49,
+   "capture": 45
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 50,
+   "capture": 50,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 500
+    }
+   ]
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 51,
+   "capture": 55
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 52,
+   "capture": 60,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "blackmirror",
+    "crimsonquartz",
+    "gensounosatellite",
+    "hellohell",
+    "epicurus",
+    "hiirogekka",
+    "overdrive",
+    "matenrou",
+    "lostemotion",
+    "lostintheabyss",
+    "sacrifice",
+    "tsukinimurakumo",
+    "ultimatetaste"
+   ]
+  },
+  {
+   "map_id": "event_654ff837aa19494d",
+   "position": 53,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_course_skip_purchase",
+     "amount": 1
+    }
+   ]
+  }
+ ]
+}

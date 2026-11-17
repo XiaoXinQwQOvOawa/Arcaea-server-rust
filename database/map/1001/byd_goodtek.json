@@ -1,0 +1,235 @@
+{
+ "map_id": "byd_goodtek",
+ "is_legacy": false,
+ "is_beyond": true,
+ "beyond_health": 250,
+ "character_affinity": [
+  0,
+  1
+ ],
+ "affinity_multiplier": [
+  2.5,
+  1.5
+ ],
+ "chapter": 1001,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "chart_unlock",
+ "require_id": "goodtek2",
+ "require_value": 1,
+ "stamina_cost": 1,
+ "coordinate": "900,650",
+ "step_count": 34,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "byd_goodtek",
+   "position": 0,
+   "capture": 8
+  },
+  {
+   "map_id": "byd_goodtek",
+   "position": 1,
+   "capture": 8
+  },
+  {
+   "map_id": "byd_goodtek",
+   "position": 2,
+   "capture": 8,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "byd_goodtek",
+   "position": 3,
+   "capture": 8
+  },
+  {
+   "map_id": "byd_goodtek",
+   "position": 4,
+   "capture": 8
+  },
+  {
+   "map_id": "byd_goodtek",
+   "position": 5,
+   "capture": 8
+  },
+  {
+   "map_id": "byd_goodtek",
+   "position": 6,
+   "capture": 8
+  },
+  {
+   "map_id": "byd_goodtek",
+   "position": 7,
+   "capture": 8
+  },
+  {
+   "map_id": "byd_goodtek",
+   "position": 8,
+   "capture": 8
+  },
+  {
+   "map_id": "byd_goodtek",
+   "position": 9,
+   "capture": 8
+  },
+  {
+   "map_id": "byd_goodtek",
+   "position": 10,
+   "capture": 8,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 250
+    }
+   ]
+  },
+  {
+   "map_id": "byd_goodtek",
+   "position": 11,
+   "capture": 8
+  },
+  {
+   "map_id": "byd_goodtek",
+   "position": 12,
+   "capture": 8
+  },
+  {
+   "map_id": "byd_goodtek",
+   "position": 13,
+   "capture": 8
+  },
+  {
+   "map_id": "byd_goodtek",
+   "position": 14,
+   "capture": 8
+  },
+  {
+   "map_id": "byd_goodtek",
+   "position": 15,
+   "capture": 8
+  },
+  {
+   "map_id": "byd_goodtek",
+   "position": 16,
+   "capture": 8
+  },
+  {
+   "map_id": "byd_goodtek",
+   "position": 17,
+   "capture": 8
+  },
+  {
+   "map_id": "byd_goodtek",
+   "position": 18,
+   "capture": 8
+  },
+  {
+   "map_id": "byd_goodtek",
+   "position": 19,
+   "capture": 7
+  },
+  {
+   "map_id": "byd_goodtek",
+   "position": 20,
+   "capture": 7
+  },
+  {
+   "map_id": "byd_goodtek",
+   "position": 21,
+   "capture": 7
+  },
+  {
+   "map_id": "byd_goodtek",
+   "position": 22,
+   "capture": 7
+  },
+  {
+   "map_id": "byd_goodtek",
+   "position": 23,
+   "capture": 7
+  },
+  {
+   "map_id": "byd_goodtek",
+   "position": 24,
+   "capture": 7,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "byd_goodtek",
+   "position": 25,
+   "capture": 7
+  },
+  {
+   "map_id": "byd_goodtek",
+   "position": 26,
+   "capture": 7
+  },
+  {
+   "map_id": "byd_goodtek",
+   "position": 27,
+   "capture": 7
+  },
+  {
+   "map_id": "byd_goodtek",
+   "position": 28,
+   "capture": 7
+  },
+  {
+   "map_id": "byd_goodtek",
+   "position": 29,
+   "capture": 7
+  },
+  {
+   "map_id": "byd_goodtek",
+   "position": 30,
+   "capture": 7
+  },
+  {
+   "map_id": "byd_goodtek",
+   "position": 31,
+   "capture": 7,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 275
+    }
+   ]
+  },
+  {
+   "map_id": "byd_goodtek",
+   "position": 32,
+   "capture": 7
+  },
+  {
+   "map_id": "byd_goodtek",
+   "position": 33,
+   "capture": 0,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "goodtek3"
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "goodtek2",
+   "type": "chart_unlock"
+  }
+ ]
+}

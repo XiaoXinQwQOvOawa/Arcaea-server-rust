@@ -1,0 +1,112 @@
+{
+ "map_id": "byd_chain_4_2",
+ "is_legacy": false,
+ "is_beyond": true,
+ "beyond_health": 250,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 2003,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "chart_unlock",
+ "require_id": [
+  "saintorsinner2",
+  "kyogenkigo3"
+ ],
+ "require_value": 1,
+ "stamina_cost": 3,
+ "coordinate": "-280,0",
+ "step_count": 8,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "byd_chain_4_2",
+   "position": 0,
+   "capture": 36
+  },
+  {
+   "map_id": "byd_chain_4_2",
+   "position": 1,
+   "capture": 36
+  },
+  {
+   "map_id": "byd_chain_4_2",
+   "position": 2,
+   "capture": 36,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "byd_chain_4_2",
+   "position": 3,
+   "capture": 36,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "byd_chain_4_2",
+   "position": 4,
+   "capture": 36,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 800
+    }
+   ]
+  },
+  {
+   "map_id": "byd_chain_4_2",
+   "position": 5,
+   "capture": 35,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "byd_chain_4_2",
+   "position": 6,
+   "capture": 35
+  },
+  {
+   "map_id": "byd_chain_4_2",
+   "position": 7,
+   "capture": 0,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "saintorsinner3"
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "saintorsinner2",
+   "type": "chart_unlock"
+  },
+  {
+   "id": "kyogenkigo3",
+   "type": "chart_unlock"
+  }
+ ],
+ "chain_info": {
+  "id": "beyond_chain_4",
+  "index": 2
+ },
+ "new_law": "bonus_bg_prelude_conflict"
+}

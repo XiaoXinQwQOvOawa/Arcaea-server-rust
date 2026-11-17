@@ -1,0 +1,90 @@
+{
+ "map_id": "byd_redandblue",
+ "is_legacy": false,
+ "is_beyond": true,
+ "beyond_health": 300,
+ "character_affinity": [
+  2,
+  3,
+  23
+ ],
+ "affinity_multiplier": [
+  3.2,
+  2,
+  1.6
+ ],
+ "chapter": 1001,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "chart_unlock",
+ "require_id": "redandblue2",
+ "require_value": 1,
+ "stamina_cost": 1,
+ "coordinate": "1000,0",
+ "step_count": 6,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "byd_redandblue",
+   "position": 0,
+   "capture": 60
+  },
+  {
+   "map_id": "byd_redandblue",
+   "position": 1,
+   "capture": 60,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 401
+    }
+   ]
+  },
+  {
+   "map_id": "byd_redandblue",
+   "position": 2,
+   "capture": 60,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 401
+    }
+   ]
+  },
+  {
+   "map_id": "byd_redandblue",
+   "position": 3,
+   "capture": 60
+  },
+  {
+   "map_id": "byd_redandblue",
+   "position": 4,
+   "capture": 60,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 9
+    }
+   ]
+  },
+  {
+   "map_id": "byd_redandblue",
+   "position": 5,
+   "capture": 0,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "redandblue3"
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "redandblue2",
+   "type": "chart_unlock"
+  }
+ ]
+}

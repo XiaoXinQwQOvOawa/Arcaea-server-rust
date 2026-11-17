@@ -1,0 +1,655 @@
+{
+ "map_id": "tairitsu_tech",
+ "is_legacy": true,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 1,
+ "available_from": -1,
+ "available_to": 2106124800000,
+ "is_repeatable": false,
+ "require_type": "",
+ "require_id": "",
+ "require_value": 1,
+ "stamina_cost": 0,
+ "coordinate": "270,-150",
+ "step_count": 91,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "tairitsu_tech",
+   "position": 0,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 1,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 2,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 3,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 4,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 5,
+   "capture": 1,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "lucifer"
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 6,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 7,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 8,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 9,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 10,
+   "capture": 1,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 11,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 12,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 13,
+   "capture": 1,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "lucifer"
+   ]
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 14,
+   "capture": 1,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "lucifer"
+   ]
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 15,
+   "capture": 1,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 50
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 16,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 17,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 18,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 19,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 20,
+   "capture": 1,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 21,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 22,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 23,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 24,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 25,
+   "capture": 1,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 26,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 27,
+   "capture": 1,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 28,
+   "capture": 1,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "lucifer"
+   ]
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 29,
+   "capture": 1,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "lucifer"
+   ]
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 30,
+   "capture": 1,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "anokumene"
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 31,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 32,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 33,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 34,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 35,
+   "capture": 1,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 36,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 37,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 38,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 39,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 40,
+   "capture": 1,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 41,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 42,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 43,
+   "capture": 1,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "anokumene"
+   ]
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 44,
+   "capture": 1,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "anokumene"
+   ]
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 45,
+   "capture": 1,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 50
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 46,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 47,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 48,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 49,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 50,
+   "capture": 1,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 51,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 52,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 53,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 54,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 55,
+   "capture": 1,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 56,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 57,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 58,
+   "capture": 1,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "anokumene"
+   ]
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 59,
+   "capture": 1,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "anokumene"
+   ]
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 60,
+   "capture": 1,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 50
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 61,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 62,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 63,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 64,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 65,
+   "capture": 1,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 66,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 67,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 68,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 69,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 70,
+   "capture": 1,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 71,
+   "capture": 1,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "lucifer"
+   ]
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 72,
+   "capture": 1,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "lucifer"
+   ]
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 73,
+   "capture": 1,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "anokumene"
+   ]
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 74,
+   "capture": 1,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "anokumene"
+   ]
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 75,
+   "capture": 17,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "ignotus"
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 76,
+   "capture": 17
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 77,
+   "capture": 17
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 78,
+   "capture": 17
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 79,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "babaroque"
+   ]
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 80,
+   "capture": 17,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_desolate",
+     "amount": 5
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 81,
+   "capture": 25
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 82,
+   "capture": 25
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 83,
+   "capture": 25
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 84,
+   "capture": 25,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "shadesoflight"
+   ]
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 85,
+   "capture": 25,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_desolate",
+     "amount": 5
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 86,
+   "capture": 33
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 87,
+   "capture": 33
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 88,
+   "capture": 33
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 89,
+   "capture": 33,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "kanagawa"
+   ]
+  },
+  {
+   "map_id": "tairitsu_tech",
+   "position": 90,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_desolate",
+     "amount": 5
+    }
+   ]
+  }
+ ]
+}

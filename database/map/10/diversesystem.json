@@ -1,0 +1,94 @@
+{
+ "map_id": "diversesystem",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 10,
+ "available_from": -1,
+ "available_to": 2106124800000,
+ "is_repeatable": false,
+ "require_type": "pack",
+ "require_id": "diversesystem",
+ "require_value": 1,
+ "stamina_cost": 2,
+ "coordinate": "0,-150",
+ "step_count": 11,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "diversesystem",
+   "position": 0,
+   "capture": 10
+  },
+  {
+   "map_id": "diversesystem",
+   "position": 1,
+   "capture": 10
+  },
+  {
+   "map_id": "diversesystem",
+   "position": 2,
+   "capture": 10
+  },
+  {
+   "map_id": "diversesystem",
+   "position": 3,
+   "capture": 10
+  },
+  {
+   "map_id": "diversesystem",
+   "position": 4,
+   "capture": 10
+  },
+  {
+   "map_id": "diversesystem",
+   "position": 5,
+   "capture": 10
+  },
+  {
+   "map_id": "diversesystem",
+   "position": 6,
+   "capture": 10
+  },
+  {
+   "map_id": "diversesystem",
+   "position": 7,
+   "capture": 10
+  },
+  {
+   "map_id": "diversesystem",
+   "position": 8,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 250
+    }
+   ]
+  },
+  {
+   "map_id": "diversesystem",
+   "position": 9,
+   "capture": 10
+  },
+  {
+   "map_id": "diversesystem",
+   "position": 10,
+   "capture": 0,
+   "items": [
+    {
+     "type": "character",
+     "id": "101"
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "diversesystem",
+   "type": "pack"
+  }
+ ]
+}

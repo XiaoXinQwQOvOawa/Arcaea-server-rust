@@ -1,0 +1,203 @@
+{
+ "map_id": "diein",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 10,
+ "available_from": -1,
+ "available_to": 2106124800000,
+ "is_repeatable": false,
+ "require_type": "pack",
+ "require_id": "",
+ "require_value": 1,
+ "stamina_cost": 2,
+ "coordinate": "200,150",
+ "step_count": 21,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "diein",
+   "position": 0,
+   "capture": 24
+  },
+  {
+   "map_id": "diein",
+   "position": 1,
+   "capture": 25
+  },
+  {
+   "map_id": "diein",
+   "position": 2,
+   "capture": 26
+  },
+  {
+   "map_id": "diein",
+   "position": 3,
+   "capture": 28
+  },
+  {
+   "map_id": "diein",
+   "position": 4,
+   "capture": 24,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "ladymadestar",
+    "uad",
+    "endmoonlight",
+    "oblivion",
+    "nightmare",
+    "iwantyou",
+    "blythe",
+    "syriana",
+    "liar",
+    "wereallgonnadie",
+    "tictactoe",
+    "dontdie",
+    "wontbackdown"
+   ]
+  },
+  {
+   "map_id": "diein",
+   "position": 5,
+   "capture": 25,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 400
+    }
+   ]
+  },
+  {
+   "map_id": "diein",
+   "position": 6,
+   "capture": 26
+  },
+  {
+   "map_id": "diein",
+   "position": 7,
+   "capture": 28
+  },
+  {
+   "map_id": "diein",
+   "position": 8,
+   "capture": 24
+  },
+  {
+   "map_id": "diein",
+   "position": 9,
+   "capture": 25,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "ladymadestar",
+    "uad",
+    "endmoonlight",
+    "oblivion",
+    "nightmare",
+    "iwantyou",
+    "blythe",
+    "syriana",
+    "liar",
+    "wereallgonnadie"
+   ]
+  },
+  {
+   "map_id": "diein",
+   "position": 10,
+   "capture": 26,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "diein",
+   "position": 11,
+   "capture": 28
+  },
+  {
+   "map_id": "diein",
+   "position": 12,
+   "capture": 24
+  },
+  {
+   "map_id": "diein",
+   "position": 13,
+   "capture": 25
+  },
+  {
+   "map_id": "diein",
+   "position": 14,
+   "capture": 26,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "oblivion",
+    "nightmare",
+    "blythe",
+    "liar",
+    "wereallgonnadie"
+   ]
+  },
+  {
+   "map_id": "diein",
+   "position": 15,
+   "capture": 28,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 800
+    }
+   ]
+  },
+  {
+   "map_id": "diein",
+   "position": 16,
+   "capture": 24
+  },
+  {
+   "map_id": "diein",
+   "position": 17,
+   "capture": 25
+  },
+  {
+   "map_id": "diein",
+   "position": 18,
+   "capture": 26
+  },
+  {
+   "map_id": "diein",
+   "position": 19,
+   "capture": 28,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "nightmare",
+    "wereallgonnadie"
+   ]
+  },
+  {
+   "map_id": "diein",
+   "position": 20,
+   "capture": 0,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "diein"
+    }
+   ]
+  }
+ ],
+ "requires_any": [
+  {
+   "id": "djmax",
+   "type": "pack"
+  },
+  {
+   "id": "djmax_append_1",
+   "type": "pack"
+  }
+ ]
+}

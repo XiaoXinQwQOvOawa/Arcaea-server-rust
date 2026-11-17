@@ -1,0 +1,1386 @@
+{
+ "map_id": "hikari_happy",
+ "is_legacy": true,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 1,
+ "available_from": -1,
+ "available_to": 2106124800000,
+ "is_repeatable": false,
+ "require_type": "fragment",
+ "require_id": "",
+ "require_value": 200,
+ "stamina_cost": 0,
+ "coordinate": "270,150",
+ "step_count": 156,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "hikari_happy",
+   "position": 0,
+   "capture": 1
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 1,
+   "capture": 1
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 2,
+   "capture": 1
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 3,
+   "capture": 1
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 4,
+   "capture": 1
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 5,
+   "capture": 1,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 6,
+   "capture": 1
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 7,
+   "capture": 1
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 8,
+   "capture": 1
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 9,
+   "capture": 1
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 10,
+   "capture": 2,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "harutopia"
+    }
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 11,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 12,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 13,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 14,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 15,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 16,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 17,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 18,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "harutopia"
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 19,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "harutopia"
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 20,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 50
+    }
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 21,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 22,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 23,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 24,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 25,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 26,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 27,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 28,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 29,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 30,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 31,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 32,
+   "capture": 2,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 33,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "harutopia"
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 34,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "harutopia"
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 35,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 50
+    }
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 36,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 37,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 38,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 39,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 40,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 41,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 42,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 43,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 44,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 45,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 46,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 47,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 48,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 49,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 50,
+   "capture": 2,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 51,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 52,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 53,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "harutopia"
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 54,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "harutopia"
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 55,
+   "capture": 2,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "goodtek"
+    }
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 56,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 57,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 58,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 59,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 60,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 61,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 62,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 63,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 64,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 65,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 66,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 67,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 68,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "goodtek"
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 69,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "goodtek"
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 70,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 50
+    }
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 71,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 72,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 73,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 74,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 75,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 76,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 77,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 78,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 79,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 80,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 81,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 82,
+   "capture": 2,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 83,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "goodtek"
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 84,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "goodtek"
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 85,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 50
+    }
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 86,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 87,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 88,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 89,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 90,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 91,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 92,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 93,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 94,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 95,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 96,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 97,
+   "capture": 2,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 98,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "goodtek"
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 99,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "goodtek"
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 100,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 50
+    }
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 101,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 102,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 103,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 104,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 105,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 106,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 107,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 108,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 109,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 110,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 111,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 112,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 113,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 114,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 115,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 116,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 117,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 118,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 119,
+   "capture": 2
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 120,
+   "capture": 2,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 121,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "harutopia"
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 122,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "harutopia"
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 123,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "goodtek"
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 124,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "goodtek"
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 125,
+   "capture": 4,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "dreaminattraction"
+    }
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 126,
+   "capture": 4
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 127,
+   "capture": 4
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 128,
+   "capture": 4
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 129,
+   "capture": 4
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 130,
+   "capture": 4,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 4
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 131,
+   "capture": 4,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "harutopia",
+    "goodtek",
+    "dreaminattraction"
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 132,
+   "capture": 4,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "harutopia",
+    "goodtek",
+    "dreaminattraction"
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 133,
+   "capture": 4,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "harutopia",
+    "goodtek",
+    "dreaminattraction"
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 134,
+   "capture": 4,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "harutopia",
+    "goodtek",
+    "dreaminattraction"
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 135,
+   "capture": 12,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_hollow",
+     "amount": 5
+    }
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 136,
+   "capture": 12
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 137,
+   "capture": 12
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 138,
+   "capture": 12
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 139,
+   "capture": 12
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 140,
+   "capture": 12,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 4
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 141,
+   "capture": 12,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "sayonarahatsukoi",
+    "lostcivilization",
+    "goodtek",
+    "rise",
+    "lucifer",
+    "fairytale",
+    "babaroque",
+    "snowwhite",
+    "shadesoflight",
+    "vexaria",
+    "qualia",
+    "dement",
+    "dandelion",
+    "anokumene",
+    "infinityheaven",
+    "brandnewworld",
+    "chronostasis",
+    "kanagawa",
+    "clotho",
+    "ignotus",
+    "harutopia",
+    "rabbitintheblackroom",
+    "dreaminattraction",
+    "redandblue",
+    "onelastdrive",
+    "syro",
+    "reinvent",
+    "blaster",
+    "cyberneciacatharsis",
+    "inkarusi",
+    "suomi",
+    "bookmaker",
+    "darakunosono",
+    "nhelv",
+    "espebranch",
+    "purgatorium",
+    "rugie",
+    "revixy",
+    "grimheart",
+    "vector",
+    "supernova",
+    "diode",
+    "freefall",
+    "monochromeprincess",
+    "senkyou",
+    "worldexecuteme",
+    "oblivia",
+    "sakurafubuki",
+    "nulctrl",
+    "avril",
+    "ddd",
+    "nekonote",
+    "sanskia",
+    "altair",
+    "mukishitsu",
+    "trapcrow",
+    "dialnote",
+    "remindthesouls",
+    "theformula",
+    "jingle",
+    "epicurus",
+    "satisfaction",
+    "dematerialized",
+    "caramelpop"
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 142,
+   "capture": 12,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "sayonarahatsukoi",
+    "lostcivilization",
+    "goodtek",
+    "rise",
+    "lucifer",
+    "fairytale",
+    "babaroque",
+    "snowwhite",
+    "shadesoflight",
+    "vexaria",
+    "qualia",
+    "dement",
+    "dandelion",
+    "anokumene",
+    "infinityheaven",
+    "brandnewworld",
+    "chronostasis",
+    "kanagawa",
+    "clotho",
+    "ignotus",
+    "harutopia",
+    "rabbitintheblackroom",
+    "dreaminattraction",
+    "redandblue",
+    "onelastdrive",
+    "syro",
+    "reinvent",
+    "blaster",
+    "cyberneciacatharsis",
+    "inkarusi",
+    "suomi",
+    "bookmaker",
+    "darakunosono",
+    "nhelv",
+    "espebranch",
+    "purgatorium",
+    "rugie",
+    "revixy",
+    "grimheart",
+    "vector",
+    "supernova",
+    "diode",
+    "freefall",
+    "monochromeprincess",
+    "senkyou",
+    "worldexecuteme",
+    "oblivia",
+    "sakurafubuki",
+    "nulctrl",
+    "avril",
+    "ddd",
+    "nekonote",
+    "sanskia",
+    "altair",
+    "mukishitsu",
+    "trapcrow",
+    "dialnote",
+    "remindthesouls",
+    "theformula",
+    "jingle",
+    "epicurus",
+    "satisfaction",
+    "dematerialized",
+    "caramelpop"
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 143,
+   "capture": 12,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "sayonarahatsukoi",
+    "lostcivilization",
+    "goodtek",
+    "rise",
+    "lucifer",
+    "fairytale",
+    "babaroque",
+    "snowwhite",
+    "shadesoflight",
+    "vexaria",
+    "qualia",
+    "dement",
+    "dandelion",
+    "anokumene",
+    "infinityheaven",
+    "brandnewworld",
+    "chronostasis",
+    "kanagawa",
+    "clotho",
+    "ignotus",
+    "harutopia",
+    "rabbitintheblackroom",
+    "dreaminattraction",
+    "redandblue",
+    "onelastdrive",
+    "syro",
+    "reinvent",
+    "blaster",
+    "cyberneciacatharsis",
+    "inkarusi",
+    "suomi",
+    "bookmaker",
+    "darakunosono",
+    "nhelv",
+    "espebranch",
+    "purgatorium",
+    "rugie",
+    "revixy",
+    "grimheart",
+    "vector",
+    "supernova",
+    "diode",
+    "freefall",
+    "monochromeprincess",
+    "senkyou",
+    "worldexecuteme",
+    "oblivia",
+    "sakurafubuki",
+    "nulctrl",
+    "avril",
+    "ddd",
+    "nekonote",
+    "sanskia",
+    "altair",
+    "mukishitsu",
+    "trapcrow",
+    "dialnote",
+    "remindthesouls",
+    "theformula",
+    "jingle",
+    "epicurus",
+    "satisfaction",
+    "dematerialized",
+    "caramelpop"
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 144,
+   "capture": 12,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "sayonarahatsukoi",
+    "lostcivilization",
+    "goodtek",
+    "rise",
+    "lucifer",
+    "fairytale",
+    "babaroque",
+    "snowwhite",
+    "shadesoflight",
+    "vexaria",
+    "qualia",
+    "dement",
+    "dandelion",
+    "anokumene",
+    "infinityheaven",
+    "brandnewworld",
+    "chronostasis",
+    "kanagawa",
+    "clotho",
+    "ignotus",
+    "harutopia",
+    "rabbitintheblackroom",
+    "dreaminattraction",
+    "redandblue",
+    "onelastdrive",
+    "syro",
+    "reinvent",
+    "blaster",
+    "cyberneciacatharsis",
+    "inkarusi",
+    "suomi",
+    "bookmaker",
+    "darakunosono",
+    "nhelv",
+    "espebranch",
+    "purgatorium",
+    "rugie",
+    "revixy",
+    "grimheart",
+    "vector",
+    "supernova",
+    "diode",
+    "freefall",
+    "monochromeprincess",
+    "senkyou",
+    "worldexecuteme",
+    "oblivia",
+    "sakurafubuki",
+    "nulctrl",
+    "avril",
+    "ddd",
+    "nekonote",
+    "sanskia",
+    "altair",
+    "mukishitsu",
+    "trapcrow",
+    "dialnote",
+    "remindthesouls",
+    "theformula",
+    "jingle",
+    "epicurus",
+    "satisfaction",
+    "dematerialized",
+    "caramelpop"
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 145,
+   "capture": 13,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_hollow",
+     "amount": 5
+    }
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 146,
+   "capture": 13
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 147,
+   "capture": 13
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 148,
+   "capture": 13
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 149,
+   "capture": 13
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 150,
+   "capture": 13,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 4
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 151,
+   "capture": 13,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "dreaminattraction"
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 152,
+   "capture": 13,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "dreaminattraction"
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 153,
+   "capture": 13,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "dreaminattraction"
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 154,
+   "capture": 13,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "dreaminattraction"
+   ]
+  },
+  {
+   "map_id": "hikari_happy",
+   "position": 155,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_hollow",
+     "amount": 5
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "",
+   "type": "fragment",
+   "value": 200
+  }
+ ]
+}

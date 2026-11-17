@@ -1,0 +1,358 @@
+{
+ "map_id": "event_cca949a866b41885",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 0,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "",
+ "require_id": "",
+ "stamina_cost": 2,
+ "coordinate": "500,-9800",
+ "step_count": 20,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "event_cca949a866b41885",
+   "position": 0,
+   "capture": 25
+  },
+  {
+   "map_id": "event_cca949a866b41885",
+   "position": 1,
+   "capture": 24,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "paradoxpalette",
+    "purgatorium",
+    "anokumene",
+    "darakunosono",
+    "rabbitintheblackroom",
+    "chronostasis",
+    "dement",
+    "ignotus",
+    "lucifer",
+    "espebranch",
+    "nhelv",
+    "nulctrl",
+    "revixy",
+    "rugie",
+    "supernova",
+    "vector",
+    "lostcivilization",
+    "blaster",
+    "bookmaker",
+    "cyberneciacatharsis",
+    "freefall",
+    "monochromeprincess",
+    "qualia",
+    "redandblue",
+    "trapcrow",
+    "satisfaction",
+    "dematerialized"
+   ]
+  },
+  {
+   "map_id": "event_cca949a866b41885",
+   "position": 2,
+   "capture": 26,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "paradoxpalette",
+    "fairytale",
+    "infinityheaven",
+    "sayonarahatsukoi",
+    "harutopia",
+    "kanagawa",
+    "brandnewworld",
+    "clotho",
+    "dandelion",
+    "grimheart",
+    "epicurus",
+    "inkarusi",
+    "jingle",
+    "onelastdrive",
+    "reinvent",
+    "rise",
+    "snowwhite",
+    "vexaria",
+    "altair",
+    "ddd",
+    "diode",
+    "suomi",
+    "dialnote",
+    "oblivia",
+    "remindthesouls",
+    "sakurafubuki",
+    "senkyou",
+    "shadesoflight",
+    "theformula",
+    "worldexecuteme",
+    "babaroque",
+    "nekonote",
+    "sanskia",
+    "syro",
+    "avril",
+    "dreaminattraction",
+    "goodtek",
+    "mukishitsu"
+   ]
+  },
+  {
+   "map_id": "event_cca949a866b41885",
+   "position": 3,
+   "capture": 23
+  },
+  {
+   "map_id": "event_cca949a866b41885",
+   "position": 4,
+   "capture": 27
+  },
+  {
+   "map_id": "event_cca949a866b41885",
+   "position": 5,
+   "capture": 22,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 300
+    }
+   ]
+  },
+  {
+   "map_id": "event_cca949a866b41885",
+   "position": 6,
+   "capture": 28
+  },
+  {
+   "map_id": "event_cca949a866b41885",
+   "position": 7,
+   "capture": 21
+  },
+  {
+   "map_id": "event_cca949a866b41885",
+   "position": 8,
+   "capture": 29
+  },
+  {
+   "map_id": "event_cca949a866b41885",
+   "position": 9,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "paradoxpalette",
+    "purgatorium",
+    "anokumene",
+    "darakunosono",
+    "rabbitintheblackroom",
+    "chronostasis",
+    "dement",
+    "ignotus",
+    "lucifer",
+    "espebranch",
+    "nhelv",
+    "nulctrl",
+    "revixy",
+    "rugie",
+    "supernova",
+    "vector",
+    "lostcivilization",
+    "blaster",
+    "bookmaker",
+    "cyberneciacatharsis",
+    "freefall",
+    "monochromeprincess",
+    "qualia",
+    "redandblue",
+    "trapcrow",
+    "satisfaction",
+    "dematerialized"
+   ]
+  },
+  {
+   "map_id": "event_cca949a866b41885",
+   "position": 10,
+   "capture": 30,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 400
+    }
+   ],
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "paradoxpalette",
+    "fairytale",
+    "infinityheaven",
+    "sayonarahatsukoi",
+    "harutopia",
+    "kanagawa",
+    "brandnewworld",
+    "clotho",
+    "dandelion",
+    "grimheart",
+    "epicurus",
+    "inkarusi",
+    "jingle",
+    "onelastdrive",
+    "reinvent",
+    "rise",
+    "snowwhite",
+    "vexaria",
+    "altair",
+    "ddd",
+    "diode",
+    "suomi",
+    "dialnote",
+    "oblivia",
+    "remindthesouls",
+    "sakurafubuki",
+    "senkyou",
+    "shadesoflight",
+    "theformula",
+    "worldexecuteme",
+    "babaroque",
+    "nekonote",
+    "sanskia",
+    "syro",
+    "avril",
+    "dreaminattraction",
+    "goodtek",
+    "mukishitsu"
+   ]
+  },
+  {
+   "map_id": "event_cca949a866b41885",
+   "position": 11,
+   "capture": 19
+  },
+  {
+   "map_id": "event_cca949a866b41885",
+   "position": 12,
+   "capture": 31
+  },
+  {
+   "map_id": "event_cca949a866b41885",
+   "position": 13,
+   "capture": 18
+  },
+  {
+   "map_id": "event_cca949a866b41885",
+   "position": 14,
+   "capture": 32
+  },
+  {
+   "map_id": "event_cca949a866b41885",
+   "position": 15,
+   "capture": 17,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "map_id": "event_cca949a866b41885",
+   "position": 16,
+   "capture": 33
+  },
+  {
+   "map_id": "event_cca949a866b41885",
+   "position": 17,
+   "capture": 16,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "paradoxpalette",
+    "purgatorium",
+    "anokumene",
+    "darakunosono",
+    "rabbitintheblackroom",
+    "chronostasis",
+    "dement",
+    "ignotus",
+    "lucifer",
+    "espebranch",
+    "nhelv",
+    "nulctrl",
+    "revixy",
+    "rugie",
+    "supernova",
+    "vector",
+    "lostcivilization",
+    "blaster",
+    "bookmaker",
+    "cyberneciacatharsis",
+    "freefall",
+    "monochromeprincess",
+    "qualia",
+    "redandblue",
+    "trapcrow",
+    "satisfaction",
+    "dematerialized"
+   ]
+  },
+  {
+   "map_id": "event_cca949a866b41885",
+   "position": 18,
+   "capture": 34,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "paradoxpalette",
+    "fairytale",
+    "infinityheaven",
+    "sayonarahatsukoi",
+    "harutopia",
+    "kanagawa",
+    "brandnewworld",
+    "clotho",
+    "dandelion",
+    "grimheart",
+    "epicurus",
+    "inkarusi",
+    "jingle",
+    "onelastdrive",
+    "reinvent",
+    "rise",
+    "snowwhite",
+    "vexaria",
+    "altair",
+    "ddd",
+    "diode",
+    "suomi",
+    "dialnote",
+    "oblivia",
+    "remindthesouls",
+    "sakurafubuki",
+    "senkyou",
+    "shadesoflight",
+    "theformula",
+    "worldexecuteme",
+    "babaroque",
+    "nekonote",
+    "sanskia",
+    "syro",
+    "avril",
+    "dreaminattraction",
+    "goodtek",
+    "mukishitsu"
+   ]
+  },
+  {
+   "map_id": "event_cca949a866b41885",
+   "position": 19,
+   "capture": 0,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "paradoxpalette"
+    }
+   ]
+  }
+ ]
+}

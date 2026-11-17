@@ -1,0 +1,150 @@
+{
+ "map_id": "byd_chain_1_5",
+ "is_legacy": false,
+ "is_beyond": true,
+ "beyond_health": 400,
+ "character_affinity": [
+  7,
+  15
+ ],
+ "affinity_multiplier": [
+  1.9,
+  2
+ ],
+ "chapter": 1001,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "chart_unlock",
+ "require_id": [
+  "heavensdoor3",
+  "pragmatism2"
+ ],
+ "require_value": 1,
+ "stamina_cost": 3,
+ "coordinate": "0,230",
+ "step_count": 13,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "byd_chain_1_5",
+   "position": 0,
+   "capture": 25,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "kanagawa",
+    "qualia",
+    "antithese",
+    "heavensdoor"
+   ],
+   "restrict_difficulty": 3
+  },
+  {
+   "map_id": "byd_chain_1_5",
+   "position": 1,
+   "capture": 25
+  },
+  {
+   "map_id": "byd_chain_1_5",
+   "position": 2,
+   "capture": 25,
+   "restrict_difficulty": 2
+  },
+  {
+   "map_id": "byd_chain_1_5",
+   "position": 3,
+   "capture": 25
+  },
+  {
+   "map_id": "byd_chain_1_5",
+   "position": 4,
+   "capture": 25,
+   "restrict_difficulty": 3
+  },
+  {
+   "map_id": "byd_chain_1_5",
+   "position": 5,
+   "capture": 25
+  },
+  {
+   "map_id": "byd_chain_1_5",
+   "position": 6,
+   "capture": 25,
+   "restrict_difficulty": 2
+  },
+  {
+   "map_id": "byd_chain_1_5",
+   "position": 7,
+   "capture": 25
+  },
+  {
+   "map_id": "byd_chain_1_5",
+   "position": 8,
+   "capture": 50,
+   "restrict_difficulty": 3,
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "byd_chain_1_5",
+   "position": 9,
+   "capture": 50,
+   "restrict_difficulty": 2,
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "byd_chain_1_5",
+   "position": 10,
+   "capture": 50,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "heavensdoor"
+   ],
+   "restrict_difficulty": 2,
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "byd_chain_1_5",
+   "position": 11,
+   "capture": 50,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "pragmatism"
+   ],
+   "restrict_difficulty": 2,
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "byd_chain_1_5",
+   "position": 12,
+   "capture": 0,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "pragmatism3"
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "heavensdoor3",
+   "type": "chart_unlock"
+  },
+  {
+   "id": "pragmatism2",
+   "type": "chart_unlock"
+  }
+ ],
+ "chain_info": {
+  "id": "beyond_chain_1",
+  "index": 4
+ }
+}

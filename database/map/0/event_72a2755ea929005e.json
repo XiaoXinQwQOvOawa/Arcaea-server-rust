@@ -1,0 +1,388 @@
+{
+ "map_id": "event_72a2755ea929005e",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 0,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "",
+ "require_id": "",
+ "stamina_cost": 2,
+ "coordinate": "-500,-5800",
+ "step_count": 44,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 0,
+   "capture": 15
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 1,
+   "capture": 10
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 2,
+   "capture": 5,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 3,
+   "capture": 10
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 4,
+   "capture": 15
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 5,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "energysynergymatrix",
+    "leaveallbehind",
+    "distortedfate",
+    "chronostasis",
+    "crosssoul",
+    "goodtek",
+    "finalstep",
+    "protoflicker",
+    "stasis",
+    "alephzero",
+    "nhelv",
+    "onandon",
+    "dataerror",
+    "pragmatism",
+    "antithese"
+   ]
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 6,
+   "capture": 15
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 7,
+   "capture": 10
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 8,
+   "capture": 5,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 9,
+   "capture": 10
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 10,
+   "capture": 15
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 11,
+   "capture": 20,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 12,
+   "capture": 15
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 13,
+   "capture": 10
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 14,
+   "capture": 5,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 15,
+   "capture": 10
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 16,
+   "capture": 15
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 17,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "energysynergymatrix",
+    "leaveallbehind",
+    "distortedfate",
+    "chronostasis",
+    "crosssoul",
+    "goodtek",
+    "finalstep",
+    "protoflicker",
+    "stasis",
+    "alephzero",
+    "nhelv",
+    "onandon",
+    "dataerror",
+    "pragmatism",
+    "antithese"
+   ]
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 18,
+   "capture": 15
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 19,
+   "capture": 10
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 20,
+   "capture": 5,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 200
+    }
+   ]
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 21,
+   "capture": 10
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 22,
+   "capture": 15
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 23,
+   "capture": 20,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 24,
+   "capture": 15
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 25,
+   "capture": 10
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 26,
+   "capture": 5,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 200
+    }
+   ]
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 27,
+   "capture": 10
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 28,
+   "capture": 15
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 29,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "energysynergymatrix",
+    "leaveallbehind",
+    "distortedfate",
+    "chronostasis",
+    "crosssoul",
+    "goodtek",
+    "finalstep",
+    "protoflicker",
+    "stasis",
+    "alephzero",
+    "nhelv",
+    "onandon",
+    "dataerror",
+    "pragmatism",
+    "antithese"
+   ]
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 30,
+   "capture": 15
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 31,
+   "capture": 10
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 32,
+   "capture": 5,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 200
+    }
+   ]
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 33,
+   "capture": 10
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 34,
+   "capture": 15,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "leaveallbehind"
+    }
+   ]
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 35,
+   "capture": 20,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 36,
+   "capture": 25
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 37,
+   "capture": 30
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 38,
+   "capture": 35
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 39,
+   "capture": 40
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 40,
+   "capture": 45,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 200
+    }
+   ]
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 41,
+   "capture": 50
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 42,
+   "capture": 55,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "energysynergymatrix",
+    "leaveallbehind",
+    "distortedfate",
+    "chronostasis",
+    "crosssoul",
+    "goodtek",
+    "finalstep",
+    "protoflicker",
+    "stasis",
+    "alephzero",
+    "nhelv",
+    "onandon",
+    "dataerror",
+    "pragmatism",
+    "antithese"
+   ]
+  },
+  {
+   "map_id": "event_72a2755ea929005e",
+   "position": 43,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_course_skip_purchase",
+     "amount": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,819 @@
+{
+ "map_id": "event_9dabdd689d9bb81d",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 0,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "",
+ "require_id": "",
+ "stamina_cost": 2,
+ "coordinate": "0,-7800",
+ "step_count": 105,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 0,
+   "capture": 0,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "tau",
+    "astralexe",
+    "worldexecuteme",
+    "kanagawa",
+    "dropdead",
+    "nulctrl",
+    "internetoverdose",
+    "internetyamero"
+   ]
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 1,
+   "capture": 0
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 2,
+   "capture": 0
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 3,
+   "capture": 0
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 4,
+   "capture": 1
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 5,
+   "capture": 1
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 6,
+   "capture": 1
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 7,
+   "capture": 1
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 8,
+   "capture": 10
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 9,
+   "capture": 10
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 10,
+   "capture": 10
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 11,
+   "capture": 10
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 12,
+   "capture": 11
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 13,
+   "capture": 11
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 14,
+   "capture": 11
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 15,
+   "capture": 11
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 16,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 17,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 18,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 19,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 20,
+   "capture": 1
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 21,
+   "capture": 1
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 22,
+   "capture": 1
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 23,
+   "capture": 1
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 24,
+   "capture": 0
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 25,
+   "capture": 0
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 26,
+   "capture": 0
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 27,
+   "capture": 0
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 28,
+   "capture": 1,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "tau",
+    "astralexe",
+    "worldexecuteme",
+    "kanagawa",
+    "dropdead",
+    "nulctrl",
+    "internetoverdose",
+    "internetyamero"
+   ]
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 29,
+   "capture": 1,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "tau",
+    "astralexe",
+    "worldexecuteme",
+    "kanagawa",
+    "dropdead",
+    "nulctrl",
+    "internetoverdose",
+    "internetyamero"
+   ]
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 30,
+   "capture": 1,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "tau",
+    "astralexe",
+    "worldexecuteme",
+    "kanagawa",
+    "dropdead",
+    "nulctrl",
+    "internetoverdose",
+    "internetyamero"
+   ]
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 31,
+   "capture": 1,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "tau",
+    "astralexe",
+    "worldexecuteme",
+    "kanagawa",
+    "dropdead",
+    "nulctrl",
+    "internetoverdose",
+    "internetyamero"
+   ]
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 32,
+   "capture": 10
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 33,
+   "capture": 10
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 34,
+   "capture": 10
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 35,
+   "capture": 10
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 36,
+   "capture": 11
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 37,
+   "capture": 11
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 38,
+   "capture": 11
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 39,
+   "capture": 11
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 40,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 41,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 42,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 43,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 44,
+   "capture": 1
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 45,
+   "capture": 1
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 46,
+   "capture": 1
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 47,
+   "capture": 1
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 48,
+   "capture": 0
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 49,
+   "capture": 0
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 50,
+   "capture": 0
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 51,
+   "capture": 0
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 52,
+   "capture": 1
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 53,
+   "capture": 1
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 54,
+   "capture": 1
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 55,
+   "capture": 1
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 56,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "tau",
+    "astralexe",
+    "worldexecuteme",
+    "kanagawa",
+    "dropdead",
+    "nulctrl",
+    "internetoverdose",
+    "internetyamero"
+   ]
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 57,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "tau",
+    "astralexe",
+    "worldexecuteme",
+    "kanagawa",
+    "dropdead",
+    "nulctrl",
+    "internetoverdose",
+    "internetyamero"
+   ]
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 58,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "tau",
+    "astralexe",
+    "worldexecuteme",
+    "kanagawa",
+    "dropdead",
+    "nulctrl",
+    "internetoverdose",
+    "internetyamero"
+   ]
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 59,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "tau",
+    "astralexe",
+    "worldexecuteme",
+    "kanagawa",
+    "dropdead",
+    "nulctrl",
+    "internetoverdose",
+    "internetyamero"
+   ]
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 60,
+   "capture": 11
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 61,
+   "capture": 11
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 62,
+   "capture": 11
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 63,
+   "capture": 11
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 64,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 65,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 66,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 67,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 68,
+   "capture": 1
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 69,
+   "capture": 1
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 70,
+   "capture": 1
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 71,
+   "capture": 1
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 72,
+   "capture": 0
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 73,
+   "capture": 0
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 74,
+   "capture": 0
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 75,
+   "capture": 0
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 76,
+   "capture": 1
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 77,
+   "capture": 1
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 78,
+   "capture": 1
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 79,
+   "capture": 1
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 80,
+   "capture": 10
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 81,
+   "capture": 10
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 82,
+   "capture": 10
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 83,
+   "capture": 10
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 84,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "tau",
+    "astralexe",
+    "worldexecuteme",
+    "kanagawa",
+    "dropdead",
+    "nulctrl",
+    "internetoverdose",
+    "internetyamero"
+   ]
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 85,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "tau",
+    "astralexe",
+    "worldexecuteme",
+    "kanagawa",
+    "dropdead",
+    "nulctrl",
+    "internetoverdose",
+    "internetyamero"
+   ]
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 86,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "tau",
+    "astralexe",
+    "worldexecuteme",
+    "kanagawa",
+    "dropdead",
+    "nulctrl",
+    "internetoverdose",
+    "internetyamero"
+   ]
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 87,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "tau",
+    "astralexe",
+    "worldexecuteme",
+    "kanagawa",
+    "dropdead",
+    "nulctrl",
+    "internetoverdose",
+    "internetyamero"
+   ]
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 88,
+   "capture": 10,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 89,
+   "capture": 10,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 90,
+   "capture": 10,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 91,
+   "capture": 10,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 92,
+   "capture": 1
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 93,
+   "capture": 1
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 94,
+   "capture": 1
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 95,
+   "capture": 1
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 96,
+   "capture": 0
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 97,
+   "capture": 0
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 98,
+   "capture": 0
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 99,
+   "capture": 0
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 100,
+   "capture": 10,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "tau"
+    }
+   ]
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 101,
+   "capture": 100,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 10
+    }
+   ]
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 102,
+   "capture": 100,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 11
+    }
+   ]
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 103,
+   "capture": 100,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "event_9dabdd689d9bb81d",
+   "position": 104,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_course_skip_purchase",
+     "amount": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,874 @@
+{
+ "map_id": "chapter6_refracting",
+ "is_legacy": true,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 6,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "",
+ "require_id": "",
+ "require_value": 1,
+ "stamina_cost": 1,
+ "coordinate": "-100,150",
+ "step_count": 88,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "chapter6_refracting",
+   "position": 0,
+   "capture": 27
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 1,
+   "capture": 27
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 2,
+   "capture": 26
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 3,
+   "capture": 26
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 4,
+   "capture": 25
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 5,
+   "capture": 25,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 225
+    }
+   ]
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 6,
+   "capture": 24
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 7,
+   "capture": 24
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 8,
+   "capture": 23
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 9,
+   "capture": 23
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 10,
+   "capture": 22,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 225
+    }
+   ]
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 11,
+   "capture": 22
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 12,
+   "capture": 21,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "avril"
+    }
+   ]
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 13,
+   "capture": 21
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 14,
+   "capture": 20
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 15,
+   "capture": 20,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 16,
+   "capture": 19
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 17,
+   "capture": 19
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 18,
+   "capture": 18
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 19,
+   "capture": 18
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 20,
+   "capture": 17,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 225
+    }
+   ]
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 21,
+   "capture": 17
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 22,
+   "capture": 16
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 23,
+   "capture": 16
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 24,
+   "capture": 15
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 25,
+   "capture": 15,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 26,
+   "capture": 14
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 27,
+   "capture": 14
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 28,
+   "capture": 13
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 29,
+   "capture": 13
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 30,
+   "capture": 12,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 225
+    }
+   ]
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 31,
+   "capture": 12
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 32,
+   "capture": 11
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 33,
+   "capture": 11
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 34,
+   "capture": 10
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 35,
+   "capture": 10,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 36,
+   "capture": 9
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 37,
+   "capture": 9
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 38,
+   "capture": 8
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 39,
+   "capture": 8
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 40,
+   "capture": 7,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 41,
+   "capture": 7
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 42,
+   "capture": 6
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 43,
+   "capture": 6
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 44,
+   "capture": 5
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 45,
+   "capture": 5,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 225
+    }
+   ]
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 46,
+   "capture": 4
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 47,
+   "capture": 4
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 48,
+   "capture": 3
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 49,
+   "capture": 3
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 50,
+   "capture": 2,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 51,
+   "capture": 2
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 52,
+   "capture": 1
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 53,
+   "capture": 1
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 54,
+   "capture": 1,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "nulctrl"
+    }
+   ]
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 55,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 225
+    }
+   ]
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 56,
+   "capture": 3
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 57,
+   "capture": 4
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 58,
+   "capture": 5
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 59,
+   "capture": 6
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 60,
+   "capture": 7,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 61,
+   "capture": 8
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 62,
+   "capture": 9
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 63,
+   "capture": 10
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 64,
+   "capture": 11
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 65,
+   "capture": 12,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 225
+    }
+   ]
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 66,
+   "capture": 13
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 67,
+   "capture": 14
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 68,
+   "capture": 15
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 69,
+   "capture": 16
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 70,
+   "capture": 17,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 71,
+   "capture": 18
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 72,
+   "capture": 19
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 73,
+   "capture": 20
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 74,
+   "capture": 21
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 75,
+   "capture": 22,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 225
+    }
+   ]
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 76,
+   "capture": 23
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 77,
+   "capture": 24
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 78,
+   "capture": 25
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 79,
+   "capture": 26
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 80,
+   "capture": 27,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 81,
+   "capture": 28,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "sayonarahatsukoi",
+    "lostcivilization",
+    "goodtek",
+    "rise",
+    "lucifer",
+    "fairytale",
+    "babaroque",
+    "snowwhite",
+    "shadesoflight",
+    "vexaria",
+    "qualia",
+    "dement",
+    "dandelion",
+    "anokumene",
+    "infinityheaven",
+    "brandnewworld",
+    "chronostasis",
+    "kanagawa",
+    "clotho",
+    "ignotus",
+    "harutopia",
+    "rabbitintheblackroom",
+    "dreaminattraction",
+    "redandblue",
+    "onelastdrive",
+    "syro",
+    "reinvent",
+    "blaster",
+    "cyberneciacatharsis",
+    "inkarusi",
+    "suomi",
+    "bookmaker",
+    "darakunosono",
+    "nhelv",
+    "espebranch",
+    "purgatorium",
+    "rugie",
+    "revixy",
+    "grimheart",
+    "vector",
+    "supernova",
+    "diode",
+    "freefall",
+    "monochromeprincess",
+    "senkyou",
+    "worldexecuteme",
+    "oblivia",
+    "sakurafubuki",
+    "nulctrl",
+    "avril",
+    "ddd",
+    "nekonote",
+    "sanskia",
+    "altair",
+    "mukishitsu",
+    "trapcrow",
+    "dialnote",
+    "remindthesouls",
+    "theformula",
+    "jingle",
+    "epicurus",
+    "satisfaction",
+    "dematerialized",
+    "caramelpop"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 82,
+   "capture": 29,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "sayonarahatsukoi",
+    "lostcivilization",
+    "goodtek",
+    "rise",
+    "lucifer",
+    "fairytale",
+    "babaroque",
+    "snowwhite",
+    "shadesoflight",
+    "vexaria",
+    "qualia",
+    "dement",
+    "dandelion",
+    "anokumene",
+    "infinityheaven",
+    "brandnewworld",
+    "chronostasis",
+    "kanagawa",
+    "clotho",
+    "ignotus",
+    "harutopia",
+    "rabbitintheblackroom",
+    "dreaminattraction",
+    "redandblue",
+    "onelastdrive",
+    "syro",
+    "reinvent",
+    "blaster",
+    "cyberneciacatharsis",
+    "inkarusi",
+    "suomi",
+    "bookmaker",
+    "darakunosono",
+    "nhelv",
+    "espebranch",
+    "purgatorium",
+    "rugie",
+    "revixy",
+    "grimheart",
+    "vector",
+    "supernova",
+    "diode",
+    "freefall",
+    "monochromeprincess",
+    "senkyou",
+    "worldexecuteme",
+    "oblivia",
+    "sakurafubuki",
+    "nulctrl",
+    "avril",
+    "ddd",
+    "nekonote",
+    "sanskia",
+    "altair",
+    "mukishitsu",
+    "trapcrow",
+    "dialnote",
+    "remindthesouls",
+    "theformula",
+    "jingle",
+    "epicurus",
+    "satisfaction",
+    "dematerialized",
+    "caramelpop"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 83,
+   "capture": 30,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "sayonarahatsukoi",
+    "lostcivilization",
+    "goodtek",
+    "rise",
+    "lucifer",
+    "fairytale",
+    "babaroque",
+    "snowwhite",
+    "shadesoflight",
+    "vexaria",
+    "qualia",
+    "dement",
+    "dandelion",
+    "anokumene",
+    "infinityheaven",
+    "brandnewworld",
+    "chronostasis",
+    "kanagawa",
+    "clotho",
+    "ignotus",
+    "harutopia",
+    "rabbitintheblackroom",
+    "dreaminattraction",
+    "redandblue",
+    "onelastdrive",
+    "syro",
+    "reinvent",
+    "blaster",
+    "cyberneciacatharsis",
+    "inkarusi",
+    "suomi",
+    "bookmaker",
+    "darakunosono",
+    "nhelv",
+    "espebranch",
+    "purgatorium",
+    "rugie",
+    "revixy",
+    "grimheart",
+    "vector",
+    "supernova",
+    "diode",
+    "freefall",
+    "monochromeprincess",
+    "senkyou",
+    "worldexecuteme",
+    "oblivia",
+    "sakurafubuki",
+    "nulctrl",
+    "avril",
+    "ddd",
+    "nekonote",
+    "sanskia",
+    "altair",
+    "mukishitsu",
+    "trapcrow",
+    "dialnote",
+    "remindthesouls",
+    "theformula",
+    "jingle",
+    "epicurus",
+    "satisfaction",
+    "dematerialized",
+    "caramelpop"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 84,
+   "capture": 31,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "sayonarahatsukoi",
+    "lostcivilization",
+    "goodtek",
+    "rise",
+    "lucifer",
+    "fairytale",
+    "babaroque",
+    "snowwhite",
+    "shadesoflight",
+    "vexaria",
+    "qualia",
+    "dement",
+    "dandelion",
+    "anokumene",
+    "infinityheaven",
+    "brandnewworld",
+    "chronostasis",
+    "kanagawa",
+    "clotho",
+    "ignotus",
+    "harutopia",
+    "rabbitintheblackroom",
+    "dreaminattraction",
+    "redandblue",
+    "onelastdrive",
+    "syro",
+    "reinvent",
+    "blaster",
+    "cyberneciacatharsis",
+    "inkarusi",
+    "suomi",
+    "bookmaker",
+    "darakunosono",
+    "nhelv",
+    "espebranch",
+    "purgatorium",
+    "rugie",
+    "revixy",
+    "grimheart",
+    "vector",
+    "supernova",
+    "diode",
+    "freefall",
+    "monochromeprincess",
+    "senkyou",
+    "worldexecuteme",
+    "oblivia",
+    "sakurafubuki",
+    "nulctrl",
+    "avril",
+    "ddd",
+    "nekonote",
+    "sanskia",
+    "altair",
+    "mukishitsu",
+    "trapcrow",
+    "dialnote",
+    "remindthesouls",
+    "theformula",
+    "jingle",
+    "epicurus",
+    "satisfaction",
+    "dematerialized",
+    "caramelpop"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 85,
+   "capture": 32,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 225
+    }
+   ]
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 86,
+   "capture": 33,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "avril",
+    "nulctrl"
+   ]
+  },
+  {
+   "map_id": "chapter6_refracting",
+   "position": 87,
+   "capture": 0,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "nekonote"
+    }
+   ]
+  }
+ ]
+}

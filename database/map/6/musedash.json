@@ -1,0 +1,200 @@
+{
+ "map_id": "musedash",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 6,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "pack",
+ "require_id": "musedash",
+ "require_value": 1,
+ "stamina_cost": 2,
+ "coordinate": "100,-183",
+ "step_count": 17,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "musedash",
+   "position": 0,
+   "capture": 13
+  },
+  {
+   "map_id": "musedash",
+   "position": 1,
+   "capture": 21
+  },
+  {
+   "map_id": "musedash",
+   "position": 2,
+   "capture": 19,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 150
+    }
+   ]
+  },
+  {
+   "map_id": "musedash",
+   "position": 3,
+   "capture": 5,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "musedash",
+   "position": 4,
+   "capture": 4,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "lightsofmuse",
+    "finalstep",
+    "akinokagerou",
+    "medusa"
+   ]
+  },
+  {
+   "map_id": "musedash",
+   "position": 5,
+   "capture": 1,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "lightsofmuse",
+    "finalstep",
+    "akinokagerou",
+    "medusa"
+   ]
+  },
+  {
+   "map_id": "musedash",
+   "position": 6,
+   "capture": 19,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "lightsofmuse",
+    "finalstep",
+    "akinokagerou",
+    "medusa"
+   ]
+  },
+  {
+   "map_id": "musedash",
+   "position": 7,
+   "capture": 8,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "lightsofmuse",
+    "finalstep",
+    "akinokagerou",
+    "medusa"
+   ]
+  },
+  {
+   "map_id": "musedash",
+   "position": 8,
+   "capture": 13
+  },
+  {
+   "map_id": "musedash",
+   "position": 9,
+   "capture": 21
+  },
+  {
+   "map_id": "musedash",
+   "position": 10,
+   "capture": 19,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 150
+    }
+   ]
+  },
+  {
+   "map_id": "musedash",
+   "position": 11,
+   "capture": 5,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "musedash",
+   "position": 12,
+   "capture": 4,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "lightsofmuse",
+    "finalstep",
+    "akinokagerou",
+    "medusa"
+   ]
+  },
+  {
+   "map_id": "musedash",
+   "position": 13,
+   "capture": 1,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "lightsofmuse",
+    "finalstep",
+    "akinokagerou",
+    "medusa"
+   ]
+  },
+  {
+   "map_id": "musedash",
+   "position": 14,
+   "capture": 19,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "lightsofmuse",
+    "finalstep",
+    "akinokagerou",
+    "medusa"
+   ]
+  },
+  {
+   "map_id": "musedash",
+   "position": 15,
+   "capture": 8,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "lightsofmuse",
+    "finalstep",
+    "akinokagerou",
+    "medusa"
+   ]
+  },
+  {
+   "map_id": "musedash",
+   "position": 16,
+   "capture": 0,
+   "items": [
+    {
+     "type": "character",
+     "id": "53"
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "musedash",
+   "type": "pack"
+  }
+ ]
+}

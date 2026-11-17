@@ -1,0 +1,280 @@
+{
+ "map_id": "byd_vexaria",
+ "is_legacy": false,
+ "is_beyond": true,
+ "beyond_health": 150,
+ "character_affinity": [
+  0,
+  1
+ ],
+ "affinity_multiplier": [
+  2.5,
+  1.5
+ ],
+ "chapter": 1001,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "chart_unlock",
+ "require_id": "vexaria2",
+ "require_value": 1,
+ "stamina_cost": 1,
+ "coordinate": "650,400",
+ "step_count": 47,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "byd_vexaria",
+   "position": 0,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 1,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 2,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 3,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 4,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 5,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 6,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 7,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 8,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 9,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 10,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 11,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 12,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 13,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 14,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 15,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 16,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 17,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 18,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 19,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 20,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 21,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 22,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 23,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 24,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 25,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 26,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 27,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 28,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 29,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 30,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 31,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 32,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 33,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 34,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 35,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 36,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 37,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 38,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 39,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 40,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 41,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 42,
+   "capture": 3,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 616
+    }
+   ]
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 43,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 44,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 45,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_vexaria",
+   "position": 46,
+   "capture": 0,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "vexaria3"
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "vexaria2",
+   "type": "chart_unlock"
+  }
+ ]
+}

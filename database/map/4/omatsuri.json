@@ -1,0 +1,257 @@
+{
+ "map_id": "omatsuri",
+ "is_legacy": true,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 4,
+ "available_from": -1,
+ "available_to": 2106124800000,
+ "is_repeatable": false,
+ "require_type": "pack",
+ "require_id": "omatsuri",
+ "require_value": 1,
+ "stamina_cost": 1,
+ "coordinate": "280,150",
+ "step_count": 21,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "omatsuri",
+   "position": 0,
+   "capture": 17
+  },
+  {
+   "map_id": "omatsuri",
+   "position": 1,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "chelsea",
+    "aiueoon",
+    "melodyoflove",
+    "tiemedowngently",
+    "valhallazero",
+    "hotarubinoyuki"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "omatsuri",
+   "position": 2,
+   "capture": 17,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "chelsea"
+   ]
+  },
+  {
+   "map_id": "omatsuri",
+   "position": 3,
+   "capture": 14,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 230
+    }
+   ]
+  },
+  {
+   "map_id": "omatsuri",
+   "position": 4,
+   "capture": 14,
+   "step_type": [
+    "speedlimit"
+   ],
+   "speed_limit_value": 20
+  },
+  {
+   "map_id": "omatsuri",
+   "position": 5,
+   "capture": 14,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "aiueoon"
+   ]
+  },
+  {
+   "map_id": "omatsuri",
+   "position": 6,
+   "capture": 16,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "omatsuri",
+   "position": 7,
+   "capture": 16,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "chelsea",
+    "aiueoon",
+    "melodyoflove",
+    "tiemedowngently",
+    "valhallazero",
+    "hotarubinoyuki"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "omatsuri",
+   "position": 8,
+   "capture": 16,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "melodyoflove"
+   ]
+  },
+  {
+   "map_id": "omatsuri",
+   "position": 9,
+   "capture": 19,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 230
+    }
+   ]
+  },
+  {
+   "map_id": "omatsuri",
+   "position": 10,
+   "capture": 19,
+   "step_type": [
+    "speedlimit"
+   ],
+   "speed_limit_value": 20
+  },
+  {
+   "map_id": "omatsuri",
+   "position": 11,
+   "capture": 19,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "tiemedowngently"
+   ]
+  },
+  {
+   "map_id": "omatsuri",
+   "position": 12,
+   "capture": 20,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "omatsuri",
+   "position": 13,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "chelsea",
+    "aiueoon",
+    "melodyoflove",
+    "tiemedowngently",
+    "valhallazero",
+    "hotarubinoyuki"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "omatsuri",
+   "position": 14,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "valhallazero"
+   ]
+  },
+  {
+   "map_id": "omatsuri",
+   "position": 15,
+   "capture": 10,
+   "items": [
+    {
+     "type": "character",
+     "id": "30"
+    }
+   ]
+  },
+  {
+   "map_id": "omatsuri",
+   "position": 16,
+   "capture": 10,
+   "step_type": [
+    "speedlimit"
+   ],
+   "speed_limit_value": 20
+  },
+  {
+   "map_id": "omatsuri",
+   "position": 17,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "valhallazero"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "omatsuri",
+   "position": 18,
+   "capture": 10,
+   "step_type": [
+    "speedlimit"
+   ],
+   "speed_limit_value": 20
+  },
+  {
+   "map_id": "omatsuri",
+   "position": 19,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "melodyoflove"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "omatsuri",
+   "position": 20,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "omatsuri",
+   "type": "pack"
+  }
+ ]
+}

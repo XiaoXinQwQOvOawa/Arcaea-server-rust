@@ -1,0 +1,289 @@
+{
+ "map_id": "event_f50e40edd75c3f2d",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 0,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "",
+ "require_id": "",
+ "stamina_cost": 2,
+ "coordinate": "-1000,-11800",
+ "step_count": 33,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "event_f50e40edd75c3f2d",
+   "position": 0,
+   "capture": 13
+  },
+  {
+   "map_id": "event_f50e40edd75c3f2d",
+   "position": 1,
+   "capture": 13
+  },
+  {
+   "map_id": "event_f50e40edd75c3f2d",
+   "position": 2,
+   "capture": 13
+  },
+  {
+   "map_id": "event_f50e40edd75c3f2d",
+   "position": 3,
+   "capture": 13
+  },
+  {
+   "map_id": "event_f50e40edd75c3f2d",
+   "position": 4,
+   "capture": 13
+  },
+  {
+   "map_id": "event_f50e40edd75c3f2d",
+   "position": 5,
+   "capture": 14,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_f50e40edd75c3f2d",
+   "position": 6,
+   "capture": 14
+  },
+  {
+   "map_id": "event_f50e40edd75c3f2d",
+   "position": 7,
+   "capture": 14
+  },
+  {
+   "map_id": "event_f50e40edd75c3f2d",
+   "position": 8,
+   "capture": 14
+  },
+  {
+   "map_id": "event_f50e40edd75c3f2d",
+   "position": 9,
+   "capture": 14
+  },
+  {
+   "map_id": "event_f50e40edd75c3f2d",
+   "position": 10,
+   "capture": 13,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "lostemotion",
+    "tsukinimurakumo",
+    "hiirogekka",
+    "onelastdrive",
+    "lastcelebration",
+    "lastendconductor",
+    "infinityheaven",
+    "heavensdoor",
+    "heavenlycaress"
+   ]
+  },
+  {
+   "map_id": "event_f50e40edd75c3f2d",
+   "position": 11,
+   "capture": 13
+  },
+  {
+   "map_id": "event_f50e40edd75c3f2d",
+   "position": 12,
+   "capture": 13
+  },
+  {
+   "map_id": "event_f50e40edd75c3f2d",
+   "position": 13,
+   "capture": 13
+  },
+  {
+   "map_id": "event_f50e40edd75c3f2d",
+   "position": 14,
+   "capture": 13
+  },
+  {
+   "map_id": "event_f50e40edd75c3f2d",
+   "position": 15,
+   "capture": 14,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 514
+    }
+   ]
+  },
+  {
+   "map_id": "event_f50e40edd75c3f2d",
+   "position": 16,
+   "capture": 14
+  },
+  {
+   "map_id": "event_f50e40edd75c3f2d",
+   "position": 17,
+   "capture": 14
+  },
+  {
+   "map_id": "event_f50e40edd75c3f2d",
+   "position": 18,
+   "capture": 14
+  },
+  {
+   "map_id": "event_f50e40edd75c3f2d",
+   "position": 19,
+   "capture": 14
+  },
+  {
+   "map_id": "event_f50e40edd75c3f2d",
+   "position": 20,
+   "capture": 13,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "lostemotion",
+    "tsukinimurakumo",
+    "hiirogekka",
+    "onelastdrive",
+    "lastcelebration",
+    "lastendconductor",
+    "infinityheaven",
+    "heavensdoor",
+    "heavenlycaress"
+   ]
+  },
+  {
+   "map_id": "event_f50e40edd75c3f2d",
+   "position": 21,
+   "capture": 13
+  },
+  {
+   "map_id": "event_f50e40edd75c3f2d",
+   "position": 22,
+   "capture": 13
+  },
+  {
+   "map_id": "event_f50e40edd75c3f2d",
+   "position": 23,
+   "capture": 13
+  },
+  {
+   "map_id": "event_f50e40edd75c3f2d",
+   "position": 24,
+   "capture": 13
+  },
+  {
+   "map_id": "event_f50e40edd75c3f2d",
+   "position": 25,
+   "capture": 14,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "lostemotion",
+    "tsukinimurakumo",
+    "hiirogekka",
+    "onelastdrive",
+    "lastcelebration",
+    "lastendconductor",
+    "infinityheaven",
+    "heavensdoor",
+    "heavenlycaress"
+   ]
+  },
+  {
+   "map_id": "event_f50e40edd75c3f2d",
+   "position": 26,
+   "capture": 14,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 66
+    }
+   ]
+  },
+  {
+   "map_id": "event_f50e40edd75c3f2d",
+   "position": 27,
+   "capture": 14,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "lostemotion",
+    "tsukinimurakumo",
+    "hiirogekka",
+    "onelastdrive",
+    "lastcelebration",
+    "lastendconductor",
+    "infinityheaven",
+    "heavensdoor",
+    "heavenlycaress"
+   ]
+  },
+  {
+   "map_id": "event_f50e40edd75c3f2d",
+   "position": 28,
+   "capture": 14,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 66
+    }
+   ]
+  },
+  {
+   "map_id": "event_f50e40edd75c3f2d",
+   "position": 29,
+   "capture": 14,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "lostemotion",
+    "tsukinimurakumo",
+    "hiirogekka",
+    "onelastdrive",
+    "lastcelebration",
+    "lastendconductor",
+    "infinityheaven",
+    "heavensdoor",
+    "heavenlycaress"
+   ]
+  },
+  {
+   "map_id": "event_f50e40edd75c3f2d",
+   "position": 30,
+   "capture": 13,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 66
+    }
+   ]
+  },
+  {
+   "map_id": "event_f50e40edd75c3f2d",
+   "position": 31,
+   "capture": 14,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "event_f50e40edd75c3f2d",
+   "position": 32,
+   "capture": 0,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "lostemotion"
+    }
+   ]
+  }
+ ]
+}

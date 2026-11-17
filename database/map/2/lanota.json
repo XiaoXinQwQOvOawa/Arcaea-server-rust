@@ -1,0 +1,318 @@
+{
+ "map_id": "lanota",
+ "is_legacy": true,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 2,
+ "available_from": -1,
+ "available_to": 2106124800000,
+ "is_repeatable": false,
+ "require_type": "pack",
+ "require_id": "lanota",
+ "require_value": 1,
+ "stamina_cost": 1,
+ "coordinate": "460,-160",
+ "step_count": 35,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "lanota",
+   "position": 0,
+   "capture": 11
+  },
+  {
+   "map_id": "lanota",
+   "position": 1,
+   "capture": 12
+  },
+  {
+   "map_id": "lanota",
+   "position": 2,
+   "capture": 11
+  },
+  {
+   "map_id": "lanota",
+   "position": 3,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "dreamgoeson"
+   ]
+  },
+  {
+   "map_id": "lanota",
+   "position": 4,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "dreamgoeson"
+   ]
+  },
+  {
+   "map_id": "lanota",
+   "position": 5,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 40
+    }
+   ]
+  },
+  {
+   "map_id": "lanota",
+   "position": 6,
+   "capture": 12
+  },
+  {
+   "map_id": "lanota",
+   "position": 7,
+   "capture": 10
+  },
+  {
+   "map_id": "lanota",
+   "position": 8,
+   "capture": 12,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "journey"
+   ]
+  },
+  {
+   "map_id": "lanota",
+   "position": 9,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "journey"
+   ]
+  },
+  {
+   "map_id": "lanota",
+   "position": 10,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 50
+    }
+   ]
+  },
+  {
+   "map_id": "lanota",
+   "position": 11,
+   "capture": 12
+  },
+  {
+   "map_id": "lanota",
+   "position": 12,
+   "capture": 12,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "lanota",
+   "position": 13,
+   "capture": 12,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "specta"
+   ]
+  },
+  {
+   "map_id": "lanota",
+   "position": 14,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "specta"
+   ]
+  },
+  {
+   "map_id": "lanota",
+   "position": 15,
+   "capture": 12,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 60
+    }
+   ]
+  },
+  {
+   "map_id": "lanota",
+   "position": 16,
+   "capture": 10
+  },
+  {
+   "map_id": "lanota",
+   "position": 17,
+   "capture": 11
+  },
+  {
+   "map_id": "lanota",
+   "position": 18,
+   "capture": 12,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "quon"
+   ]
+  },
+  {
+   "map_id": "lanota",
+   "position": 19,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "quon"
+   ]
+  },
+  {
+   "map_id": "lanota",
+   "position": 20,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 70
+    }
+   ]
+  },
+  {
+   "map_id": "lanota",
+   "position": 21,
+   "capture": 11
+  },
+  {
+   "map_id": "lanota",
+   "position": 22,
+   "capture": 11
+  },
+  {
+   "map_id": "lanota",
+   "position": 23,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "cyanine"
+   ]
+  },
+  {
+   "map_id": "lanota",
+   "position": 24,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "cyanine"
+   ]
+  },
+  {
+   "map_id": "lanota",
+   "position": 25,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 80
+    }
+   ]
+  },
+  {
+   "map_id": "lanota",
+   "position": 26,
+   "capture": 12
+  },
+  {
+   "map_id": "lanota",
+   "position": 27,
+   "capture": 10,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "lanota",
+   "position": 28,
+   "capture": 12,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "dreamgoeson"
+   ]
+  },
+  {
+   "map_id": "lanota",
+   "position": 29,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "journey"
+   ]
+  },
+  {
+   "map_id": "lanota",
+   "position": 30,
+   "capture": 12,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "specta"
+   ]
+  },
+  {
+   "map_id": "lanota",
+   "position": 31,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "quon"
+   ]
+  },
+  {
+   "map_id": "lanota",
+   "position": 32,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "cyanine"
+   ]
+  },
+  {
+   "map_id": "lanota",
+   "position": 33,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 90
+    }
+   ]
+  },
+  {
+   "map_id": "lanota",
+   "position": 34,
+   "capture": 0,
+   "items": [
+    {
+     "type": "character",
+     "id": "9"
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "lanota",
+   "type": "pack"
+  }
+ ]
+}

@@ -1,0 +1,439 @@
+{
+ "map_id": "nijuusei_conflict",
+ "is_legacy": true,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 2,
+ "available_from": -1,
+ "available_to": 2106124800000,
+ "is_repeatable": false,
+ "require_type": "pack",
+ "require_id": "nijuusei",
+ "require_value": 1,
+ "stamina_cost": 1,
+ "coordinate": "300,100",
+ "step_count": 51,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 0,
+   "capture": 178
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 1,
+   "capture": 175,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "silentrush",
+    "singularity",
+    "memoryforest",
+    "strongholds",
+    "nexttoyou"
+   ]
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 2,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 175
+    }
+   ]
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 3,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 175
+    }
+   ]
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 4,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 175
+    }
+   ]
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 5,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 178
+    }
+   ]
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 6,
+   "capture": 2,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 7,
+   "capture": 2,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 8,
+   "capture": 2,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 9,
+   "capture": 2
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 10,
+   "capture": 2
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 11,
+   "capture": 2
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 12,
+   "capture": 2
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 13,
+   "capture": 2
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 14,
+   "capture": 2
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 15,
+   "capture": 2
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 16,
+   "capture": 2
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 17,
+   "capture": 2
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 18,
+   "capture": 2
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 19,
+   "capture": 2
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 20,
+   "capture": 2
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 21,
+   "capture": 2
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 22,
+   "capture": 2
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 23,
+   "capture": 2
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 24,
+   "capture": 2
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 25,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "singularity"
+   ]
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 26,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "singularity"
+   ]
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 27,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "singularity"
+   ]
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 28,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "singularity"
+   ]
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 29,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "singularity"
+   ]
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 30,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "singularity"
+   ]
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 31,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "singularity"
+   ]
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 32,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "singularity"
+   ]
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 33,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "singularity"
+   ]
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 34,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "singularity"
+   ]
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 35,
+   "capture": 60,
+   "items": [
+    {
+     "type": "character",
+     "id": "12"
+    }
+   ]
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 36,
+   "capture": 60
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 37,
+   "capture": 60
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 38,
+   "capture": 60
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 39,
+   "capture": 60,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "nexttoyou",
+    "silentrush",
+    "strongholds",
+    "memoryforest",
+    "singularity",
+    "redolentshape",
+    "cosmica",
+    "ascent",
+    "livefastdieyoung",
+    "guardina",
+    "empireofwinter"
+   ]
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 40,
+   "capture": 65,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_binary",
+     "amount": 5
+    }
+   ]
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 41,
+   "capture": 65
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 42,
+   "capture": 65
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 43,
+   "capture": 65
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 44,
+   "capture": 65,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "nexttoyou",
+    "silentrush",
+    "strongholds",
+    "memoryforest",
+    "singularity",
+    "redolentshape",
+    "cosmica",
+    "ascent",
+    "livefastdieyoung",
+    "guardina",
+    "empireofwinter"
+   ]
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 45,
+   "capture": 70,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_binary",
+     "amount": 5
+    }
+   ]
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 46,
+   "capture": 70
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 47,
+   "capture": 70
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 48,
+   "capture": 70
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 49,
+   "capture": 70,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "silentrush",
+    "strongholds",
+    "singularity",
+    "redolentshape",
+    "cosmica"
+   ]
+  },
+  {
+   "map_id": "nijuusei_conflict",
+   "position": 50,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_binary",
+     "amount": 5
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "nijuusei",
+   "type": "pack"
+  }
+ ],
+ "require_localunlock_challengeid": "singularity"
+}

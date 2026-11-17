@@ -1,0 +1,499 @@
+{
+ "map_id": "event_089833bb0f1a252c",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 0,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "",
+ "require_id": "",
+ "stamina_cost": 2,
+ "coordinate": "500,-800",
+ "step_count": 49,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 0,
+   "capture": 25,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "aloneandlorn",
+    "rgb",
+    "redandblue",
+    "melodyoflove",
+    "chelsea",
+    "aiueoon",
+    "tiemedowngently",
+    "valhallazero",
+    "mirzam",
+    "diode",
+    "freefall",
+    "gloryroad",
+    "monochromeprincess",
+    "heavenlycaress",
+    "senkyou",
+    "filament",
+    "aegleseeker",
+    "paperwitch",
+    "crystalgravity",
+    "farawaylight",
+    "loschen",
+    "coastalhighway",
+    "odysseia",
+    "overwhelm",
+    "vandalism",
+    "turbocharger",
+    "smallcloud",
+    "alterale",
+    "divinelight",
+    "kyogenkigo",
+    "hivemind",
+    "seclusion"
+   ]
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 1,
+   "capture": 5
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 2,
+   "capture": 10
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 3,
+   "capture": 15
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 4,
+   "capture": 20
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 5,
+   "capture": 25,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 255
+    }
+   ]
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 6,
+   "capture": 25,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 7,
+   "capture": 20
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 8,
+   "capture": 15
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 9,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "aloneandlorn",
+    "amekagura",
+    "aprilshowers",
+    "hikari",
+    "lawlesspoint",
+    "kokoro",
+    "kanagawa",
+    "yozakurafubuki",
+    "kyogenkigo",
+    "take",
+    "ikazuchi"
+   ]
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 10,
+   "capture": 9
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 11,
+   "capture": 8
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 12,
+   "capture": 7
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 13,
+   "capture": 6,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 333
+    }
+   ]
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 14,
+   "capture": 5
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 15,
+   "capture": 4
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 16,
+   "capture": 3
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 17,
+   "capture": 2
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 18,
+   "capture": 1
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 19,
+   "capture": 5
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 20,
+   "capture": 10
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 21,
+   "capture": 15,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 200
+    }
+   ]
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 22,
+   "capture": 15,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "aloneandlorn",
+    "dynitikos",
+    "alicealamode",
+    "anokumene",
+    "loschen",
+    "gou",
+    "neokosmo",
+    "syuten",
+    "odysseia",
+    "aterlbus",
+    "guardina",
+    "mu",
+    "omegafour",
+    "vector",
+    "avril"
+   ]
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 23,
+   "capture": 20
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 24,
+   "capture": 20
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 25,
+   "capture": 15,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 26,
+   "capture": 15,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "aloneandlorn",
+    "fantasy",
+    "freefall",
+    "dataerror",
+    "dreamgoeson",
+    "dreaminattraction",
+    "solitarydream",
+    "tothefurthestdream"
+   ]
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 27,
+   "capture": 25
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 28,
+   "capture": 35
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 29,
+   "capture": 5,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 555
+    }
+   ]
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 30,
+   "capture": 20,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "aloneandlorn"
+    }
+   ]
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 31,
+   "capture": 20
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 32,
+   "capture": 20
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 33,
+   "capture": 20
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 34,
+   "capture": 20
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 35,
+   "capture": 20,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 36,
+   "capture": 20
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 37,
+   "capture": 20
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 38,
+   "capture": 20
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 39,
+   "capture": 20
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 40,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "rgb",
+    "amekagura",
+    "dynitikos",
+    "fantasy",
+    "aloneandlorn",
+    "wishuponasnow",
+    "teravolt",
+    "transientspace",
+    "namelesspassion",
+    "arghena",
+    "egoeimi",
+    "logos",
+    "technicolour",
+    "primevaltexture",
+    "abstrusedilemma",
+    "unknownlevels",
+    "riseoftheworld",
+    "ravenspride",
+    "waitfordawn",
+    "crimsonthrone"
+   ]
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 41,
+   "capture": 20
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 42,
+   "capture": 20
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 43,
+   "capture": 20
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 44,
+   "capture": 20
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 45,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "rgb",
+    "amekagura",
+    "dynitikos",
+    "fantasy",
+    "aloneandlorn",
+    "wishuponasnow",
+    "teravolt",
+    "transientspace",
+    "namelesspassion",
+    "arghena",
+    "egoeimi",
+    "logos",
+    "technicolour",
+    "primevaltexture",
+    "abstrusedilemma",
+    "unknownlevels",
+    "riseoftheworld",
+    "ravenspride",
+    "waitfordawn",
+    "crimsonthrone"
+   ]
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 46,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "rgb",
+    "amekagura",
+    "dynitikos",
+    "fantasy",
+    "aloneandlorn",
+    "wishuponasnow",
+    "teravolt",
+    "transientspace",
+    "namelesspassion",
+    "arghena",
+    "egoeimi",
+    "logos",
+    "technicolour",
+    "primevaltexture",
+    "abstrusedilemma",
+    "unknownlevels",
+    "riseoftheworld",
+    "ravenspride",
+    "waitfordawn",
+    "crimsonthrone"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 47,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "rgb",
+    "amekagura",
+    "dynitikos",
+    "fantasy",
+    "aloneandlorn",
+    "wishuponasnow",
+    "teravolt",
+    "transientspace",
+    "namelesspassion",
+    "arghena",
+    "egoeimi",
+    "logos",
+    "technicolour",
+    "primevaltexture",
+    "abstrusedilemma",
+    "unknownlevels",
+    "riseoftheworld",
+    "ravenspride",
+    "waitfordawn",
+    "crimsonthrone"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_089833bb0f1a252c",
+   "position": 48,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_course_skip_purchase",
+     "amount": 1
+    }
+   ]
+  }
+ ]
+}

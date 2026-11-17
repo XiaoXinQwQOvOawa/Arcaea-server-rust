@@ -1,0 +1,616 @@
+{
+ "map_id": "event_82eb3c36d0f1a17d",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 0,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "single",
+ "require_id": "eveninginscarlet",
+ "requires": [
+  {
+   "type": "single",
+   "id": "eveninginscarlet"
+  }
+ ],
+ "stamina_cost": 2,
+ "coordinate": "500,-6300",
+ "step_count": 91,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 0,
+   "capture": 1,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "eveninginscarlet"
+   ]
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 1,
+   "capture": 2
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 2,
+   "capture": 3
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 3,
+   "capture": 4
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 4,
+   "capture": 5,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "eveninginscarlet",
+    "chelsea",
+    "aiueoon",
+    "melodyoflove",
+    "tiemedowngently",
+    "valhallazero"
+   ]
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 5,
+   "capture": 6,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 6,
+   "capture": 7
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 7,
+   "capture": 8
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 8,
+   "capture": 9
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 9,
+   "capture": 10
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 10,
+   "capture": 11
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 11,
+   "capture": 12,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 12,
+   "capture": 13
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 13,
+   "capture": 14
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 14,
+   "capture": 15
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 15,
+   "capture": 16
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 16,
+   "capture": 17
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 17,
+   "capture": 18
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 18,
+   "capture": 19,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 500
+    }
+   ]
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 19,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "eveninginscarlet",
+    "chelsea",
+    "aiueoon",
+    "melodyoflove",
+    "tiemedowngently",
+    "valhallazero"
+   ]
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 20,
+   "capture": 21
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 21,
+   "capture": 22
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 22,
+   "capture": 23
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 23,
+   "capture": 24
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 24,
+   "capture": 1
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 25,
+   "capture": 2
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 26,
+   "capture": 3
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 27,
+   "capture": 4
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 28,
+   "capture": 5,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "eveninginscarlet",
+    "chelsea",
+    "aiueoon",
+    "melodyoflove",
+    "tiemedowngently",
+    "valhallazero"
+   ]
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 29,
+   "capture": 6,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 30,
+   "capture": 7
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 31,
+   "capture": 8
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 32,
+   "capture": 9
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 33,
+   "capture": 10
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 34,
+   "capture": 11
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 35,
+   "capture": 12,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 36,
+   "capture": 13
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 37,
+   "capture": 14
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 38,
+   "capture": 15
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 39,
+   "capture": 16
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 40,
+   "capture": 17
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 41,
+   "capture": 18
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 42,
+   "capture": 19,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 500
+    }
+   ]
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 43,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "eveninginscarlet",
+    "chelsea",
+    "aiueoon",
+    "melodyoflove",
+    "tiemedowngently",
+    "valhallazero"
+   ]
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 44,
+   "capture": 21
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 45,
+   "capture": 22
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 46,
+   "capture": 23
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 47,
+   "capture": 24
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 48,
+   "capture": 1
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 49,
+   "capture": 2
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 50,
+   "capture": 3
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 51,
+   "capture": 4
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 52,
+   "capture": 5,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "eveninginscarlet",
+    "chelsea",
+    "aiueoon",
+    "melodyoflove",
+    "tiemedowngently",
+    "valhallazero"
+   ]
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 53,
+   "capture": 6,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 54,
+   "capture": 7
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 55,
+   "capture": 8
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 56,
+   "capture": 9
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 57,
+   "capture": 10
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 58,
+   "capture": 11
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 59,
+   "capture": 12,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 60,
+   "capture": 13
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 61,
+   "capture": 14
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 62,
+   "capture": 15
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 63,
+   "capture": 16
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 64,
+   "capture": 17
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 65,
+   "capture": 18
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 66,
+   "capture": 19,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 500
+    }
+   ]
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 67,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "eveninginscarlet",
+    "chelsea",
+    "aiueoon",
+    "melodyoflove",
+    "tiemedowngently",
+    "valhallazero"
+   ]
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 68,
+   "capture": 21
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 69,
+   "capture": 22
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 70,
+   "capture": 23
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 71,
+   "capture": 24
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 72,
+   "capture": 1
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 73,
+   "capture": 2
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 74,
+   "capture": 3
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 75,
+   "capture": 4
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 76,
+   "capture": 5,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "eveninginscarlet",
+    "chelsea",
+    "aiueoon",
+    "melodyoflove",
+    "tiemedowngently",
+    "valhallazero"
+   ]
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 77,
+   "capture": 6,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 78,
+   "capture": 7
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 79,
+   "capture": 8
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 80,
+   "capture": 9
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 81,
+   "capture": 10
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 82,
+   "capture": 11
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 83,
+   "capture": 12,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 84,
+   "capture": 13
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 85,
+   "capture": 14
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 86,
+   "capture": 15
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 87,
+   "capture": 16
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 88,
+   "capture": 17
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 89,
+   "capture": 18
+  },
+  {
+   "map_id": "event_82eb3c36d0f1a17d",
+   "position": 90,
+   "capture": 0,
+   "items": [
+    {
+     "type": "character",
+     "id": "50"
+    }
+   ]
+  }
+ ]
+}

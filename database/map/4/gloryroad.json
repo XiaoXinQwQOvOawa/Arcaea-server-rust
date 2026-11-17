@@ -1,0 +1,270 @@
+{
+ "map_id": "gloryroad",
+ "is_legacy": true,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 4,
+ "available_from": -1,
+ "available_to": 2106124800000,
+ "is_repeatable": false,
+ "require_type": "pack",
+ "require_id": "shiawase",
+ "require_value": 1,
+ "stamina_cost": 1,
+ "coordinate": "380,-20",
+ "step_count": 28,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "gloryroad",
+   "position": 0,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "nirvluce"
+   ]
+  },
+  {
+   "map_id": "gloryroad",
+   "position": 1,
+   "capture": 21,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "gloryroad",
+   "position": 2,
+   "capture": 20
+  },
+  {
+   "map_id": "gloryroad",
+   "position": 3,
+   "capture": 20
+  },
+  {
+   "map_id": "gloryroad",
+   "position": 4,
+   "capture": 21,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "gloryroad",
+   "position": 5,
+   "capture": 20
+  },
+  {
+   "map_id": "gloryroad",
+   "position": 6,
+   "capture": 21,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "partyvinyl",
+    "flashback",
+    "flyburg",
+    "nirvluce",
+    "paradise",
+    "gloryroad"
+   ]
+  },
+  {
+   "map_id": "gloryroad",
+   "position": 7,
+   "capture": 20
+  },
+  {
+   "map_id": "gloryroad",
+   "position": 8,
+   "capture": 20
+  },
+  {
+   "map_id": "gloryroad",
+   "position": 9,
+   "capture": 21,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "partyvinyl",
+    "flashback",
+    "flyburg",
+    "nirvluce",
+    "paradise",
+    "gloryroad"
+   ]
+  },
+  {
+   "map_id": "gloryroad",
+   "position": 10,
+   "capture": 20
+  },
+  {
+   "map_id": "gloryroad",
+   "position": 11,
+   "capture": 21,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "gloryroad",
+   "position": 12,
+   "capture": 20
+  },
+  {
+   "map_id": "gloryroad",
+   "position": 13,
+   "capture": 20
+  },
+  {
+   "map_id": "gloryroad",
+   "position": 14,
+   "capture": 21,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "gloryroad",
+   "position": 15,
+   "capture": 20
+  },
+  {
+   "map_id": "gloryroad",
+   "position": 16,
+   "capture": 21,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "partyvinyl",
+    "flashback",
+    "flyburg",
+    "nirvluce",
+    "paradise",
+    "gloryroad"
+   ]
+  },
+  {
+   "map_id": "gloryroad",
+   "position": 17,
+   "capture": 20
+  },
+  {
+   "map_id": "gloryroad",
+   "position": 18,
+   "capture": 20
+  },
+  {
+   "map_id": "gloryroad",
+   "position": 19,
+   "capture": 21,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "partyvinyl",
+    "flashback",
+    "flyburg",
+    "nirvluce",
+    "paradise",
+    "gloryroad"
+   ]
+  },
+  {
+   "map_id": "gloryroad",
+   "position": 20,
+   "capture": 20,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "gloryroad"
+    }
+   ]
+  },
+  {
+   "map_id": "gloryroad",
+   "position": 21,
+   "capture": 250
+  },
+  {
+   "map_id": "gloryroad",
+   "position": 22,
+   "capture": 10,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "gloryroad",
+   "position": 23,
+   "capture": 300,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_crimson",
+     "amount": 5
+    }
+   ]
+  },
+  {
+   "map_id": "gloryroad",
+   "position": 24,
+   "capture": 5,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 4
+  },
+  {
+   "map_id": "gloryroad",
+   "position": 25,
+   "capture": 350,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_crimson",
+     "amount": 5
+    }
+   ]
+  },
+  {
+   "map_id": "gloryroad",
+   "position": 26,
+   "capture": 2,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 6
+  },
+  {
+   "map_id": "gloryroad",
+   "position": 27,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_crimson",
+     "amount": 5
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "shiawase",
+   "type": "pack"
+  }
+ ]
+}

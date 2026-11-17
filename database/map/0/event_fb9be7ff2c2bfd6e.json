@@ -1,0 +1,828 @@
+{
+ "map_id": "event_fb9be7ff2c2bfd6e",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 0,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "",
+ "require_id": "",
+ "stamina_cost": 2,
+ "coordinate": "-1000,-12300",
+ "step_count": 76,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 0,
+   "capture": 0,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "mask",
+    "dement",
+    "harutopia",
+    "yomibitoshirazu",
+    "rgb",
+    "angelsboundary"
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 1,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 10
+    }
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 2,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 10
+    }
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 3,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 10
+    }
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 4,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 10
+    }
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 5,
+   "capture": 0
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 6,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 10
+    }
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 7,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 10
+    }
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 8,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 10
+    }
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 9,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 10
+    }
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 10,
+   "capture": 0
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 11,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "mask",
+    "dement",
+    "harutopia",
+    "yomibitoshirazu",
+    "rgb",
+    "angelsboundary"
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 12,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "mask",
+    "dement",
+    "harutopia",
+    "yomibitoshirazu",
+    "rgb",
+    "angelsboundary"
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 13,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "mask",
+    "dement",
+    "harutopia",
+    "yomibitoshirazu",
+    "rgb",
+    "angelsboundary"
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 14,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "mask",
+    "dement",
+    "harutopia",
+    "yomibitoshirazu",
+    "rgb",
+    "angelsboundary"
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 15,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 16,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 20
+    }
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 17,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 20
+    }
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 18,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 20
+    }
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 19,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 20
+    }
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 20,
+   "capture": 0
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 21,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 20
+    }
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 22,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 20
+    }
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 23,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 20
+    }
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 24,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 20
+    }
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 25,
+   "capture": 0
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 26,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "mask",
+    "dement",
+    "harutopia",
+    "yomibitoshirazu",
+    "rgb",
+    "angelsboundary"
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 27,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "mask",
+    "dement",
+    "harutopia",
+    "yomibitoshirazu",
+    "rgb",
+    "angelsboundary"
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 28,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "mask",
+    "dement",
+    "harutopia",
+    "yomibitoshirazu",
+    "rgb",
+    "angelsboundary"
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 29,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "mask",
+    "dement",
+    "harutopia",
+    "yomibitoshirazu",
+    "rgb",
+    "angelsboundary"
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 30,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 31,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 32,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 33,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 34,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 35,
+   "capture": 0
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 36,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 37,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 38,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 39,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 40,
+   "capture": 0
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 41,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "mask",
+    "dement",
+    "harutopia",
+    "yomibitoshirazu",
+    "rgb",
+    "angelsboundary"
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 42,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "mask",
+    "dement",
+    "harutopia",
+    "yomibitoshirazu",
+    "rgb",
+    "angelsboundary"
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 43,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "mask",
+    "dement",
+    "harutopia",
+    "yomibitoshirazu",
+    "rgb",
+    "angelsboundary"
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 44,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "mask",
+    "dement",
+    "harutopia",
+    "yomibitoshirazu",
+    "rgb",
+    "angelsboundary"
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 45,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 46,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 40
+    }
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 47,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 40
+    }
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 48,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 40
+    }
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 49,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 40
+    }
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 50,
+   "capture": 0
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 51,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 40
+    }
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 52,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 40
+    }
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 53,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 40
+    }
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 54,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 40
+    }
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 55,
+   "capture": 0
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 56,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "mask",
+    "dement",
+    "harutopia",
+    "yomibitoshirazu",
+    "rgb",
+    "angelsboundary"
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 57,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "mask",
+    "dement",
+    "harutopia",
+    "yomibitoshirazu",
+    "rgb",
+    "angelsboundary"
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 58,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "mask",
+    "dement",
+    "harutopia",
+    "yomibitoshirazu",
+    "rgb",
+    "angelsboundary"
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 59,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "mask",
+    "dement",
+    "harutopia",
+    "yomibitoshirazu",
+    "rgb",
+    "angelsboundary"
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 60,
+   "capture": 0,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "mask"
+    }
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 61,
+   "capture": 11
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 62,
+   "capture": 11
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 63,
+   "capture": 11
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 64,
+   "capture": 11
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 65,
+   "capture": 100,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 66,
+   "capture": 11
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 67,
+   "capture": 11
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 68,
+   "capture": 11
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 69,
+   "capture": 11
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 70,
+   "capture": 100,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 500
+    }
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 71,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "mask",
+    "dement",
+    "harutopia",
+    "yomibitoshirazu",
+    "rgb",
+    "angelsboundary"
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 72,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "mask",
+    "dement",
+    "harutopia",
+    "yomibitoshirazu",
+    "rgb",
+    "angelsboundary"
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 73,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "mask",
+    "dement",
+    "harutopia",
+    "yomibitoshirazu",
+    "rgb",
+    "angelsboundary"
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 74,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "mask",
+    "dement",
+    "harutopia",
+    "yomibitoshirazu",
+    "rgb",
+    "angelsboundary"
+   ]
+  },
+  {
+   "map_id": "event_fb9be7ff2c2bfd6e",
+   "position": 75,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_course_skip_purchase",
+     "amount": 1
+    }
+   ]
+  }
+ ]
+}

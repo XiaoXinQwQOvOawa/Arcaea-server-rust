@@ -1,0 +1,198 @@
+{
+ "map_id": "byd_lostcivilization",
+ "is_legacy": false,
+ "is_beyond": true,
+ "beyond_health": 250,
+ "character_affinity": [
+  0,
+  1
+ ],
+ "affinity_multiplier": [
+  1.9,
+  1.9
+ ],
+ "chapter": 1001,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "chart_unlock",
+ "require_id": "lostcivilization2",
+ "require_value": 1,
+ "stamina_cost": 1,
+ "coordinate": "-650,-900",
+ "step_count": 25,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "byd_lostcivilization",
+   "position": 0,
+   "capture": 11
+  },
+  {
+   "map_id": "byd_lostcivilization",
+   "position": 1,
+   "capture": 11
+  },
+  {
+   "map_id": "byd_lostcivilization",
+   "position": 2,
+   "capture": 11,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "byd_lostcivilization",
+   "position": 3,
+   "capture": 11,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "byd_lostcivilization",
+   "position": 4,
+   "capture": 11,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "byd_lostcivilization",
+   "position": 5,
+   "capture": 11,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "byd_lostcivilization",
+   "position": 6,
+   "capture": 11
+  },
+  {
+   "map_id": "byd_lostcivilization",
+   "position": 7,
+   "capture": 11
+  },
+  {
+   "map_id": "byd_lostcivilization",
+   "position": 8,
+   "capture": 11
+  },
+  {
+   "map_id": "byd_lostcivilization",
+   "position": 9,
+   "capture": 11
+  },
+  {
+   "map_id": "byd_lostcivilization",
+   "position": 10,
+   "capture": 10
+  },
+  {
+   "map_id": "byd_lostcivilization",
+   "position": 11,
+   "capture": 10
+  },
+  {
+   "map_id": "byd_lostcivilization",
+   "position": 12,
+   "capture": 10
+  },
+  {
+   "map_id": "byd_lostcivilization",
+   "position": 13,
+   "capture": 10
+  },
+  {
+   "map_id": "byd_lostcivilization",
+   "position": 14,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 525
+    }
+   ]
+  },
+  {
+   "map_id": "byd_lostcivilization",
+   "position": 15,
+   "capture": 10
+  },
+  {
+   "map_id": "byd_lostcivilization",
+   "position": 16,
+   "capture": 10
+  },
+  {
+   "map_id": "byd_lostcivilization",
+   "position": 17,
+   "capture": 10
+  },
+  {
+   "map_id": "byd_lostcivilization",
+   "position": 18,
+   "capture": 10
+  },
+  {
+   "map_id": "byd_lostcivilization",
+   "position": 19,
+   "capture": 10
+  },
+  {
+   "map_id": "byd_lostcivilization",
+   "position": 20,
+   "capture": 10
+  },
+  {
+   "map_id": "byd_lostcivilization",
+   "position": 21,
+   "capture": 10
+  },
+  {
+   "map_id": "byd_lostcivilization",
+   "position": 22,
+   "capture": 10
+  },
+  {
+   "map_id": "byd_lostcivilization",
+   "position": 23,
+   "capture": 10
+  },
+  {
+   "map_id": "byd_lostcivilization",
+   "position": 24,
+   "capture": 0,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "lostcivilization3"
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "lostcivilization2",
+   "type": "chart_unlock"
+  }
+ ]
+}

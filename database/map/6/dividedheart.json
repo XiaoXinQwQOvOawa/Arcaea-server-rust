@@ -1,0 +1,94 @@
+{
+ "map_id": "dividedheart",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 6,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "pack",
+ "require_id": "dividedheart",
+ "require_value": 1,
+ "stamina_cost": 2,
+ "coordinate": "-100,-183",
+ "step_count": 11,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "dividedheart",
+   "position": 0,
+   "capture": 10
+  },
+  {
+   "map_id": "dividedheart",
+   "position": 1,
+   "capture": 10
+  },
+  {
+   "map_id": "dividedheart",
+   "position": 2,
+   "capture": 10
+  },
+  {
+   "map_id": "dividedheart",
+   "position": 3,
+   "capture": 10
+  },
+  {
+   "map_id": "dividedheart",
+   "position": 4,
+   "capture": 10
+  },
+  {
+   "map_id": "dividedheart",
+   "position": 5,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 300
+    }
+   ]
+  },
+  {
+   "map_id": "dividedheart",
+   "position": 6,
+   "capture": 10
+  },
+  {
+   "map_id": "dividedheart",
+   "position": 7,
+   "capture": 10
+  },
+  {
+   "map_id": "dividedheart",
+   "position": 8,
+   "capture": 10
+  },
+  {
+   "map_id": "dividedheart",
+   "position": 9,
+   "capture": 10
+  },
+  {
+   "map_id": "dividedheart",
+   "position": 10,
+   "capture": 0,
+   "items": [
+    {
+     "type": "character",
+     "id": "99"
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "dividedheart",
+   "type": "pack"
+  }
+ ]
+}

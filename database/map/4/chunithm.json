@@ -1,0 +1,250 @@
+{
+ "map_id": "chunithm",
+ "is_legacy": true,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 4,
+ "available_from": -1,
+ "available_to": 2106124800000,
+ "is_repeatable": false,
+ "require_type": "pack",
+ "require_id": "chunithm",
+ "require_value": 1,
+ "stamina_cost": 1,
+ "coordinate": "480,150",
+ "step_count": 28,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "chunithm",
+   "position": 0,
+   "capture": 14
+  },
+  {
+   "map_id": "chunithm",
+   "position": 1,
+   "capture": 14
+  },
+  {
+   "map_id": "chunithm",
+   "position": 2,
+   "capture": 14
+  },
+  {
+   "map_id": "chunithm",
+   "position": 3,
+   "capture": 14,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "garakuta",
+    "ikazuchi",
+    "worldvanquisher"
+   ]
+  },
+  {
+   "map_id": "chunithm",
+   "position": 4,
+   "capture": 14,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "garakuta",
+    "ikazuchi",
+    "worldvanquisher"
+   ]
+  },
+  {
+   "map_id": "chunithm",
+   "position": 5,
+   "capture": 14,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 110
+    }
+   ]
+  },
+  {
+   "map_id": "chunithm",
+   "position": 6,
+   "capture": 14
+  },
+  {
+   "map_id": "chunithm",
+   "position": 7,
+   "capture": 14
+  },
+  {
+   "map_id": "chunithm",
+   "position": 8,
+   "capture": 14
+  },
+  {
+   "map_id": "chunithm",
+   "position": 9,
+   "capture": 14
+  },
+  {
+   "map_id": "chunithm",
+   "position": 10,
+   "capture": 14,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 120
+    }
+   ]
+  },
+  {
+   "map_id": "chunithm",
+   "position": 11,
+   "capture": 14,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "ikazuchi"
+   ]
+  },
+  {
+   "map_id": "chunithm",
+   "position": 12,
+   "capture": 14,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "ikazuchi"
+   ]
+  },
+  {
+   "map_id": "chunithm",
+   "position": 13,
+   "capture": 14,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "garakuta"
+   ]
+  },
+  {
+   "map_id": "chunithm",
+   "position": 14,
+   "capture": 14,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "garakuta"
+   ]
+  },
+  {
+   "map_id": "chunithm",
+   "position": 15,
+   "capture": 14,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "worldvanquisher"
+    }
+   ]
+  },
+  {
+   "map_id": "chunithm",
+   "position": 16,
+   "capture": 14
+  },
+  {
+   "map_id": "chunithm",
+   "position": 17,
+   "capture": 14
+  },
+  {
+   "map_id": "chunithm",
+   "position": 18,
+   "capture": 14
+  },
+  {
+   "map_id": "chunithm",
+   "position": 19,
+   "capture": 14
+  },
+  {
+   "map_id": "chunithm",
+   "position": 20,
+   "capture": 14,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "chunithm",
+   "position": 21,
+   "capture": 14,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "garakuta"
+   ]
+  },
+  {
+   "map_id": "chunithm",
+   "position": 22,
+   "capture": 14,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "garakuta"
+   ]
+  },
+  {
+   "map_id": "chunithm",
+   "position": 23,
+   "capture": 14,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "ikazuchi"
+   ]
+  },
+  {
+   "map_id": "chunithm",
+   "position": 24,
+   "capture": 14,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "ikazuchi"
+   ]
+  },
+  {
+   "map_id": "chunithm",
+   "position": 25,
+   "capture": 14,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "worldvanquisher"
+   ]
+  },
+  {
+   "map_id": "chunithm",
+   "position": 26,
+   "capture": 14,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "worldvanquisher"
+   ]
+  },
+  {
+   "map_id": "chunithm",
+   "position": 27,
+   "capture": 0,
+   "items": [
+    {
+     "type": "character",
+     "id": "24"
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "chunithm",
+   "type": "pack"
+  }
+ ]
+}

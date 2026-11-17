@@ -1,0 +1,184 @@
+# Arcaea Server (Rust) 配置示例
+# 复制为 config.toml 后修改。所有字段与 Python 版 Config 同名（小写）。
+# 未填写的字段使用内置默认值（与 Python config_manager.py 一致）。
+
+# ============================================================
+# 一、主服务器网络配置
+# ============================================================
+host = "0.0.0.0"      # 监听地址
+port = 80             # 监听端口（注意 80 需要权限/占用）
+deploy_mode = "rust"  # 兼容字段，Rust 版无实际作用
+use_proxy_fix = true  # 信任 X-Forwarded-Proto/Host（反向代理）
+use_cors = false      # 是否允许跨域（管理 API 前端跨域时开启）
+
+# ============================================================
+# 二、启动与资源初始化
+# ============================================================
+song_file_hash_pre_calculate = true  # 启动时预先计算歌曲文件 md5
+cache_refresh_poll_interval = 1.0    # 轮询 PHP 后台刷新标记的间隔（秒）
+set_linkplay_server_as_sub_process = true  # 随主进程启动 Link Play 服务器
+
+# ============================================================
+# 三、游戏 API 路由
+# ============================================================
+game_api_prefix = ["/brieflywingtip/41", "/"]  # 游戏 API 前缀列表
+old_game_api_prefix = []                        # 旧版 API 前缀（返回 error_code 5）
+allow_appversion = []                           # 允许的客户端版本，空=不限制
+
+# ============================================================
+# 四、Link Play 联机
+# ============================================================
+linkplay_host = "0.0.0.0"              # 留空则关闭联机功能
+linkplay_udp_port = 10900
+linkplay_tcp_port = 10901
+linkplay_authentication = "my_link_play_server"  # 主服与联机服之间的认证串
+linkplay_display_host = ""             # 客户端连接地址，空=请求 Host
+linkplay_tcp_secret_key = "1145141919810"  # TCP AES 密钥（取前 16 字节）
+
+# ============================================================
+# 五、HTTPS
+# ============================================================
+# Rust 版本身监听 HTTP；如直连 HTTPS 请在 nginx 等反向代理终止 TLS。
+ssl_cert = ""
+ssl_key = ""
+
+# ============================================================
+# 六、游戏功能与世界排名
+# ============================================================
+is_aprilfools = true
+enable_world_rank = false
+world_rank_max = 200
+available_map = []  # World 模式当前活动图，例如 ["extend4_voyagetofuture"]
+
+# ============================================================
+# 七、管理后台与 API 安全
+# ============================================================
+username = "admin"
+password = "admin"
+secret_key = "1145141919810"
+api_token = ""       # 具备 system 权限的 API Token，留空关闭
+web_admin_token = "" # /admin/refresh/<task> 使用的 X-Admin-Token，留空关闭
+
+# ============================================================
+# 八、下载地址与远程下载
+# ============================================================
+download_link_prefix = ""          # 歌曲下载 URL 前缀，如 https://example/download/
+bundle_download_link_prefix = ""   # 内容包下载 URL 前缀
+download_use_nginx_x_accel_redirect = false
+nginx_x_accel_redirect_prefix = "/nginx_download/"
+bundle_nginx_x_accel_redirect_prefix = "/nginx_bundle_download/"
+remote_download_mode = "localhost" # localhost | nginx（s3 未移植）
+# [remote_download_options.nginx]
+# download_link_host = "http://your.domain:port"
+# download_link_prefix = "/arcaea_server_download"
+# bundle_download_link_host = "http://your.domain:port"
+# bundle_download_link_prefix = "/arcaea_server_bundle_download"
+# secret_key = "nginx_secure_link_md5_secret_key"
+
+# ============================================================
+# 九、下载频率与有效期
+# ============================================================
+download_times_limit = 3000       # 每 24h 歌曲文件下载次数
+download_time_gap_limit = 1000    # 下载链接有效期（秒）
+download_forbid_when_no_item = false
+download_force_remote = false
+bundle_download_times_limit = "1000/60 minutes"
+bundle_download_time_gap_limit = 3000
+
+# ============================================================
+# 十、登录与多设备限制
+# ============================================================
+login_device_number_limit = 1
+allow_login_same_device = false
+allow_ban_multidevice_user_auto = true
+enable_login_guard = true    # 疑似账号出借自动封禁（IP 归属地风控）
+login_guard_ban_days = 30
+
+# ============================================================
+# 十一、成绩校验
+# ============================================================
+allow_score_with_no_song = true
+allow_all_score = false
+
+# ============================================================
+# 十二、日志
+# ============================================================
+allow_info_log = false
+allow_warning_log = false
+
+# ============================================================
+# 十三、新用户
+# ============================================================
+default_memories = 100000
+update_with_new_character_data = true
+
+# ============================================================
+# 十四、全解与账号
+# ============================================================
+full_unlock_default = false
+world_song_full_unlock_without_map = false
+save_full_unlock = false
+allow_self_account_delete = false
+
+# ============================================================
+# 十五/十六、PTT 权重（与 Python 默认一致）
+# ============================================================
+best30_weight = 0.0
+recent10_weight = 0.0
+best10_weight = 0.016666666666666666
+best50_weight = 0.016666666666666666
+clear_bonus = 0.2
+
+# ============================================================
+# 十七、Invasion 权重
+# ============================================================
+invasion_start_weight = 0.1
+invasion_hard_weight = 0.1
+
+# ============================================================
+# 十八、好友
+# ============================================================
+max_friend_count = 50
+
+# ============================================================
+# 十九、数据库与资源路径
+# ============================================================
+world_map_folder_path = "./database/map/"
+song_file_folder_path = "./database/songs/"
+songlist_file_path = "./database/songs/songlist"
+song_md5_cache_path = "./database/song_md5_cache.json"
+content_bundle_folder_path = "./database/bundle/"
+
+mysql_host = "127.0.0.1"
+mysql_port = 3306
+mysql_user = "arcaea"
+mysql_password = ""
+mysql_database = "arcaea"
+mysql_charset = "utf8mb4"
+# mysql_unix_socket = "/var/run/mysqld/mysqld.sock"  # 可选，Windows 留空
+mysql_connect_timeout = 10
+mysql_auto_create_database = true
+database_init_path = "./database/init/"
+
+log_folder_path = "./log/"
+
+# ============================================================
+# 二十、限流
+# ============================================================
+game_login_rate_limit = "30/5 minutes"
+api_login_rate_limit = "10/5 minutes"
+game_register_ip_rate_limit = "10/1 day"
+game_register_device_rate_limit = "3/1 day"
+
+# ============================================================
+# 二十一、通知
+# ============================================================
+notification_expire_time = 180000  # 毫秒（3 分钟）
+
+# ============================================================
+# 二十二、QQ Bot 邮件绑定（Resend）
+# ============================================================
+resend_api_key = ""
+resend_from = ""
+resend_api_url = "https://api.resend.com/emails"
+bind_base_url = ""

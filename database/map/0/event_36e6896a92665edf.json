@@ -1,0 +1,852 @@
+{
+ "map_id": "event_36e6896a92665edf",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 0,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "",
+ "require_id": "",
+ "stamina_cost": 2,
+ "coordinate": "1000,-2800",
+ "step_count": 82,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 0,
+   "capture": 1
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 1,
+   "capture": 8,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 153
+    }
+   ]
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 2,
+   "capture": 8
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 3,
+   "capture": 8
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 4,
+   "capture": 8
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 5,
+   "capture": 8,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 153
+    }
+   ]
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 6,
+   "capture": 8
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 7,
+   "capture": 8
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 8,
+   "capture": 8
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 9,
+   "capture": 8,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 153
+    }
+   ]
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 10,
+   "capture": 8
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 11,
+   "capture": 8
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 12,
+   "capture": 8
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 13,
+   "capture": 9,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "altale",
+    "anokumene",
+    "blacklotus",
+    "chronostasis",
+    "clotho",
+    "conflict",
+    "crosssoul",
+    "darakunosono",
+    "dataerror",
+    "dreadnought",
+    "dreaminattraction",
+    "enchantedlove",
+    "energysynergymatrix",
+    "fairytale",
+    "gengaozo",
+    "goodtek",
+    "grimheart",
+    "halcyon",
+    "infinityheaven",
+    "lapis",
+    "lifeispiano",
+    "lucifer",
+    "nhelv",
+    "qualia",
+    "reinvent",
+    "revixy",
+    "snowwhite",
+    "soundwitch",
+    "stager",
+    "supernova",
+    "vector"
+   ]
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 14,
+   "capture": 9
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 15,
+   "capture": 9
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 16,
+   "capture": 9
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 17,
+   "capture": 9,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "altale",
+    "anokumene",
+    "blacklotus",
+    "chronostasis",
+    "clotho",
+    "conflict",
+    "crosssoul",
+    "darakunosono",
+    "dataerror",
+    "dreadnought",
+    "dreaminattraction",
+    "enchantedlove",
+    "energysynergymatrix",
+    "fairytale",
+    "gengaozo",
+    "goodtek",
+    "grimheart",
+    "halcyon",
+    "infinityheaven",
+    "lapis",
+    "lifeispiano",
+    "lucifer",
+    "nhelv",
+    "qualia",
+    "reinvent",
+    "revixy",
+    "snowwhite",
+    "soundwitch",
+    "stager",
+    "supernova",
+    "vector"
+   ]
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 18,
+   "capture": 9
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 19,
+   "capture": 9
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 20,
+   "capture": 9,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 21,
+   "capture": 9,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 153
+    }
+   ]
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 22,
+   "capture": 9
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 23,
+   "capture": 9
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 24,
+   "capture": 9
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 25,
+   "capture": 9,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "altale",
+    "anokumene",
+    "blacklotus",
+    "chronostasis",
+    "clotho",
+    "conflict",
+    "crosssoul",
+    "darakunosono",
+    "dataerror",
+    "dreadnought",
+    "dreaminattraction",
+    "enchantedlove",
+    "energysynergymatrix",
+    "fairytale",
+    "gengaozo",
+    "goodtek",
+    "grimheart",
+    "halcyon",
+    "infinityheaven",
+    "lapis",
+    "lifeispiano",
+    "lucifer",
+    "nhelv",
+    "qualia",
+    "reinvent",
+    "revixy",
+    "snowwhite",
+    "soundwitch",
+    "stager",
+    "supernova",
+    "vector"
+   ]
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 26,
+   "capture": 9
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 27,
+   "capture": 9
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 28,
+   "capture": 9
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 29,
+   "capture": 9,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 153
+    }
+   ]
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 30,
+   "capture": 9
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 31,
+   "capture": 9
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 32,
+   "capture": 9
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 33,
+   "capture": 9,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "altale",
+    "anokumene",
+    "blacklotus",
+    "chronostasis",
+    "clotho",
+    "conflict",
+    "crosssoul",
+    "darakunosono",
+    "dataerror",
+    "dreadnought",
+    "dreaminattraction",
+    "enchantedlove",
+    "energysynergymatrix",
+    "fairytale",
+    "gengaozo",
+    "goodtek",
+    "grimheart",
+    "halcyon",
+    "infinityheaven",
+    "lapis",
+    "lifeispiano",
+    "lucifer",
+    "nhelv",
+    "qualia",
+    "reinvent",
+    "revixy",
+    "snowwhite",
+    "soundwitch",
+    "stager",
+    "supernova",
+    "vector"
+   ]
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 34,
+   "capture": 9
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 35,
+   "capture": 9
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 36,
+   "capture": 9
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 37,
+   "capture": 9,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "altale",
+    "anokumene",
+    "blacklotus",
+    "chronostasis",
+    "clotho",
+    "conflict",
+    "crosssoul",
+    "darakunosono",
+    "dataerror",
+    "dreadnought",
+    "dreaminattraction",
+    "enchantedlove",
+    "energysynergymatrix",
+    "fairytale",
+    "gengaozo",
+    "goodtek",
+    "grimheart",
+    "halcyon",
+    "infinityheaven",
+    "lapis",
+    "lifeispiano",
+    "lucifer",
+    "nhelv",
+    "qualia",
+    "reinvent",
+    "revixy",
+    "snowwhite",
+    "soundwitch",
+    "stager",
+    "supernova",
+    "vector"
+   ]
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 38,
+   "capture": 9
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 39,
+   "capture": 9
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 40,
+   "capture": 9
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 41,
+   "capture": 8,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 153
+    }
+   ]
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 42,
+   "capture": 8
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 43,
+   "capture": 8
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 44,
+   "capture": 8
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 45,
+   "capture": 9,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 153
+    }
+   ]
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 46,
+   "capture": 9
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 47,
+   "capture": 9
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 48,
+   "capture": 9,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 49,
+   "capture": 9,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 153
+    }
+   ]
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 50,
+   "capture": 9
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 51,
+   "capture": 9
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 52,
+   "capture": 9
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 53,
+   "capture": 9,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "altale",
+    "anokumene",
+    "blacklotus",
+    "chronostasis",
+    "clotho",
+    "conflict",
+    "crosssoul",
+    "darakunosono",
+    "dataerror",
+    "dreadnought",
+    "dreaminattraction",
+    "enchantedlove",
+    "energysynergymatrix",
+    "fairytale",
+    "gengaozo",
+    "goodtek",
+    "grimheart",
+    "halcyon",
+    "infinityheaven",
+    "lapis",
+    "lifeispiano",
+    "lucifer",
+    "nhelv",
+    "qualia",
+    "reinvent",
+    "revixy",
+    "snowwhite",
+    "soundwitch",
+    "stager",
+    "supernova",
+    "vector"
+   ]
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 54,
+   "capture": 9
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 55,
+   "capture": 9
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 56,
+   "capture": 9,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 57,
+   "capture": 8,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 153
+    }
+   ]
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 58,
+   "capture": 8
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 59,
+   "capture": 8
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 60,
+   "capture": 8
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 61,
+   "capture": 9,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "altale",
+    "anokumene",
+    "blacklotus",
+    "chronostasis",
+    "clotho",
+    "conflict",
+    "crosssoul",
+    "darakunosono",
+    "dataerror",
+    "dreadnought",
+    "dreaminattraction",
+    "enchantedlove",
+    "energysynergymatrix",
+    "fairytale",
+    "gengaozo",
+    "goodtek",
+    "grimheart",
+    "halcyon",
+    "infinityheaven",
+    "lapis",
+    "lifeispiano",
+    "lucifer",
+    "nhelv",
+    "qualia",
+    "reinvent",
+    "revixy",
+    "snowwhite",
+    "soundwitch",
+    "stager",
+    "supernova",
+    "vector"
+   ]
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 62,
+   "capture": 9
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 63,
+   "capture": 9
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 64,
+   "capture": 9
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 65,
+   "capture": 9,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "altale",
+    "anokumene",
+    "blacklotus",
+    "chronostasis",
+    "clotho",
+    "conflict",
+    "crosssoul",
+    "darakunosono",
+    "dataerror",
+    "dreadnought",
+    "dreaminattraction",
+    "enchantedlove",
+    "energysynergymatrix",
+    "fairytale",
+    "gengaozo",
+    "goodtek",
+    "grimheart",
+    "halcyon",
+    "infinityheaven",
+    "lapis",
+    "lifeispiano",
+    "lucifer",
+    "nhelv",
+    "qualia",
+    "reinvent",
+    "revixy",
+    "snowwhite",
+    "soundwitch",
+    "stager",
+    "supernova",
+    "vector"
+   ]
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 66,
+   "capture": 9
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 67,
+   "capture": 9
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 68,
+   "capture": 9,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 69,
+   "capture": 8,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 153
+    }
+   ]
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 70,
+   "capture": 8
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 71,
+   "capture": 8
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 72,
+   "capture": 8
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 73,
+   "capture": 9,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "altale",
+    "anokumene",
+    "blacklotus",
+    "chronostasis",
+    "clotho",
+    "conflict",
+    "crosssoul",
+    "darakunosono",
+    "dataerror",
+    "dreadnought",
+    "dreaminattraction",
+    "enchantedlove",
+    "energysynergymatrix",
+    "fairytale",
+    "gengaozo",
+    "goodtek",
+    "grimheart",
+    "halcyon",
+    "infinityheaven",
+    "lapis",
+    "lifeispiano",
+    "lucifer",
+    "nhelv",
+    "qualia",
+    "reinvent",
+    "revixy",
+    "snowwhite",
+    "soundwitch",
+    "stager",
+    "supernova",
+    "vector"
+   ]
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 74,
+   "capture": 9
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 75,
+   "capture": 9
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 76,
+   "capture": 9
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 77,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "altale",
+    "anokumene",
+    "blacklotus",
+    "chronostasis",
+    "clotho",
+    "conflict",
+    "crosssoul",
+    "darakunosono",
+    "dataerror",
+    "dreadnought",
+    "dreaminattraction",
+    "enchantedlove",
+    "energysynergymatrix",
+    "fairytale",
+    "gengaozo",
+    "goodtek",
+    "grimheart",
+    "halcyon",
+    "infinityheaven",
+    "lapis",
+    "lifeispiano",
+    "lucifer",
+    "nhelv",
+    "qualia",
+    "reinvent",
+    "revixy",
+    "snowwhite",
+    "soundwitch",
+    "stager",
+    "supernova",
+    "vector"
+   ]
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 78,
+   "capture": 10
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 79,
+   "capture": 10
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 80,
+   "capture": 10
+  },
+  {
+   "map_id": "event_36e6896a92665edf",
+   "position": 81,
+   "capture": 0,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "gengaozo"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "map_id": "observer",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 6,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "pack",
+ "require_id": "observer",
+ "require_value": 1,
+ "stamina_cost": 2,
+ "coordinate": "-400,-16",
+ "step_count": 7,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "observer",
+   "position": 0,
+   "capture": 1,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "loschen"
+   ]
+  },
+  {
+   "map_id": "observer",
+   "position": 1,
+   "capture": 15
+  },
+  {
+   "map_id": "observer",
+   "position": 2,
+   "capture": 30
+  },
+  {
+   "map_id": "observer",
+   "position": 3,
+   "capture": 45,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "paperwitch",
+    "crystalgravity",
+    "farawaylight",
+    "loschen",
+    "aegleseeker",
+    "seclusion"
+   ]
+  },
+  {
+   "map_id": "observer",
+   "position": 4,
+   "capture": 60
+  },
+  {
+   "map_id": "observer",
+   "position": 5,
+   "capture": 75
+  },
+  {
+   "map_id": "observer",
+   "position": 6,
+   "capture": 0,
+   "items": [
+    {
+     "type": "character",
+     "id": "45"
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "observer",
+   "type": "pack"
+  }
+ ]
+}

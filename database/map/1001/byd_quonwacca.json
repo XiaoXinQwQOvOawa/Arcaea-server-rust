@@ -1,0 +1,137 @@
+{
+ "map_id": "byd_quonwacca",
+ "is_legacy": false,
+ "is_beyond": true,
+ "beyond_health": 250,
+ "character_affinity": [
+  48,
+  49
+ ],
+ "affinity_multiplier": [
+  2.1,
+  2.5
+ ],
+ "chapter": 1001,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "chart_unlock",
+ "require_id": "quonwacca2",
+ "require_value": 1,
+ "stamina_cost": 1,
+ "coordinate": "-650,650",
+ "step_count": 8,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "byd_quonwacca",
+   "position": 0,
+   "capture": 80
+  },
+  {
+   "map_id": "byd_quonwacca",
+   "position": 1,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "quon",
+    "quonwacca"
+   ],
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "byd_quonwacca",
+   "position": 2,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "sheriruthrmx",
+    "mazymetroplex",
+    "quonwacca",
+    "withu",
+    "genocider",
+    "letyoudivermx"
+   ]
+  },
+  {
+   "map_id": "byd_quonwacca",
+   "position": 3,
+   "capture": 80,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "byd_quonwacca",
+   "position": 4,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "quon",
+    "quonwacca"
+   ],
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 700
+    }
+   ]
+  },
+  {
+   "map_id": "byd_quonwacca",
+   "position": 5,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "sheriruthrmx",
+    "mazymetroplex",
+    "quonwacca",
+    "withu",
+    "genocider",
+    "letyoudivermx"
+   ]
+  },
+  {
+   "map_id": "byd_quonwacca",
+   "position": 6,
+   "capture": 50,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 3,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 700
+    }
+   ]
+  },
+  {
+   "map_id": "byd_quonwacca",
+   "position": 7,
+   "capture": 0,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "quonwacca3"
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "quonwacca2",
+   "type": "chart_unlock"
+  }
+ ]
+}

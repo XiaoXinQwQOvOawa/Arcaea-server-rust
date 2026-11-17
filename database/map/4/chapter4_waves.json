@@ -1,0 +1,713 @@
+{
+ "map_id": "chapter4_waves",
+ "is_legacy": true,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 4,
+ "available_from": -1,
+ "available_to": 2106124800000,
+ "is_repeatable": false,
+ "require_type": "fragment",
+ "require_id": "",
+ "require_value": 200,
+ "stamina_cost": 0,
+ "coordinate": "-480,-150",
+ "step_count": 51,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "chapter4_waves",
+   "position": 0,
+   "capture": 2
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 1,
+   "capture": 2
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 2,
+   "capture": 2
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 3,
+   "capture": 3
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 4,
+   "capture": 3
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 5,
+   "capture": 4,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 150
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 6,
+   "capture": 3,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "sayonarahatsukoi",
+    "lostcivilization",
+    "goodtek",
+    "rise",
+    "lucifer",
+    "fairytale",
+    "babaroque",
+    "snowwhite",
+    "shadesoflight",
+    "vexaria",
+    "qualia",
+    "dement",
+    "dandelion",
+    "anokumene",
+    "infinityheaven",
+    "brandnewworld",
+    "chronostasis",
+    "kanagawa",
+    "clotho",
+    "ignotus",
+    "harutopia",
+    "rabbitintheblackroom",
+    "dreaminattraction",
+    "redandblue",
+    "onelastdrive",
+    "syro",
+    "reinvent",
+    "blaster",
+    "cyberneciacatharsis",
+    "inkarusi",
+    "suomi",
+    "bookmaker",
+    "darakunosono",
+    "nhelv",
+    "espebranch",
+    "purgatorium",
+    "rugie",
+    "revixy",
+    "grimheart",
+    "vector",
+    "supernova",
+    "diode",
+    "freefall",
+    "monochromeprincess",
+    "senkyou",
+    "worldexecuteme",
+    "oblivia",
+    "sakurafubuki",
+    "nulctrl",
+    "avril",
+    "ddd",
+    "nekonote",
+    "sanskia",
+    "altair",
+    "mukishitsu",
+    "trapcrow",
+    "dialnote",
+    "remindthesouls",
+    "theformula",
+    "jingle",
+    "epicurus",
+    "satisfaction",
+    "dematerialized",
+    "caramelpop"
+   ]
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 7,
+   "capture": 3,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "sayonarahatsukoi",
+    "lostcivilization",
+    "goodtek",
+    "rise",
+    "lucifer",
+    "fairytale",
+    "babaroque",
+    "snowwhite",
+    "shadesoflight",
+    "vexaria",
+    "qualia",
+    "dement",
+    "dandelion",
+    "anokumene",
+    "infinityheaven",
+    "brandnewworld",
+    "chronostasis",
+    "kanagawa",
+    "clotho",
+    "ignotus",
+    "harutopia",
+    "rabbitintheblackroom",
+    "dreaminattraction",
+    "redandblue",
+    "onelastdrive",
+    "syro",
+    "reinvent",
+    "blaster",
+    "cyberneciacatharsis",
+    "inkarusi",
+    "suomi",
+    "bookmaker",
+    "darakunosono",
+    "nhelv",
+    "espebranch",
+    "purgatorium",
+    "rugie",
+    "revixy",
+    "grimheart",
+    "vector",
+    "supernova",
+    "diode",
+    "freefall",
+    "monochromeprincess",
+    "senkyou",
+    "worldexecuteme",
+    "oblivia",
+    "sakurafubuki",
+    "nulctrl",
+    "avril",
+    "ddd",
+    "nekonote",
+    "sanskia",
+    "altair",
+    "mukishitsu",
+    "trapcrow",
+    "dialnote",
+    "remindthesouls",
+    "theformula",
+    "jingle",
+    "epicurus",
+    "satisfaction",
+    "dematerialized",
+    "caramelpop"
+   ]
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 8,
+   "capture": 2,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 9,
+   "capture": 2
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 10,
+   "capture": 2,
+   "step_type": [
+    "speedlimit"
+   ],
+   "speed_limit_value": 20
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 11,
+   "capture": 2
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 12,
+   "capture": 2
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 13,
+   "capture": 3
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 14,
+   "capture": 3
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 15,
+   "capture": 4,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 150
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 16,
+   "capture": 3,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "sayonarahatsukoi",
+    "lostcivilization",
+    "goodtek",
+    "rise",
+    "lucifer",
+    "fairytale",
+    "babaroque",
+    "snowwhite",
+    "shadesoflight",
+    "vexaria",
+    "qualia",
+    "dement",
+    "dandelion",
+    "anokumene",
+    "infinityheaven",
+    "brandnewworld",
+    "chronostasis",
+    "kanagawa",
+    "clotho",
+    "ignotus",
+    "harutopia",
+    "rabbitintheblackroom",
+    "dreaminattraction",
+    "redandblue",
+    "onelastdrive",
+    "syro",
+    "reinvent",
+    "blaster",
+    "cyberneciacatharsis",
+    "inkarusi",
+    "suomi",
+    "bookmaker",
+    "darakunosono",
+    "nhelv",
+    "espebranch",
+    "purgatorium",
+    "rugie",
+    "revixy",
+    "grimheart",
+    "vector",
+    "supernova",
+    "diode",
+    "freefall",
+    "monochromeprincess",
+    "senkyou",
+    "worldexecuteme",
+    "oblivia",
+    "sakurafubuki",
+    "nulctrl",
+    "avril",
+    "ddd",
+    "nekonote",
+    "sanskia",
+    "altair",
+    "mukishitsu",
+    "trapcrow",
+    "dialnote",
+    "remindthesouls",
+    "theformula",
+    "jingle",
+    "epicurus",
+    "satisfaction",
+    "dematerialized",
+    "caramelpop"
+   ]
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 17,
+   "capture": 3,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "sayonarahatsukoi",
+    "lostcivilization",
+    "goodtek",
+    "rise",
+    "lucifer",
+    "fairytale",
+    "babaroque",
+    "snowwhite",
+    "shadesoflight",
+    "vexaria",
+    "qualia",
+    "dement",
+    "dandelion",
+    "anokumene",
+    "infinityheaven",
+    "brandnewworld",
+    "chronostasis",
+    "kanagawa",
+    "clotho",
+    "ignotus",
+    "harutopia",
+    "rabbitintheblackroom",
+    "dreaminattraction",
+    "redandblue",
+    "onelastdrive",
+    "syro",
+    "reinvent",
+    "blaster",
+    "cyberneciacatharsis",
+    "inkarusi",
+    "suomi",
+    "bookmaker",
+    "darakunosono",
+    "nhelv",
+    "espebranch",
+    "purgatorium",
+    "rugie",
+    "revixy",
+    "grimheart",
+    "vector",
+    "supernova",
+    "diode",
+    "freefall",
+    "monochromeprincess",
+    "senkyou",
+    "worldexecuteme",
+    "oblivia",
+    "sakurafubuki",
+    "nulctrl",
+    "avril",
+    "ddd",
+    "nekonote",
+    "sanskia",
+    "altair",
+    "mukishitsu",
+    "trapcrow",
+    "dialnote",
+    "remindthesouls",
+    "theformula",
+    "jingle",
+    "epicurus",
+    "satisfaction",
+    "dematerialized",
+    "caramelpop"
+   ]
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 18,
+   "capture": 2,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 19,
+   "capture": 2
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 20,
+   "capture": 2,
+   "step_type": [
+    "speedlimit"
+   ],
+   "speed_limit_value": 20
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 21,
+   "capture": 2
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 22,
+   "capture": 2
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 23,
+   "capture": 3
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 24,
+   "capture": 3
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 25,
+   "capture": 4,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "revixy"
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 26,
+   "capture": 4
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 27,
+   "capture": 5
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 28,
+   "capture": 5
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 29,
+   "capture": 6
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 30,
+   "capture": 7,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 400
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 31,
+   "capture": 6,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "revixy"
+   ]
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 32,
+   "capture": 5,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "revixy"
+   ]
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 33,
+   "capture": 5,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 34,
+   "capture": 4
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 35,
+   "capture": 4,
+   "step_type": [
+    "speedlimit"
+   ],
+   "speed_limit_value": 20
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 36,
+   "capture": 4
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 37,
+   "capture": 5
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 38,
+   "capture": 5
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 39,
+   "capture": 6
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 40,
+   "capture": 7,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "supernova"
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 41,
+   "capture": 7
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 42,
+   "capture": 7
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 43,
+   "capture": 8
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 44,
+   "capture": 8
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 45,
+   "capture": 9,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 500
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 46,
+   "capture": 8,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "sayonarahatsukoi",
+    "lostcivilization",
+    "goodtek",
+    "rise",
+    "lucifer",
+    "fairytale",
+    "babaroque",
+    "snowwhite",
+    "shadesoflight",
+    "vexaria",
+    "qualia",
+    "dement",
+    "dandelion",
+    "anokumene",
+    "infinityheaven",
+    "brandnewworld",
+    "chronostasis",
+    "kanagawa",
+    "clotho",
+    "ignotus",
+    "harutopia",
+    "rabbitintheblackroom",
+    "dreaminattraction",
+    "redandblue",
+    "onelastdrive",
+    "syro",
+    "reinvent",
+    "blaster",
+    "cyberneciacatharsis",
+    "inkarusi",
+    "suomi",
+    "bookmaker",
+    "darakunosono",
+    "nhelv",
+    "espebranch",
+    "purgatorium",
+    "rugie",
+    "revixy",
+    "grimheart",
+    "vector",
+    "supernova",
+    "diode",
+    "freefall",
+    "monochromeprincess",
+    "senkyou",
+    "worldexecuteme",
+    "oblivia",
+    "sakurafubuki",
+    "nulctrl",
+    "avril",
+    "ddd",
+    "nekonote",
+    "sanskia",
+    "altair",
+    "mukishitsu",
+    "trapcrow",
+    "dialnote",
+    "remindthesouls",
+    "theformula",
+    "jingle",
+    "epicurus",
+    "satisfaction",
+    "dematerialized",
+    "caramelpop"
+   ]
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 47,
+   "capture": 8,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "supernova"
+   ]
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 48,
+   "capture": 7,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 49,
+   "capture": 7
+  },
+  {
+   "map_id": "chapter4_waves",
+   "position": 50,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_course_skip_purchase",
+     "amount": 1
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "",
+   "type": "fragment",
+   "value": 200
+  }
+ ]
+}

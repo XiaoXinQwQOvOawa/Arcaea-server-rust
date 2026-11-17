@@ -1,0 +1,152 @@
+{
+ "map_id": "nullapophenia",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 7,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "",
+ "require_id": "",
+ "require_value": 1,
+ "stamina_cost": 2,
+ "coordinate": "475,0",
+ "step_count": 14,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "nullapophenia",
+   "position": 0,
+   "capture": 34,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "nullapophenia"
+   ]
+  },
+  {
+   "map_id": "nullapophenia",
+   "position": 1,
+   "capture": 41
+  },
+  {
+   "map_id": "nullapophenia",
+   "position": 2,
+   "capture": 32,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 133
+    }
+   ]
+  },
+  {
+   "map_id": "nullapophenia",
+   "position": 3,
+   "capture": 32
+  },
+  {
+   "map_id": "nullapophenia",
+   "position": 4,
+   "capture": 21
+  },
+  {
+   "map_id": "nullapophenia",
+   "position": 5,
+   "capture": 36,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "blossoms",
+    "romancewars",
+    "moonheart",
+    "genesischunithm",
+    "lethaeus",
+    "corpssansorganes",
+    "nullapophenia"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "nullapophenia",
+   "position": 6,
+   "capture": 35
+  },
+  {
+   "map_id": "nullapophenia",
+   "position": 7,
+   "capture": 36,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 133
+    }
+   ]
+  },
+  {
+   "map_id": "nullapophenia",
+   "position": 8,
+   "capture": 28
+  },
+  {
+   "map_id": "nullapophenia",
+   "position": 9,
+   "capture": 25
+  },
+  {
+   "map_id": "nullapophenia",
+   "position": 10,
+   "capture": 34,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "blossoms",
+    "romancewars",
+    "moonheart",
+    "genesischunithm",
+    "lethaeus",
+    "corpssansorganes",
+    "nullapophenia"
+   ]
+  },
+  {
+   "map_id": "nullapophenia",
+   "position": 11,
+   "capture": 29
+  },
+  {
+   "map_id": "nullapophenia",
+   "position": 12,
+   "capture": 21,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 133
+    }
+   ]
+  },
+  {
+   "map_id": "nullapophenia",
+   "position": 13,
+   "capture": 0,
+   "items": [
+    {
+     "type": "character",
+     "id": "61"
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "mirai",
+   "type": "pack"
+  },
+  {
+   "id": "nullapophenia",
+   "type": "single"
+  }
+ ]
+}

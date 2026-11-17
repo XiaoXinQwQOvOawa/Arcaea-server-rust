@@ -1,0 +1,284 @@
+{
+ "map_id": "cn_release_event",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 0,
+ "available_from": 1793664000000,
+ "available_to": 1796137200000,
+ "is_repeatable": false,
+ "require_type": "",
+ "require_id": "",
+ "require_value": 1,
+ "stamina_cost": 2,
+ "coordinate": "0,0",
+ "step_count": 35,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "cn_release_event",
+   "position": 0,
+   "capture": 20,
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "cn_release_event",
+   "position": 1,
+   "capture": 30,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 500
+    }
+   ]
+  },
+  {
+   "map_id": "cn_release_event",
+   "position": 2,
+   "capture": 40
+  },
+  {
+   "map_id": "cn_release_event",
+   "position": 3,
+   "capture": 50
+  },
+  {
+   "map_id": "cn_release_event",
+   "position": 4,
+   "capture": 40
+  },
+  {
+   "map_id": "cn_release_event",
+   "position": 5,
+   "capture": 30,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 500
+    }
+   ]
+  },
+  {
+   "map_id": "cn_release_event",
+   "position": 6,
+   "capture": 20,
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "cn_release_event",
+   "position": 7,
+   "capture": 30,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "cn_release_event",
+   "position": 8,
+   "capture": 40
+  },
+  {
+   "map_id": "cn_release_event",
+   "position": 9,
+   "capture": 50
+  },
+  {
+   "map_id": "cn_release_event",
+   "position": 10,
+   "capture": 40
+  },
+  {
+   "map_id": "cn_release_event",
+   "position": 11,
+   "capture": 30,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 750
+    }
+   ]
+  },
+  {
+   "map_id": "cn_release_event",
+   "position": 12,
+   "capture": 20,
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "cn_release_event",
+   "position": 13,
+   "capture": 30,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "cn_release_event",
+   "position": 14,
+   "capture": 40
+  },
+  {
+   "map_id": "cn_release_event",
+   "position": 15,
+   "capture": 50
+  },
+  {
+   "map_id": "cn_release_event",
+   "position": 16,
+   "capture": 40
+  },
+  {
+   "map_id": "cn_release_event",
+   "position": 17,
+   "capture": 30,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 500
+    }
+   ]
+  },
+  {
+   "map_id": "cn_release_event",
+   "position": 18,
+   "capture": 20,
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "cn_release_event",
+   "position": 19,
+   "capture": 30,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 750
+    }
+   ]
+  },
+  {
+   "map_id": "cn_release_event",
+   "position": 20,
+   "capture": 40
+  },
+  {
+   "map_id": "cn_release_event",
+   "position": 21,
+   "capture": 50
+  },
+  {
+   "map_id": "cn_release_event",
+   "position": 22,
+   "capture": 40
+  },
+  {
+   "map_id": "cn_release_event",
+   "position": 23,
+   "capture": 30,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 1000
+    }
+   ]
+  },
+  {
+   "map_id": "cn_release_event",
+   "position": 24,
+   "capture": 20,
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "cn_release_event",
+   "position": 25,
+   "capture": 30,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 3
+    }
+   ]
+  },
+  {
+   "map_id": "cn_release_event",
+   "position": 26,
+   "capture": 40
+  },
+  {
+   "map_id": "cn_release_event",
+   "position": 27,
+   "capture": 50
+  },
+  {
+   "map_id": "cn_release_event",
+   "position": 28,
+   "capture": 40
+  },
+  {
+   "map_id": "cn_release_event",
+   "position": 29,
+   "capture": 30
+  },
+  {
+   "map_id": "cn_release_event",
+   "position": 30,
+   "capture": 20,
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "cn_release_event",
+   "position": 31,
+   "capture": 26,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 1000
+    }
+   ]
+  },
+  {
+   "map_id": "cn_release_event",
+   "position": 32,
+   "capture": 11
+  },
+  {
+   "map_id": "cn_release_event",
+   "position": 33,
+   "capture": 3
+  },
+  {
+   "map_id": "cn_release_event",
+   "position": 34,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 4
+    }
+   ]
+  }
+ ]
+}

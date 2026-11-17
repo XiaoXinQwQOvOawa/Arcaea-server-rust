@@ -1,0 +1,494 @@
+{
+ "map_id": "event_34700f868391ca0c",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 0,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "single",
+ "require_id": "kyorenromance",
+ "requires": [
+  {
+   "type": "single",
+   "id": "kyorenromance"
+  }
+ ],
+ "stamina_cost": 2,
+ "coordinate": "0,-2800",
+ "step_count": 53,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 0,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "kyorenromance"
+   ]
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 1,
+   "capture": 53
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 2,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 3,
+   "capture": 53
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 4,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "kyorenromance"
+   ]
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 5,
+   "capture": 53
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 6,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 200
+    }
+   ]
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 7,
+   "capture": 53
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 8,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "kyorenromance"
+   ]
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 9,
+   "capture": 53
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 10,
+   "capture": 10,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ],
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 11,
+   "capture": 53
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 12,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "kyorenromance"
+   ]
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 13,
+   "capture": 53,
+   "step_type": [
+    "speedlimit"
+   ],
+   "speed_limit_value": 53
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 14,
+   "capture": 6,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_tanoc",
+     "amount": 5
+    }
+   ]
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 15,
+   "capture": 16,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "battlenoone",
+    "laqryma",
+    "einherjar",
+    "izana",
+    "saikyostronger",
+    "theultimacy",
+    "rekkaresonance",
+    "kyorenromance",
+    "masqueradelegion"
+   ]
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 16,
+   "capture": 6
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 17,
+   "capture": 16,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 300
+    }
+   ]
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 18,
+   "capture": 6
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 19,
+   "capture": 16
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 20,
+   "capture": 6,
+   "step_type": [
+    "speedlimit"
+   ],
+   "speed_limit_value": 53
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 21,
+   "capture": 16
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 22,
+   "capture": 6,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 400
+    }
+   ]
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 23,
+   "capture": 16
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 24,
+   "capture": 6
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 25,
+   "capture": 16,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "battlenoone",
+    "laqryma",
+    "einherjar",
+    "izana",
+    "saikyostronger",
+    "theultimacy",
+    "rekkaresonance",
+    "kyorenromance",
+    "masqueradelegion"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 26,
+   "capture": 6
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 27,
+   "capture": 16,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 28,
+   "capture": 6
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 29,
+   "capture": 16,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 30,
+   "capture": 6,
+   "step_type": [
+    "speedlimit"
+   ],
+   "speed_limit_value": 53
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 31,
+   "capture": 16
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 32,
+   "capture": 20,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_tanoc",
+     "amount": 5
+    }
+   ]
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 33,
+   "capture": 24
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 34,
+   "capture": 20
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 35,
+   "capture": 24,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 500
+    }
+   ]
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 36,
+   "capture": 20
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 37,
+   "capture": 24
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 38,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "battlenoone",
+    "laqryma",
+    "einherjar",
+    "izana",
+    "saikyostronger",
+    "theultimacy",
+    "rekkaresonance",
+    "kyorenromance",
+    "masqueradelegion"
+   ]
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 39,
+   "capture": 24
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 40,
+   "capture": 20,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 600
+    }
+   ]
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 41,
+   "capture": 24
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 42,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "battlenoone",
+    "laqryma",
+    "einherjar",
+    "izana",
+    "saikyostronger",
+    "theultimacy",
+    "rekkaresonance",
+    "kyorenromance",
+    "masqueradelegion"
+   ]
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 43,
+   "capture": 24
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 44,
+   "capture": 20
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 45,
+   "capture": 24,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 700
+    }
+   ]
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 46,
+   "capture": 20
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 47,
+   "capture": 24
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 48,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "battlenoone",
+    "laqryma",
+    "einherjar",
+    "izana",
+    "saikyostronger",
+    "theultimacy",
+    "rekkaresonance",
+    "kyorenromance",
+    "masqueradelegion"
+   ]
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 49,
+   "capture": 24,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "battlenoone",
+    "laqryma",
+    "einherjar",
+    "izana",
+    "saikyostronger",
+    "theultimacy",
+    "rekkaresonance",
+    "kyorenromance",
+    "masqueradelegion"
+   ]
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 50,
+   "capture": 20,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ],
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 51,
+   "capture": 24,
+   "step_type": [
+    "speedlimit"
+   ],
+   "speed_limit_value": 53
+  },
+  {
+   "map_id": "event_34700f868391ca0c",
+   "position": 52,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_tanoc",
+     "amount": 5
+    }
+   ]
+  }
+ ]
+}

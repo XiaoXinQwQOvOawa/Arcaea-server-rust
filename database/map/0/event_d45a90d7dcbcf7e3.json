@@ -1,0 +1,540 @@
+{
+ "map_id": "event_d45a90d7dcbcf7e3",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 0,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "",
+ "require_id": "",
+ "stamina_cost": 2,
+ "coordinate": "-1000,-10300",
+ "step_count": 48,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 0,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "cosmogyral",
+    "energysynergymatrix",
+    "alephzero",
+    "nhelv",
+    "tau",
+    "goodrage",
+    "gengaozo",
+    "nulctrl",
+    "mvurbd",
+    "distortedfate",
+    "ascent"
+   ]
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 1,
+   "capture": 11
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 2,
+   "capture": 11
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 3,
+   "capture": 11
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 4,
+   "capture": 11
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 5,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "cosmogyral",
+    "energysynergymatrix",
+    "alephzero",
+    "nhelv",
+    "tau",
+    "goodrage",
+    "gengaozo",
+    "nulctrl",
+    "mvurbd",
+    "distortedfate",
+    "ascent"
+   ]
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 6,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 20
+    }
+   ]
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 7,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 20
+    }
+   ]
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 8,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 20
+    }
+   ]
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 9,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 20
+    }
+   ]
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 10,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "cosmogyral",
+    "energysynergymatrix",
+    "alephzero",
+    "nhelv",
+    "tau",
+    "goodrage",
+    "gengaozo",
+    "nulctrl",
+    "mvurbd",
+    "distortedfate",
+    "ascent"
+   ]
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 11,
+   "capture": 11,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 12,
+   "capture": 11
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 13,
+   "capture": 11
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 14,
+   "capture": 11
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 15,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "cosmogyral",
+    "energysynergymatrix",
+    "alephzero",
+    "nhelv",
+    "tau",
+    "goodrage",
+    "gengaozo",
+    "nulctrl",
+    "mvurbd",
+    "distortedfate",
+    "ascent"
+   ]
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 16,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 40
+    }
+   ]
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 17,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 40
+    }
+   ]
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 18,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 40
+    }
+   ]
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 19,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 40
+    }
+   ]
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 20,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "cosmogyral",
+    "energysynergymatrix",
+    "alephzero",
+    "nhelv",
+    "tau",
+    "goodrage",
+    "gengaozo",
+    "nulctrl",
+    "mvurbd",
+    "distortedfate",
+    "ascent"
+   ]
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 21,
+   "capture": 11
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 22,
+   "capture": 11,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 23,
+   "capture": 11,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 24,
+   "capture": 11
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 25,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "cosmogyral",
+    "energysynergymatrix",
+    "alephzero",
+    "nhelv",
+    "tau",
+    "goodrage",
+    "gengaozo",
+    "nulctrl",
+    "mvurbd",
+    "distortedfate",
+    "ascent"
+   ]
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 26,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 27,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 28,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 29,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 30,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "cosmogyral",
+    "energysynergymatrix",
+    "alephzero",
+    "nhelv",
+    "tau",
+    "goodrage",
+    "gengaozo",
+    "nulctrl",
+    "mvurbd",
+    "distortedfate",
+    "ascent"
+   ]
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 31,
+   "capture": 11
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 32,
+   "capture": 11
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 33,
+   "capture": 11
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 34,
+   "capture": 11,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 35,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "cosmogyral",
+    "energysynergymatrix",
+    "alephzero",
+    "nhelv",
+    "tau",
+    "goodrage",
+    "gengaozo",
+    "nulctrl",
+    "mvurbd",
+    "distortedfate",
+    "ascent"
+   ]
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 36,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 120
+    }
+   ]
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 37,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 120
+    }
+   ]
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 38,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 120
+    }
+   ]
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 39,
+   "capture": 11,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 120
+    }
+   ]
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 40,
+   "capture": 11,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "cosmogyral"
+    }
+   ],
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "cosmogyral",
+    "energysynergymatrix",
+    "alephzero",
+    "nhelv",
+    "tau",
+    "goodrage",
+    "gengaozo",
+    "nulctrl",
+    "mvurbd",
+    "distortedfate",
+    "ascent"
+   ]
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 41,
+   "capture": 22
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 42,
+   "capture": 33
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 43,
+   "capture": 44
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 44,
+   "capture": 55
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 45,
+   "capture": 66
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 46,
+   "capture": 77,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "cosmogyral",
+    "energysynergymatrix",
+    "alephzero",
+    "nhelv",
+    "tau",
+    "goodrage",
+    "gengaozo",
+    "nulctrl",
+    "mvurbd",
+    "distortedfate",
+    "ascent"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_d45a90d7dcbcf7e3",
+   "position": 47,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_course_skip_purchase",
+     "amount": 1
+    }
+   ]
+  }
+ ]
+}

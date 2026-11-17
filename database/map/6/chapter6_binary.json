@@ -1,0 +1,227 @@
+{
+ "map_id": "chapter6_binary",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 6,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "pack",
+ "require_id": "nijuusei_append_1",
+ "require_value": 1,
+ "stamina_cost": 2,
+ "coordinate": "500,150",
+ "step_count": 21,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "chapter6_binary",
+   "position": 0,
+   "capture": 45
+  },
+  {
+   "map_id": "chapter6_binary",
+   "position": 1,
+   "capture": 45
+  },
+  {
+   "map_id": "chapter6_binary",
+   "position": 2,
+   "capture": 45
+  },
+  {
+   "map_id": "chapter6_binary",
+   "position": 3,
+   "capture": 45,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 300
+    }
+   ]
+  },
+  {
+   "map_id": "chapter6_binary",
+   "position": 4,
+   "capture": 45,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "nexttoyou",
+    "silentrush",
+    "strongholds",
+    "memoryforest",
+    "singularity",
+    "redolentshape",
+    "cosmica",
+    "ascent",
+    "livefastdieyoung",
+    "guardina",
+    "empireofwinter"
+   ]
+  },
+  {
+   "map_id": "chapter6_binary",
+   "position": 5,
+   "capture": 50,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_binary",
+     "amount": 5
+    }
+   ]
+  },
+  {
+   "map_id": "chapter6_binary",
+   "position": 6,
+   "capture": 50
+  },
+  {
+   "map_id": "chapter6_binary",
+   "position": 7,
+   "capture": 50
+  },
+  {
+   "map_id": "chapter6_binary",
+   "position": 8,
+   "capture": 50,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 300
+    }
+   ]
+  },
+  {
+   "map_id": "chapter6_binary",
+   "position": 9,
+   "capture": 50,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "nexttoyou",
+    "silentrush",
+    "strongholds",
+    "memoryforest",
+    "singularity",
+    "redolentshape",
+    "cosmica",
+    "ascent",
+    "livefastdieyoung"
+   ]
+  },
+  {
+   "map_id": "chapter6_binary",
+   "position": 10,
+   "capture": 55,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_binary",
+     "amount": 5
+    }
+   ]
+  },
+  {
+   "map_id": "chapter6_binary",
+   "position": 11,
+   "capture": 55
+  },
+  {
+   "map_id": "chapter6_binary",
+   "position": 12,
+   "capture": 55
+  },
+  {
+   "map_id": "chapter6_binary",
+   "position": 13,
+   "capture": 55,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 300
+    }
+   ]
+  },
+  {
+   "map_id": "chapter6_binary",
+   "position": 14,
+   "capture": 55,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "nexttoyou",
+    "silentrush",
+    "strongholds",
+    "memoryforest",
+    "singularity",
+    "cosmica",
+    "ascent",
+    "livefastdieyoung"
+   ]
+  },
+  {
+   "map_id": "chapter6_binary",
+   "position": 15,
+   "capture": 60,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_binary",
+     "amount": 5
+    }
+   ]
+  },
+  {
+   "map_id": "chapter6_binary",
+   "position": 16,
+   "capture": 60
+  },
+  {
+   "map_id": "chapter6_binary",
+   "position": 17,
+   "capture": 60
+  },
+  {
+   "map_id": "chapter6_binary",
+   "position": 18,
+   "capture": 60,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 300
+    }
+   ]
+  },
+  {
+   "map_id": "chapter6_binary",
+   "position": 19,
+   "capture": 60,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "memoryforest",
+    "singularity",
+    "ascent"
+   ]
+  },
+  {
+   "map_id": "chapter6_binary",
+   "position": 20,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_binary",
+     "amount": 5
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "nijuusei_append_1",
+   "type": "pack"
+  }
+ ]
+}

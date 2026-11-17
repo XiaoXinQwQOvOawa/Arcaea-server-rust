@@ -1,0 +1,80 @@
+{
+ "map_id": "byd_eccentrictale",
+ "is_legacy": false,
+ "is_beyond": true,
+ "beyond_health": 200,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 2003,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "chart_unlock",
+ "require_id": "eccentrictale2",
+ "require_value": 1,
+ "stamina_cost": 3,
+ "coordinate": "-500,100",
+ "step_count": 5,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "byd_eccentrictale",
+   "position": 0,
+   "capture": 50
+  },
+  {
+   "map_id": "byd_eccentrictale",
+   "position": 1,
+   "capture": 50,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "byd_eccentrictale",
+   "position": 2,
+   "capture": 50,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 500
+    }
+   ]
+  },
+  {
+   "map_id": "byd_eccentrictale",
+   "position": 3,
+   "capture": 50,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "byd_eccentrictale",
+   "position": 4,
+   "capture": 0,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "eccentrictale3"
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "eccentrictale2",
+   "type": "chart_unlock"
+  }
+ ],
+ "disable_over": true,
+ "new_law": "fixed_bpm_low"
+}

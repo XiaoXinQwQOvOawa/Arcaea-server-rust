@@ -1,0 +1,369 @@
+{
+ "map_id": "event_95061c56413e3a1c",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 0,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "",
+ "require_id": "",
+ "stamina_cost": 2,
+ "coordinate": "-1000,-7300",
+ "step_count": 40,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 0,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "vexaria",
+    "shadesoflight",
+    "essenceoftwilight",
+    "qualia"
+   ]
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 1,
+   "capture": 17
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 2,
+   "capture": 3
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 3,
+   "capture": 9
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 4,
+   "capture": 0,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 39
+    }
+   ]
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 5,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "vexaria",
+    "shadesoflight",
+    "essenceoftwilight",
+    "ignotus",
+    "axiumcrisis",
+    "qualia"
+   ]
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 6,
+   "capture": 17
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 7,
+   "capture": 11
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 8,
+   "capture": 3
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 9,
+   "capture": 0,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 113
+    }
+   ]
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 10,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "vexaria",
+    "shadesoflight",
+    "essenceoftwilight",
+    "ignotus",
+    "axiumcrisis",
+    "solitarydream",
+    "qualia"
+   ]
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 11,
+   "capture": 19
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 12,
+   "capture": 3
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 13,
+   "capture": 21
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 14,
+   "capture": 0,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 321
+    }
+   ]
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 15,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "vexaria",
+    "shadesoflight",
+    "essenceoftwilight",
+    "ignotus",
+    "axiumcrisis",
+    "solitarydream",
+    "vividtheory",
+    "qualia",
+    "amygdata"
+   ]
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 16,
+   "capture": 20
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 17,
+   "capture": 5
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 18,
+   "capture": 27
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 19,
+   "capture": 0,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 527
+    }
+   ]
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 20,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "vexaria",
+    "shadesoflight",
+    "essenceoftwilight",
+    "ignotus",
+    "axiumcrisis",
+    "solitarydream",
+    "vividtheory",
+    "neokosmo",
+    "qualia",
+    "amygdata",
+    "letyoudivermx"
+   ]
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 21,
+   "capture": 22
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 22,
+   "capture": 7
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 23,
+   "capture": 7
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 24,
+   "capture": 0,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 77
+    }
+   ]
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 25,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "vexaria",
+    "shadesoflight",
+    "essenceoftwilight",
+    "ignotus",
+    "axiumcrisis",
+    "solitarydream",
+    "vividtheory",
+    "neokosmo",
+    "qualia",
+    "amygdata",
+    "letyoudivermx"
+   ]
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 26,
+   "capture": 23
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 27,
+   "capture": 9
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 28,
+   "capture": 27
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 29,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 30,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "vexaria",
+    "shadesoflight",
+    "essenceoftwilight",
+    "ignotus",
+    "axiumcrisis",
+    "solitarydream",
+    "vividtheory",
+    "neokosmo",
+    "rainofconflict",
+    "qualia",
+    "amygdata",
+    "letyoudivermx",
+    "ultradiaxon"
+   ]
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 31,
+   "capture": 24
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 32,
+   "capture": 11
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 33,
+   "capture": 21
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 34,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 35,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "vexaria",
+    "shadesoflight",
+    "essenceoftwilight",
+    "ignotus",
+    "axiumcrisis",
+    "solitarydream",
+    "vividtheory",
+    "neokosmo",
+    "rainofconflict",
+    "qualia",
+    "amygdata",
+    "letyoudivermx",
+    "ultradiaxon",
+    "zephyrlast"
+   ]
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 36,
+   "capture": 26
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 37,
+   "capture": 7
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 38,
+   "capture": 30
+  },
+  {
+   "map_id": "event_95061c56413e3a1c",
+   "position": 39,
+   "capture": 0,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "chronologia"
+    }
+   ]
+  }
+ ]
+}

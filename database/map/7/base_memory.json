@@ -1,0 +1,398 @@
+{
+ "map_id": "base_memory",
+ "is_legacy": true,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 7,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "",
+ "require_id": "",
+ "require_value": 1,
+ "stamina_cost": 1,
+ "coordinate": "-500,-160",
+ "step_count": 46,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "base_memory",
+   "position": 0,
+   "capture": 10
+  },
+  {
+   "map_id": "base_memory",
+   "position": 1,
+   "capture": 10
+  },
+  {
+   "map_id": "base_memory",
+   "position": 2,
+   "capture": 10
+  },
+  {
+   "map_id": "base_memory",
+   "position": 3,
+   "capture": 10
+  },
+  {
+   "map_id": "base_memory",
+   "position": 4,
+   "capture": 10
+  },
+  {
+   "map_id": "base_memory",
+   "position": 5,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "base_memory",
+   "position": 6,
+   "capture": 10
+  },
+  {
+   "map_id": "base_memory",
+   "position": 7,
+   "capture": 10
+  },
+  {
+   "map_id": "base_memory",
+   "position": 8,
+   "capture": 10
+  },
+  {
+   "map_id": "base_memory",
+   "position": 9,
+   "capture": 10
+  },
+  {
+   "map_id": "base_memory",
+   "position": 10,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "base_memory",
+   "position": 11,
+   "capture": 10
+  },
+  {
+   "map_id": "base_memory",
+   "position": 12,
+   "capture": 10
+  },
+  {
+   "map_id": "base_memory",
+   "position": 13,
+   "capture": 10
+  },
+  {
+   "map_id": "base_memory",
+   "position": 14,
+   "capture": 10
+  },
+  {
+   "map_id": "base_memory",
+   "position": 15,
+   "capture": 10,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_course_skip_purchase",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "base_memory",
+   "position": 16,
+   "capture": 10
+  },
+  {
+   "map_id": "base_memory",
+   "position": 17,
+   "capture": 10
+  },
+  {
+   "map_id": "base_memory",
+   "position": 18,
+   "capture": 10
+  },
+  {
+   "map_id": "base_memory",
+   "position": 19,
+   "capture": 10
+  },
+  {
+   "map_id": "base_memory",
+   "position": 20,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "base_memory",
+   "position": 21,
+   "capture": 10
+  },
+  {
+   "map_id": "base_memory",
+   "position": 22,
+   "capture": 10
+  },
+  {
+   "map_id": "base_memory",
+   "position": 23,
+   "capture": 10
+  },
+  {
+   "map_id": "base_memory",
+   "position": 24,
+   "capture": 10
+  },
+  {
+   "map_id": "base_memory",
+   "position": 25,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 100
+    }
+   ]
+  },
+  {
+   "map_id": "base_memory",
+   "position": 26,
+   "capture": 10
+  },
+  {
+   "map_id": "base_memory",
+   "position": 27,
+   "capture": 10
+  },
+  {
+   "map_id": "base_memory",
+   "position": 28,
+   "capture": 10
+  },
+  {
+   "map_id": "base_memory",
+   "position": 29,
+   "capture": 10
+  },
+  {
+   "map_id": "base_memory",
+   "position": 30,
+   "capture": 10,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "map_id": "base_memory",
+   "position": 31,
+   "capture": 10
+  },
+  {
+   "map_id": "base_memory",
+   "position": 32,
+   "capture": 51,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "altair"
+    }
+   ]
+  },
+  {
+   "map_id": "base_memory",
+   "position": 33,
+   "capture": 51
+  },
+  {
+   "map_id": "base_memory",
+   "position": 34,
+   "capture": 51
+  },
+  {
+   "map_id": "base_memory",
+   "position": 35,
+   "capture": 51,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 510
+    }
+   ]
+  },
+  {
+   "map_id": "base_memory",
+   "position": 36,
+   "capture": 51
+  },
+  {
+   "map_id": "base_memory",
+   "position": 37,
+   "capture": 51
+  },
+  {
+   "map_id": "base_memory",
+   "position": 38,
+   "capture": 102,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "mukishitsu"
+    }
+   ]
+  },
+  {
+   "map_id": "base_memory",
+   "position": 39,
+   "capture": 102
+  },
+  {
+   "map_id": "base_memory",
+   "position": 40,
+   "capture": 102,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 1020
+    }
+   ]
+  },
+  {
+   "map_id": "base_memory",
+   "position": 41,
+   "capture": 102
+  },
+  {
+   "map_id": "base_memory",
+   "position": 42,
+   "capture": 102
+  },
+  {
+   "map_id": "base_memory",
+   "position": 43,
+   "capture": 102
+  },
+  {
+   "map_id": "base_memory",
+   "position": 44,
+   "capture": 102,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "sayonarahatsukoi",
+    "lostcivilization",
+    "goodtek",
+    "rise",
+    "lucifer",
+    "fairytale",
+    "babaroque",
+    "snowwhite",
+    "shadesoflight",
+    "vexaria",
+    "qualia",
+    "dement",
+    "dandelion",
+    "anokumene",
+    "infinityheaven",
+    "brandnewworld",
+    "chronostasis",
+    "kanagawa",
+    "clotho",
+    "ignotus",
+    "harutopia",
+    "rabbitintheblackroom",
+    "dreaminattraction",
+    "redandblue",
+    "onelastdrive",
+    "syro",
+    "reinvent",
+    "blaster",
+    "cyberneciacatharsis",
+    "inkarusi",
+    "suomi",
+    "bookmaker",
+    "darakunosono",
+    "nhelv",
+    "espebranch",
+    "purgatorium",
+    "rugie",
+    "revixy",
+    "grimheart",
+    "vector",
+    "supernova",
+    "diode",
+    "freefall",
+    "monochromeprincess",
+    "senkyou",
+    "worldexecuteme",
+    "oblivia",
+    "sakurafubuki",
+    "nulctrl",
+    "avril",
+    "ddd",
+    "nekonote",
+    "sanskia",
+    "altair",
+    "mukishitsu",
+    "trapcrow",
+    "dialnote",
+    "remindthesouls",
+    "theformula",
+    "jingle",
+    "epicurus",
+    "satisfaction",
+    "dematerialized",
+    "caramelpop"
+   ]
+  },
+  {
+   "map_id": "base_memory",
+   "position": 45,
+   "capture": 0,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "trapcrow"
+    }
+   ]
+  }
+ ]
+}

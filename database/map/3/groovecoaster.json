@@ -1,0 +1,403 @@
+{
+ "map_id": "groovecoaster",
+ "is_legacy": true,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 3,
+ "available_from": -1,
+ "available_to": 2106124800000,
+ "is_repeatable": false,
+ "require_type": "pack",
+ "require_id": "groovecoaster",
+ "require_value": 1,
+ "stamina_cost": 1,
+ "coordinate": "280,0",
+ "step_count": 46,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "groovecoaster",
+   "position": 0,
+   "capture": 1
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 1,
+   "capture": 1
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 2,
+   "capture": 1
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 3,
+   "capture": 2
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 4,
+   "capture": 2
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 5,
+   "capture": 2
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 6,
+   "capture": 3
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 7,
+   "capture": 3
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 8,
+   "capture": 3
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 9,
+   "capture": 4
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 10,
+   "capture": 4,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin"
+   ]
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 11,
+   "capture": 4,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin"
+   ]
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 12,
+   "capture": 5,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin"
+   ]
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 13,
+   "capture": 5,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin"
+   ]
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 14,
+   "capture": 5,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin"
+   ]
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 15,
+   "capture": 6,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 55
+    }
+   ]
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 16,
+   "capture": 6
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 17,
+   "capture": 6
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 18,
+   "capture": 7
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 19,
+   "capture": 7
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 20,
+   "capture": 7,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "dxfullmetal"
+   ]
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 21,
+   "capture": 8,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "dxfullmetal"
+   ]
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 22,
+   "capture": 8,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "dxfullmetal"
+   ]
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 23,
+   "capture": 8,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 66
+    }
+   ]
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 24,
+   "capture": 9
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 25,
+   "capture": 9
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 26,
+   "capture": 9,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "omakeno"
+   ]
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 27,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "omakeno"
+   ]
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 28,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "omakeno"
+   ]
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 29,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 77
+    }
+   ]
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 30,
+   "capture": 11,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 31,
+   "capture": 11
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 32,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "scarletlance"
+   ]
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 33,
+   "capture": 12,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "scarletlance"
+   ]
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 34,
+   "capture": 12,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 88
+    }
+   ]
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 35,
+   "capture": 12
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 36,
+   "capture": 13
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 37,
+   "capture": 13,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "ouroboros"
+   ]
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 38,
+   "capture": 13,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "ouroboros"
+   ]
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 39,
+   "capture": 14,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 99
+    }
+   ]
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 40,
+   "capture": 14,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 41,
+   "capture": 14
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 42,
+   "capture": 15,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin",
+    "dxfullmetal",
+    "omakeno",
+    "scarletlance",
+    "ouroboros",
+    "gothiveofra"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 43,
+   "capture": 15,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin",
+    "dxfullmetal",
+    "omakeno",
+    "scarletlance",
+    "ouroboros",
+    "gothiveofra"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 44,
+   "capture": 15,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin",
+    "dxfullmetal",
+    "omakeno",
+    "scarletlance",
+    "ouroboros",
+    "gothiveofra"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "groovecoaster",
+   "position": 45,
+   "capture": 0,
+   "items": [
+    {
+     "type": "character",
+     "id": "22"
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "groovecoaster",
+   "type": "pack"
+  }
+ ]
+}

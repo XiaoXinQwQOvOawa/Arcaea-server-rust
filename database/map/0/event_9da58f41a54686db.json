@@ -1,0 +1,237 @@
+{
+ "map_id": "event_9da58f41a54686db",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 0,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "pack",
+ "require_id": "rotaeno",
+ "requires": [
+  {
+   "type": "pack",
+   "id": "rotaeno"
+  }
+ ],
+ "stamina_cost": 2,
+ "coordinate": "-500,-7800",
+ "step_count": 27,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "event_9da58f41a54686db",
+   "position": 0,
+   "capture": 25
+  },
+  {
+   "map_id": "event_9da58f41a54686db",
+   "position": 1,
+   "capture": 25
+  },
+  {
+   "map_id": "event_9da58f41a54686db",
+   "position": 2,
+   "capture": 25
+  },
+  {
+   "map_id": "event_9da58f41a54686db",
+   "position": 3,
+   "capture": 25
+  },
+  {
+   "map_id": "event_9da58f41a54686db",
+   "position": 4,
+   "capture": 100,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "invertedworld",
+    "waltzforlorelei",
+    "mvurbd",
+    "dualdoom",
+    "vulcanus",
+    "epitaxy"
+   ]
+  },
+  {
+   "map_id": "event_9da58f41a54686db",
+   "position": 5,
+   "capture": 25,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 500
+    }
+   ]
+  },
+  {
+   "map_id": "event_9da58f41a54686db",
+   "position": 6,
+   "capture": 25
+  },
+  {
+   "map_id": "event_9da58f41a54686db",
+   "position": 7,
+   "capture": 25
+  },
+  {
+   "map_id": "event_9da58f41a54686db",
+   "position": 8,
+   "capture": 25
+  },
+  {
+   "map_id": "event_9da58f41a54686db",
+   "position": 9,
+   "capture": 100,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "event_9da58f41a54686db",
+   "position": 10,
+   "capture": 25,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "event_9da58f41a54686db",
+   "position": 11,
+   "capture": 25
+  },
+  {
+   "map_id": "event_9da58f41a54686db",
+   "position": 12,
+   "capture": 25
+  },
+  {
+   "map_id": "event_9da58f41a54686db",
+   "position": 13,
+   "capture": 25
+  },
+  {
+   "map_id": "event_9da58f41a54686db",
+   "position": 14,
+   "capture": 100,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "invertedworld",
+    "waltzforlorelei",
+    "mvurbd",
+    "dualdoom",
+    "vulcanus",
+    "epitaxy"
+   ]
+  },
+  {
+   "map_id": "event_9da58f41a54686db",
+   "position": 15,
+   "capture": 25,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 750
+    }
+   ]
+  },
+  {
+   "map_id": "event_9da58f41a54686db",
+   "position": 16,
+   "capture": 25
+  },
+  {
+   "map_id": "event_9da58f41a54686db",
+   "position": 17,
+   "capture": 25
+  },
+  {
+   "map_id": "event_9da58f41a54686db",
+   "position": 18,
+   "capture": 25
+  },
+  {
+   "map_id": "event_9da58f41a54686db",
+   "position": 19,
+   "capture": 100,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "event_9da58f41a54686db",
+   "position": 20,
+   "capture": 25,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "event_9da58f41a54686db",
+   "position": 21,
+   "capture": 25
+  },
+  {
+   "map_id": "event_9da58f41a54686db",
+   "position": 22,
+   "capture": 25
+  },
+  {
+   "map_id": "event_9da58f41a54686db",
+   "position": 23,
+   "capture": 25
+  },
+  {
+   "map_id": "event_9da58f41a54686db",
+   "position": 24,
+   "capture": 100,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 1000
+    }
+   ]
+  },
+  {
+   "map_id": "event_9da58f41a54686db",
+   "position": 25,
+   "capture": 100,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "invertedworld",
+    "waltzforlorelei",
+    "mvurbd",
+    "dualdoom",
+    "vulcanus",
+    "epitaxy"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_9da58f41a54686db",
+   "position": 26,
+   "capture": 0,
+   "items": [
+    {
+     "type": "character",
+     "id": "77"
+    }
+   ]
+  }
+ ]
+}

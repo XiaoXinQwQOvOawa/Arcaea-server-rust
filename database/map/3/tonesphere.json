@@ -1,0 +1,349 @@
+{
+ "map_id": "tonesphere",
+ "is_legacy": true,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 3,
+ "available_from": -1,
+ "available_to": 2106124800000,
+ "is_repeatable": false,
+ "require_type": "pack",
+ "require_id": "tonesphere",
+ "require_value": 1,
+ "stamina_cost": 1,
+ "coordinate": "500,100",
+ "step_count": 38,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "tonesphere",
+   "position": 0,
+   "capture": 5,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "hikari"
+   ]
+  },
+  {
+   "map_id": "tonesphere",
+   "position": 1,
+   "capture": 5,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "hikari"
+   ]
+  },
+  {
+   "map_id": "tonesphere",
+   "position": 2,
+   "capture": 6,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "hikari"
+   ]
+  },
+  {
+   "map_id": "tonesphere",
+   "position": 3,
+   "capture": 7,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "hikari"
+   ]
+  },
+  {
+   "map_id": "tonesphere",
+   "position": 4,
+   "capture": 9,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 90
+    }
+   ]
+  },
+  {
+   "map_id": "tonesphere",
+   "position": 5,
+   "capture": 11
+  },
+  {
+   "map_id": "tonesphere",
+   "position": 6,
+   "capture": 13
+  },
+  {
+   "map_id": "tonesphere",
+   "position": 7,
+   "capture": 14
+  },
+  {
+   "map_id": "tonesphere",
+   "position": 8,
+   "capture": 15,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "hikari",
+    "stager",
+    "hallofmirrors",
+    "linearaccelerator",
+    "tiferet"
+   ]
+  },
+  {
+   "map_id": "tonesphere",
+   "position": 9,
+   "capture": 15,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "tonesphere",
+   "position": 10,
+   "capture": 15,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "tonesphere",
+   "position": 11,
+   "capture": 14
+  },
+  {
+   "map_id": "tonesphere",
+   "position": 12,
+   "capture": 13,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "hallofmirrors"
+   ]
+  },
+  {
+   "map_id": "tonesphere",
+   "position": 13,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "hallofmirrors"
+   ]
+  },
+  {
+   "map_id": "tonesphere",
+   "position": 14,
+   "capture": 9,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 90
+    }
+   ]
+  },
+  {
+   "map_id": "tonesphere",
+   "position": 15,
+   "capture": 8
+  },
+  {
+   "map_id": "tonesphere",
+   "position": 16,
+   "capture": 6
+  },
+  {
+   "map_id": "tonesphere",
+   "position": 17,
+   "capture": 5
+  },
+  {
+   "map_id": "tonesphere",
+   "position": 18,
+   "capture": 5,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "stager"
+   ]
+  },
+  {
+   "map_id": "tonesphere",
+   "position": 19,
+   "capture": 5,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "stager"
+   ]
+  },
+  {
+   "map_id": "tonesphere",
+   "position": 20,
+   "capture": 6,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "stager"
+   ]
+  },
+  {
+   "map_id": "tonesphere",
+   "position": 21,
+   "capture": 8,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "stager"
+   ]
+  },
+  {
+   "map_id": "tonesphere",
+   "position": 22,
+   "capture": 9,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 90
+    }
+   ]
+  },
+  {
+   "map_id": "tonesphere",
+   "position": 23,
+   "capture": 11
+  },
+  {
+   "map_id": "tonesphere",
+   "position": 24,
+   "capture": 12
+  },
+  {
+   "map_id": "tonesphere",
+   "position": 25,
+   "capture": 14
+  },
+  {
+   "map_id": "tonesphere",
+   "position": 26,
+   "capture": 15,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "hikari",
+    "stager",
+    "hallofmirrors",
+    "linearaccelerator",
+    "tiferet"
+   ]
+  },
+  {
+   "map_id": "tonesphere",
+   "position": 27,
+   "capture": 15,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "tonesphere",
+   "position": 28,
+   "capture": 15,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "tonesphere",
+   "position": 29,
+   "capture": 14
+  },
+  {
+   "map_id": "tonesphere",
+   "position": 30,
+   "capture": 13,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "linearaccelerator"
+   ]
+  },
+  {
+   "map_id": "tonesphere",
+   "position": 31,
+   "capture": 11,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "linearaccelerator"
+   ]
+  },
+  {
+   "map_id": "tonesphere",
+   "position": 32,
+   "capture": 9,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 90
+    }
+   ]
+  },
+  {
+   "map_id": "tonesphere",
+   "position": 33,
+   "capture": 8,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "tiferet"
+   ]
+  },
+  {
+   "map_id": "tonesphere",
+   "position": 34,
+   "capture": 6,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "tiferet"
+   ]
+  },
+  {
+   "map_id": "tonesphere",
+   "position": 35,
+   "capture": 5,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "tiferet"
+   ]
+  },
+  {
+   "map_id": "tonesphere",
+   "position": 36,
+   "capture": 5,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "tiferet"
+   ]
+  },
+  {
+   "map_id": "tonesphere",
+   "position": 37,
+   "capture": 0,
+   "items": [
+    {
+     "type": "character",
+     "id": "18"
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "tonesphere",
+   "type": "pack"
+  }
+ ]
+}

@@ -1,0 +1,1086 @@
+{
+ "map_id": "tairitsu_arcs",
+ "is_legacy": true,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 1,
+ "available_from": -1,
+ "available_to": 2106124800000,
+ "is_repeatable": false,
+ "require_type": "fragment",
+ "require_id": "",
+ "require_value": 200,
+ "stamina_cost": 0,
+ "coordinate": "-270,-150",
+ "step_count": 156,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 0,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 1,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 2,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 3,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 4,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 5,
+   "capture": 1,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 6,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 7,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 8,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 9,
+   "capture": 1
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 10,
+   "capture": 2,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "rabbitintheblackroom"
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 11,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 12,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 13,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 14,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 15,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 16,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 17,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 18,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_id": "rabbitintheblackroom"
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 19,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_id": "rabbitintheblackroom"
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 20,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 50
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 21,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 22,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 23,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 24,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 25,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 26,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 27,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 28,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 29,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 30,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 31,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 32,
+   "capture": 2,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 33,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_id": "rabbitintheblackroom"
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 34,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_id": "rabbitintheblackroom"
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 35,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 50
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 36,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 37,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 38,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 39,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 40,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 41,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 42,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 43,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 44,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 45,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 46,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 47,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 48,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 49,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 50,
+   "capture": 2,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 51,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 52,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 53,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_id": "rabbitintheblackroom"
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 54,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_id": "rabbitintheblackroom"
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 55,
+   "capture": 2,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "qualia"
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 56,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 57,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 58,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 59,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 60,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 61,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 62,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 63,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 64,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 65,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 66,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 67,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 68,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_id": "qualia"
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 69,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_id": "qualia"
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 70,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 50
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 71,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 72,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 73,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 74,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 75,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 76,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 77,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 78,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 79,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 80,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 81,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 82,
+   "capture": 2,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 83,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_id": "qualia"
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 84,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_id": "qualia"
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 85,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 50
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 86,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 87,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 88,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 89,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 90,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 91,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 92,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 93,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 94,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 95,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 96,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 97,
+   "capture": 2,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 98,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_id": "qualia"
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 99,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_id": "qualia"
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 100,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 50
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 101,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 102,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 103,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 104,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 105,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 106,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 107,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 108,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 109,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 110,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 111,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 112,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 113,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 114,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 115,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 116,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 117,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 118,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 119,
+   "capture": 2
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 120,
+   "capture": 2,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 121,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_id": "rabbitintheblackroom"
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 122,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_id": "rabbitintheblackroom"
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 123,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_id": "qualia"
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 124,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_id": "qualia"
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 125,
+   "capture": 4,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "redandblue"
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 126,
+   "capture": 4
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 127,
+   "capture": 4
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 128,
+   "capture": 4
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 129,
+   "capture": 4
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 130,
+   "capture": 4,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 4
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 131,
+   "capture": 4,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "rabbitintheblackroom",
+    "qualia",
+    "redandblue"
+   ]
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 132,
+   "capture": 4,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "rabbitintheblackroom",
+    "qualia",
+    "redandblue"
+   ]
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 133,
+   "capture": 4,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "rabbitintheblackroom",
+    "qualia",
+    "redandblue"
+   ]
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 134,
+   "capture": 4,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "rabbitintheblackroom",
+    "qualia",
+    "redandblue"
+   ]
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 135,
+   "capture": 12,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_desolate",
+     "amount": 5
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 136,
+   "capture": 12
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 137,
+   "capture": 12
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 138,
+   "capture": 12
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 139,
+   "capture": 12
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 140,
+   "capture": 12,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 4
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 141,
+   "capture": 12,
+   "restrict_type": "pack_id",
+   "restrict_id": "base"
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 142,
+   "capture": 12,
+   "restrict_type": "pack_id",
+   "restrict_id": "base"
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 143,
+   "capture": 12,
+   "restrict_type": "pack_id",
+   "restrict_id": "base"
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 144,
+   "capture": 12,
+   "restrict_type": "pack_id",
+   "restrict_id": "base"
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 145,
+   "capture": 13,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_desolate",
+     "amount": 5
+    }
+   ]
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 146,
+   "capture": 13
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 147,
+   "capture": 13
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 148,
+   "capture": 13
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 149,
+   "capture": 13
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 150,
+   "capture": 13,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 4
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 151,
+   "capture": 13,
+   "restrict_type": "song_id",
+   "restrict_id": "redandblue"
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 152,
+   "capture": 13,
+   "restrict_type": "song_id",
+   "restrict_id": "redandblue"
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 153,
+   "capture": 13,
+   "restrict_type": "song_id",
+   "restrict_id": "redandblue"
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 154,
+   "capture": 13,
+   "restrict_type": "song_id",
+   "restrict_id": "redandblue"
+  },
+  {
+   "map_id": "tairitsu_arcs",
+   "position": 155,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_desolate",
+     "amount": 5
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "",
+   "type": "fragment",
+   "value": 200
+  }
+ ]
+}

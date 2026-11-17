@@ -1,0 +1,245 @@
+{
+ "map_id": "event_23e113355fba618f",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 0,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "",
+ "require_id": "",
+ "stamina_cost": 2,
+ "coordinate": "-500,-2300",
+ "step_count": 25,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "event_23e113355fba618f",
+   "position": 0,
+   "capture": 5,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "awakening",
+    "awakeninruins",
+    "rise",
+    "riseoftheworld",
+    "vividtheory",
+    "onefr",
+    "gekka",
+    "givemeanightmare",
+    "blacklotus"
+   ]
+  },
+  {
+   "map_id": "event_23e113355fba618f",
+   "position": 1,
+   "capture": 5
+  },
+  {
+   "map_id": "event_23e113355fba618f",
+   "position": 2,
+   "capture": 5
+  },
+  {
+   "map_id": "event_23e113355fba618f",
+   "position": 3,
+   "capture": 5
+  },
+  {
+   "map_id": "event_23e113355fba618f",
+   "position": 4,
+   "capture": 5
+  },
+  {
+   "map_id": "event_23e113355fba618f",
+   "position": 5,
+   "capture": 5,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "awakening",
+    "awakeninruins",
+    "rise",
+    "riseoftheworld",
+    "tsukinimurakumo",
+    "mantis",
+    "worldfragments",
+    "astrawalkthrough",
+    "chronicle"
+   ]
+  },
+  {
+   "map_id": "event_23e113355fba618f",
+   "position": 6,
+   "capture": 10
+  },
+  {
+   "map_id": "event_23e113355fba618f",
+   "position": 7,
+   "capture": 10
+  },
+  {
+   "map_id": "event_23e113355fba618f",
+   "position": 8,
+   "capture": 10
+  },
+  {
+   "map_id": "event_23e113355fba618f",
+   "position": 9,
+   "capture": 10
+  },
+  {
+   "map_id": "event_23e113355fba618f",
+   "position": 10,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "awakening",
+    "awakeninruins",
+    "rise",
+    "riseoftheworld",
+    "hellohell",
+    "ichirin",
+    "morningloom",
+    "lethalvoltage"
+   ]
+  },
+  {
+   "map_id": "event_23e113355fba618f",
+   "position": 11,
+   "capture": 15
+  },
+  {
+   "map_id": "event_23e113355fba618f",
+   "position": 12,
+   "capture": 15
+  },
+  {
+   "map_id": "event_23e113355fba618f",
+   "position": 13,
+   "capture": 15
+  },
+  {
+   "map_id": "event_23e113355fba618f",
+   "position": 14,
+   "capture": 15
+  },
+  {
+   "map_id": "event_23e113355fba618f",
+   "position": 15,
+   "capture": 15,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "awakening",
+    "awakeninruins",
+    "rise",
+    "riseoftheworld",
+    "mod",
+    "particle",
+    "paradoxpalette",
+    "xxium"
+   ]
+  },
+  {
+   "map_id": "event_23e113355fba618f",
+   "position": 16,
+   "capture": 20
+  },
+  {
+   "map_id": "event_23e113355fba618f",
+   "position": 17,
+   "capture": 20
+  },
+  {
+   "map_id": "event_23e113355fba618f",
+   "position": 18,
+   "capture": 20
+  },
+  {
+   "map_id": "event_23e113355fba618f",
+   "position": 19,
+   "capture": 20
+  },
+  {
+   "map_id": "event_23e113355fba618f",
+   "position": 20,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "awakening",
+    "awakeninruins",
+    "rise",
+    "riseoftheworld",
+    "vividtheory",
+    "onefr",
+    "gekka",
+    "givemeanightmare",
+    "blacklotus",
+    "tsukinimurakumo",
+    "mantis",
+    "worldfragments",
+    "astrawalkthrough",
+    "chronicle",
+    "hellohell",
+    "ichirin",
+    "morningloom",
+    "lethalvoltage",
+    "mod",
+    "particle",
+    "paradoxpalette",
+    "xxium"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_23e113355fba618f",
+   "position": 21,
+   "capture": 25,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 500
+    }
+   ]
+  },
+  {
+   "map_id": "event_23e113355fba618f",
+   "position": 22,
+   "capture": 25,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "event_23e113355fba618f",
+   "position": 23,
+   "capture": 25,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "event_23e113355fba618f",
+   "position": 24,
+   "capture": 0,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "awakening"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,326 @@
+{
+ "map_id": "byd_fairytale",
+ "is_legacy": false,
+ "is_beyond": true,
+ "beyond_health": 200,
+ "character_affinity": [
+  0,
+  1
+ ],
+ "affinity_multiplier": [
+  2.5,
+  1.5
+ ],
+ "chapter": 1001,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "chart_unlock",
+ "require_id": "fairytale2",
+ "require_value": 1,
+ "stamina_cost": 1,
+ "coordinate": "400,650",
+ "step_count": 56,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "byd_fairytale",
+   "position": 0,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 1,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 2,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 3,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 4,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 5,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 6,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 7,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 8,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 9,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 10,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 11,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 12,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 13,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 14,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 15,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 16,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 17,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 18,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 19,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 20,
+   "capture": 4,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 21,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 22,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 23,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 24,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 25,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 26,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 27,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 28,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 29,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 30,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 31,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 32,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 33,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 34,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 35,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 36,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 37,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 38,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 39,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 40,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 41,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 42,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 43,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 44,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 45,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 46,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 47,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 48,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 49,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 50,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 51,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 52,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 53,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 54,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_fairytale",
+   "position": 55,
+   "capture": 0,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "fairytale3"
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "fairytale2",
+   "type": "chart_unlock"
+  }
+ ]
+}

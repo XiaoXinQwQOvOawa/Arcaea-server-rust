@@ -1,0 +1,895 @@
+{
+ "map_id": "chapter_4_scenery",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 4,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": true,
+ "require_type": "chapter_step",
+ "require_id": "",
+ "require_value": 240,
+ "stamina_cost": 2,
+ "coordinate": "100,-115",
+ "step_count": 101,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 0,
+   "capture": 5
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 1,
+   "capture": 6,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "grimheart",
+    "vector",
+    "revixy",
+    "supernova",
+    "diode",
+    "freefall",
+    "monochromeprincess"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 2,
+   "capture": 7
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 3,
+   "capture": 8,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "grimheart",
+    "vector",
+    "revixy",
+    "supernova",
+    "diode",
+    "freefall",
+    "monochromeprincess"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 4,
+   "capture": 9
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 5,
+   "capture": 10,
+   "items": [
+    {
+     "type": "world_unlock",
+     "id": "scenery_chap4"
+    }
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 6,
+   "capture": 11
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 7,
+   "capture": 12,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "grimheart",
+    "vector",
+    "revixy",
+    "supernova",
+    "diode",
+    "freefall",
+    "monochromeprincess"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 8,
+   "capture": 13
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 9,
+   "capture": 14,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "grimheart",
+    "vector",
+    "revixy",
+    "supernova",
+    "diode",
+    "freefall",
+    "monochromeprincess"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 10,
+   "capture": 15
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 11,
+   "capture": 14,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "grimheart",
+    "vector"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 12,
+   "capture": 13
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 13,
+   "capture": 12,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "grimheart",
+    "vector"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 14,
+   "capture": 11
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 15,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "grimheart",
+    "vector"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 16,
+   "capture": 9
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 17,
+   "capture": 8,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "grimheart",
+    "vector"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 18,
+   "capture": 7
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 19,
+   "capture": 6,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "grimheart",
+    "vector"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 20,
+   "capture": 5
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 21,
+   "capture": 6,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "revixy",
+    "supernova"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 22,
+   "capture": 7
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 23,
+   "capture": 8,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "revixy",
+    "supernova"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 24,
+   "capture": 9
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 25,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "revixy",
+    "supernova"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 26,
+   "capture": 11
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 27,
+   "capture": 12,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "revixy",
+    "supernova"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 28,
+   "capture": 13
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 29,
+   "capture": 14,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "revixy",
+    "supernova"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 30,
+   "capture": 15
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 31,
+   "capture": 14,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "diode",
+    "freefall",
+    "monochromeprincess"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 32,
+   "capture": 13
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 33,
+   "capture": 12,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "diode",
+    "freefall",
+    "monochromeprincess"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 34,
+   "capture": 11
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 35,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "diode",
+    "freefall",
+    "monochromeprincess"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 36,
+   "capture": 9
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 37,
+   "capture": 8,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "diode",
+    "freefall",
+    "monochromeprincess"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 38,
+   "capture": 7
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 39,
+   "capture": 6,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "diode",
+    "freefall",
+    "monochromeprincess"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 40,
+   "capture": 5
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 41,
+   "capture": 6,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "grimheart",
+    "vector",
+    "revixy",
+    "supernova",
+    "diode",
+    "freefall",
+    "monochromeprincess"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 42,
+   "capture": 7
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 43,
+   "capture": 8,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "grimheart",
+    "vector",
+    "revixy",
+    "supernova",
+    "diode",
+    "freefall",
+    "monochromeprincess"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 44,
+   "capture": 9
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 45,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "grimheart",
+    "vector",
+    "revixy",
+    "supernova",
+    "diode",
+    "freefall",
+    "monochromeprincess"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 46,
+   "capture": 11
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 47,
+   "capture": 12,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "grimheart",
+    "vector",
+    "revixy",
+    "supernova",
+    "diode",
+    "freefall",
+    "monochromeprincess"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 48,
+   "capture": 13
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 49,
+   "capture": 14,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "grimheart",
+    "vector",
+    "revixy",
+    "supernova",
+    "diode",
+    "freefall",
+    "monochromeprincess"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 50,
+   "capture": 15
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 51,
+   "capture": 14,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "grimheart",
+    "vector"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 52,
+   "capture": 13
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 53,
+   "capture": 12,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "grimheart",
+    "vector"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 54,
+   "capture": 11
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 55,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "grimheart",
+    "vector"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 56,
+   "capture": 9
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 57,
+   "capture": 8,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "grimheart",
+    "vector"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 58,
+   "capture": 7
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 59,
+   "capture": 6,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "grimheart",
+    "vector"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 60,
+   "capture": 5
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 61,
+   "capture": 6,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "revixy",
+    "supernova"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 62,
+   "capture": 7
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 63,
+   "capture": 8,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "revixy",
+    "supernova"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 64,
+   "capture": 9
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 65,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "revixy",
+    "supernova"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 66,
+   "capture": 11
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 67,
+   "capture": 12,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "revixy",
+    "supernova"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 68,
+   "capture": 13
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 69,
+   "capture": 14,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "revixy",
+    "supernova"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 70,
+   "capture": 15
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 71,
+   "capture": 14,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "diode",
+    "freefall",
+    "monochromeprincess"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 72,
+   "capture": 13
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 73,
+   "capture": 12,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "diode",
+    "freefall",
+    "monochromeprincess"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 74,
+   "capture": 11
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 75,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "diode",
+    "freefall",
+    "monochromeprincess"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 76,
+   "capture": 9
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 77,
+   "capture": 8,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "diode",
+    "freefall",
+    "monochromeprincess"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 78,
+   "capture": 7
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 79,
+   "capture": 6,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "diode",
+    "freefall",
+    "monochromeprincess"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 80,
+   "capture": 5
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 81,
+   "capture": 6,
+   "step_type": [
+    "speedlimit"
+   ],
+   "speed_limit_value": 30
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 82,
+   "capture": 7
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 83,
+   "capture": 8,
+   "step_type": [
+    "speedlimit"
+   ],
+   "speed_limit_value": 30
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 84,
+   "capture": 9
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 85,
+   "capture": 10,
+   "step_type": [
+    "speedlimit"
+   ],
+   "speed_limit_value": 30
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 86,
+   "capture": 11
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 87,
+   "capture": 12,
+   "step_type": [
+    "speedlimit"
+   ],
+   "speed_limit_value": 30
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 88,
+   "capture": 13
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 89,
+   "capture": 14,
+   "step_type": [
+    "speedlimit"
+   ],
+   "speed_limit_value": 30
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 90,
+   "capture": 15
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 91,
+   "capture": 14,
+   "step_type": [
+    "speedlimit"
+   ],
+   "speed_limit_value": 30
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 92,
+   "capture": 13
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 93,
+   "capture": 12,
+   "step_type": [
+    "speedlimit"
+   ],
+   "speed_limit_value": 30
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 94,
+   "capture": 11
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 95,
+   "capture": 10,
+   "step_type": [
+    "speedlimit"
+   ],
+   "speed_limit_value": 30
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 96,
+   "capture": 9
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 97,
+   "capture": 8,
+   "step_type": [
+    "speedlimit"
+   ],
+   "speed_limit_value": 30
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 98,
+   "capture": 7
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 99,
+   "capture": 6,
+   "step_type": [
+    "speedlimit"
+   ],
+   "speed_limit_value": 30
+  },
+  {
+   "map_id": "chapter_4_scenery",
+   "position": 100,
+   "capture": 0,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 2000
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "",
+   "type": "chapter_step",
+   "value": 240
+  }
+ ]
+}

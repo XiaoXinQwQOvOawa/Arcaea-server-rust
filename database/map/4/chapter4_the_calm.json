@@ -1,0 +1,1510 @@
+{
+ "map_id": "chapter4_the_calm",
+ "is_legacy": true,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 4,
+ "available_from": -1,
+ "available_to": 2106124800000,
+ "is_repeatable": false,
+ "require_type": "fragment",
+ "require_id": "",
+ "require_value": 200,
+ "stamina_cost": 0,
+ "coordinate": "-380,20",
+ "step_count": 167,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 0,
+   "capture": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 1,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 10
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 2,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 10
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 3,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 10
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 4,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 10
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 5,
+   "capture": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 6,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 7,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 8,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 9,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 10,
+   "capture": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 11,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 15
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 12,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 15
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 13,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 15
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 14,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 15
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 15,
+   "capture": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 16,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 17,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 18,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 19,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 20,
+   "capture": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 21,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 20
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 22,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 20
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 23,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 20
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 24,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 20
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 25,
+   "capture": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 26,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 27,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 28,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 29,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 30,
+   "capture": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 31,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 32,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 33,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 34,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 25
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 35,
+   "capture": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 36,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 37,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 38,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 39,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 40,
+   "capture": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 41,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 42,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 43,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 44,
+   "capture": 2,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 45,
+   "capture": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 46,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 47,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 48,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 49,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 50,
+   "capture": 3
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 51,
+   "capture": 3,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 35
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 52,
+   "capture": 3,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 35
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 53,
+   "capture": 3,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 35
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 54,
+   "capture": 3,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "diode"
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 55,
+   "capture": 3
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 56,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 57,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 58,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 59,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 60,
+   "capture": 3
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 61,
+   "capture": 3,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "diode"
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 62,
+   "capture": 3,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 40
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 63,
+   "capture": 3,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "diode"
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 64,
+   "capture": 3,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 40
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 65,
+   "capture": 3
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 66,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 67,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 68,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 69,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 70,
+   "capture": 3
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 71,
+   "capture": 3,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "diode"
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 72,
+   "capture": 3,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 45
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 73,
+   "capture": 3,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "diode"
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 74,
+   "capture": 3,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 45
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 75,
+   "capture": 3
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 76,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 77,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 78,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 79,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 80,
+   "capture": 3
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 81,
+   "capture": 3,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "diode"
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 82,
+   "capture": 3,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 50
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 83,
+   "capture": 3,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "diode"
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 84,
+   "capture": 3,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 50
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 85,
+   "capture": 3
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 86,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 87,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 88,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 89,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 90,
+   "capture": 3
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 91,
+   "capture": 3,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "diode"
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 92,
+   "capture": 3,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 55
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 93,
+   "capture": 3,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "diode"
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 94,
+   "capture": 3,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "freefall"
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 95,
+   "capture": 3
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 96,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 97,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 98,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 99,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 100,
+   "capture": 3
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 101,
+   "capture": 3,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "freefall"
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 102,
+   "capture": 3,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 60
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 103,
+   "capture": 3,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "freefall"
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 104,
+   "capture": 3,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 60
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 105,
+   "capture": 3
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 106,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 107,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 108,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 109,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 110,
+   "capture": 4
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 111,
+   "capture": 4,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "freefall"
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 112,
+   "capture": 4,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 65
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 113,
+   "capture": 4,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "freefall"
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 114,
+   "capture": 4,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 65
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 115,
+   "capture": 4
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 116,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 117,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 118,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 119,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 120,
+   "capture": 4
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 121,
+   "capture": 4,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "freefall"
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 122,
+   "capture": 4,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 70
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 123,
+   "capture": 4,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "freefall"
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 124,
+   "capture": 4,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 70
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 125,
+   "capture": 4
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 126,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 127,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 128,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 129,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 130,
+   "capture": 4
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 131,
+   "capture": 4,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "freefall"
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 132,
+   "capture": 4,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 75
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 133,
+   "capture": 4,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "freefall"
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 134,
+   "capture": 4,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "monochromeprincess"
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 135,
+   "capture": 4
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 136,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 137,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 138,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 139,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 140,
+   "capture": 4
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 141,
+   "capture": 4,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "diode"
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 142,
+   "capture": 4,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "freefall"
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 143,
+   "capture": 4,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "monochromeprincess"
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 144,
+   "capture": 4
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 145,
+   "capture": 4,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 3
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 146,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 147,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 148,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 149,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 150,
+   "capture": 13
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 151,
+   "capture": 13,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "diode",
+    "senkyou",
+    "heavenlycaress",
+    "filament",
+    "gloryroad",
+    "melodyoflove",
+    "aiueoon",
+    "chelsea"
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 152,
+   "capture": 13
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 153,
+   "capture": 13
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 154,
+   "capture": 13,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "monochromeprincess",
+    "freefall",
+    "mirzam",
+    "tiemedowngently",
+    "valhallazero"
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 155,
+   "capture": 13,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_sunset",
+     "amount": 5
+    }
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 156,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 157,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 158,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 159,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 2
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 160,
+   "capture": 13
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 161,
+   "capture": 13,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "diode",
+    "senkyou",
+    "heavenlycaress",
+    "filament",
+    "gloryroad",
+    "melodyoflove",
+    "aiueoon",
+    "chelsea",
+    "monochromeprincess",
+    "freefall",
+    "mirzam",
+    "tiemedowngently",
+    "valhallazero"
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 162,
+   "capture": 13
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 163,
+   "capture": 13
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 164,
+   "capture": 13,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "diode",
+    "senkyou",
+    "heavenlycaress",
+    "filament",
+    "gloryroad",
+    "melodyoflove",
+    "aiueoon",
+    "chelsea",
+    "monochromeprincess",
+    "freefall",
+    "mirzam",
+    "tiemedowngently",
+    "valhallazero"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 165,
+   "capture": 13
+  },
+  {
+   "map_id": "chapter4_the_calm",
+   "position": 166,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_sunset",
+     "amount": 5
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "",
+   "type": "fragment",
+   "value": 200
+  }
+ ]
+}

@@ -1,0 +1,340 @@
+{
+ "map_id": "byd_laqryma",
+ "is_legacy": false,
+ "is_beyond": true,
+ "beyond_health": 200,
+ "character_affinity": [
+  34
+ ],
+ "affinity_multiplier": [
+  6
+ ],
+ "chapter": 1001,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "chart_unlock",
+ "require_id": "laqryma2",
+ "require_value": 1,
+ "stamina_cost": 1,
+ "coordinate": "-650,900",
+ "step_count": 58,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "byd_laqryma",
+   "position": 0,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 1,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 2,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 3,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 4,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 5,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 6,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 7,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 8,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 9,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 10,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 11,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 12,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 13,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 14,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 15,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 16,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 17,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 18,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 19,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 20,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 21,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 22,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 23,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 24,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 25,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 26,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 27,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 28,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 29,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 30,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 31,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 32,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 33,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 34,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 35,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 36,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 37,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 38,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 39,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 40,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 41,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 42,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 43,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 44,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 45,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 46,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 47,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 48,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 49,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 50,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 51,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 52,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 53,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 54,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 55,
+   "capture": 3,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 500
+    }
+   ]
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 56,
+   "capture": 3,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "byd_laqryma",
+   "position": 57,
+   "capture": 0,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "laqryma3"
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "laqryma2",
+   "type": "chart_unlock"
+  }
+ ]
+}

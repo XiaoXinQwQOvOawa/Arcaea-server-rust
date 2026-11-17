@@ -1,0 +1,102 @@
+{
+ "map_id": "byd_freefall",
+ "is_legacy": false,
+ "is_beyond": true,
+ "beyond_health": 250,
+ "character_affinity": [
+  58,
+  30
+ ],
+ "affinity_multiplier": [
+  1.7,
+  3
+ ],
+ "chapter": 1001,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "chart_unlock",
+ "require_id": "freefall2",
+ "require_value": 1,
+ "stamina_cost": 1,
+ "coordinate": "-650,-400",
+ "step_count": 6,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "byd_freefall",
+   "position": 0,
+   "capture": 1
+  },
+  {
+   "map_id": "byd_freefall",
+   "position": 1,
+   "capture": 1,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 1000
+    }
+   ]
+  },
+  {
+   "map_id": "byd_freefall",
+   "position": 2,
+   "capture": 198,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "map_id": "byd_freefall",
+   "position": 3,
+   "capture": 40,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "ascent",
+    "dazzlehop",
+    "dropdead",
+    "fallensquare",
+    "freemyself",
+    "freefall",
+    "akinokagerou",
+    "jump",
+    "letyoudivermx",
+    "rise"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "byd_freefall",
+   "position": 4,
+   "capture": 10,
+   "step_type": [
+    "speedlimit"
+   ],
+   "speed_limit_value": 20
+  },
+  {
+   "map_id": "byd_freefall",
+   "position": 5,
+   "capture": 0,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "freefall3"
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "freefall2",
+   "type": "chart_unlock"
+  }
+ ]
+}

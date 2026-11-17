@@ -1,0 +1,382 @@
+{
+ "map_id": "event_aa7463d00ac8a60b",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 0,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "pack",
+ "require_id": "chunithm_append_3",
+ "requires": [
+  {
+   "type": "pack",
+   "id": "chunithm_append_3"
+  }
+ ],
+ "stamina_cost": 2,
+ "coordinate": "1000,-8300",
+ "step_count": 42,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 0,
+   "capture": 20
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 1,
+   "capture": 20
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 2,
+   "capture": 20
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 3,
+   "capture": 20
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 4,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "eightem",
+    "blazingair",
+    "ignition",
+    "daat"
+   ]
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 5,
+   "capture": 20,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 300
+    }
+   ]
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 6,
+   "capture": 25
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 7,
+   "capture": 25
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 8,
+   "capture": 25
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 9,
+   "capture": 25
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 10,
+   "capture": 25,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 11,
+   "capture": 30
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 12,
+   "capture": 30
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 13,
+   "capture": 30,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "eightem",
+    "blazingair",
+    "ignition",
+    "daat"
+   ]
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 14,
+   "capture": 30,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 500
+    }
+   ]
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 15,
+   "capture": 30,
+   "items": [
+    {
+     "type": "character",
+     "id": "81"
+    }
+   ]
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 16,
+   "capture": 35
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 17,
+   "capture": 35
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 18,
+   "capture": 35
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 19,
+   "capture": 35,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 500
+    }
+   ]
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 20,
+   "capture": 35,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 21,
+   "capture": 40
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 22,
+   "capture": 40
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 23,
+   "capture": 40,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "eightem",
+    "blazingair",
+    "ignition",
+    "daat"
+   ]
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 24,
+   "capture": 40,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 1000
+    }
+   ]
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 25,
+   "capture": 40,
+   "items": [
+    {
+     "type": "character",
+     "id": "82"
+    }
+   ]
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 26,
+   "capture": 45
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 27,
+   "capture": 45
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 28,
+   "capture": 45
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 29,
+   "capture": 45,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 1500
+    }
+   ]
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 30,
+   "capture": 45,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_chunithm",
+     "amount": 5
+    }
+   ]
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 31,
+   "capture": 50
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 32,
+   "capture": 50
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 33,
+   "capture": 50,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "teriqma",
+    "climax",
+    "garakuta",
+    "ikazuchi",
+    "lastcelebration",
+    "gou",
+    "worldvanquisher",
+    "cosmopop",
+    "impact",
+    "genesischunithm",
+    "trrricksters",
+    "spidersthread",
+    "eightem",
+    "blazingair",
+    "ignition",
+    "daat"
+   ]
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 34,
+   "capture": 50,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_chunithm",
+     "amount": 10
+    }
+   ]
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 35,
+   "capture": 50,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 3
+    }
+   ]
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 36,
+   "capture": 55
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 37,
+   "capture": 55
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 38,
+   "capture": 55
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 39,
+   "capture": 55
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 40,
+   "capture": 55,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "teriqma",
+    "climax",
+    "garakuta",
+    "ikazuchi",
+    "lastcelebration",
+    "gou",
+    "worldvanquisher",
+    "cosmopop",
+    "impact",
+    "genesischunithm",
+    "trrricksters",
+    "spidersthread",
+    "eightem",
+    "blazingair",
+    "ignition",
+    "daat"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_aa7463d00ac8a60b",
+   "position": 41,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_chunithm",
+     "amount": 15
+    }
+   ]
+  }
+ ]
+}

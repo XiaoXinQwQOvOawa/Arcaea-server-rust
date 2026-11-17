@@ -1,0 +1,116 @@
+{
+ "map_id": "byd_ignotus",
+ "is_legacy": false,
+ "is_beyond": true,
+ "beyond_health": 250,
+ "character_affinity": [
+  7,
+  15
+ ],
+ "affinity_multiplier": [
+  1.9,
+  2
+ ],
+ "chapter": 1001,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "chart_unlock",
+ "require_id": "ignotus2",
+ "require_value": 1,
+ "stamina_cost": 1,
+ "coordinate": "0,1000",
+ "step_count": 6,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "byd_ignotus",
+   "position": 0,
+   "capture": 18,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "ignotus",
+    "memoryfactory",
+    "shadesoflight",
+    "essenceoftwilight",
+    "flyburg",
+    "qualia",
+    "strongholds",
+    "lethaeus",
+    "modelista",
+    "pragmatism",
+    "grievouslady"
+   ]
+  },
+  {
+   "map_id": "byd_ignotus",
+   "position": 1,
+   "capture": 23,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 401
+    }
+   ]
+  },
+  {
+   "map_id": "byd_ignotus",
+   "position": 2,
+   "capture": 19,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "ignotus",
+    "memoryfactory",
+    "shadesoflight",
+    "essenceoftwilight",
+    "flyburg",
+    "qualia",
+    "strongholds",
+    "lethaeus",
+    "modelista",
+    "pragmatism",
+    "grievouslady"
+   ],
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 401
+    }
+   ]
+  },
+  {
+   "map_id": "byd_ignotus",
+   "position": 3,
+   "capture": 140
+  },
+  {
+   "map_id": "byd_ignotus",
+   "position": 4,
+   "capture": 50,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 8
+    }
+   ]
+  },
+  {
+   "map_id": "byd_ignotus",
+   "position": 5,
+   "capture": 0,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "ignotus3"
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "ignotus2",
+   "type": "chart_unlock"
+  }
+ ]
+}

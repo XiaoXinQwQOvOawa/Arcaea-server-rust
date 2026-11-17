@@ -1,0 +1,118 @@
+{
+ "map_id": "nextstage",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 9,
+ "available_from": -1,
+ "available_to": 2106124800000,
+ "is_repeatable": false,
+ "require_type": "pack",
+ "require_id": "nextstage",
+ "require_value": 1,
+ "stamina_cost": 2,
+ "coordinate": "200,-240",
+ "step_count": 13,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "nextstage",
+   "position": 0,
+   "capture": 10
+  },
+  {
+   "map_id": "nextstage",
+   "position": 1,
+   "capture": 10
+  },
+  {
+   "map_id": "nextstage",
+   "position": 2,
+   "capture": 10
+  },
+  {
+   "map_id": "nextstage",
+   "position": 3,
+   "capture": 10
+  },
+  {
+   "map_id": "nextstage",
+   "position": 4,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 220
+    }
+   ]
+  },
+  {
+   "map_id": "nextstage",
+   "position": 5,
+   "capture": 10
+  },
+  {
+   "map_id": "nextstage",
+   "position": 6,
+   "capture": 10
+  },
+  {
+   "map_id": "nextstage",
+   "position": 7,
+   "capture": 10
+  },
+  {
+   "map_id": "nextstage",
+   "position": 8,
+   "capture": 10,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "nextstage",
+   "position": 9,
+   "capture": 10
+  },
+  {
+   "map_id": "nextstage",
+   "position": 10,
+   "capture": 10,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "nextstage",
+   "position": 11,
+   "capture": 10
+  },
+  {
+   "map_id": "nextstage",
+   "position": 12,
+   "capture": 0,
+   "items": [
+    {
+     "type": "character",
+     "id": "92"
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "nextstage",
+   "type": "pack"
+  }
+ ]
+}

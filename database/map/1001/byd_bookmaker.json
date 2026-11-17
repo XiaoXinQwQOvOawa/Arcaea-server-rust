@@ -1,0 +1,672 @@
+{
+ "map_id": "byd_bookmaker",
+ "is_legacy": false,
+ "is_beyond": true,
+ "beyond_health": 300,
+ "character_affinity": [
+  23,
+  34,
+  47
+ ],
+ "affinity_multiplier": [
+  1.3,
+  5,
+  3.8
+ ],
+ "chapter": 1001,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "chart_unlock",
+ "require_id": "bookmaker2",
+ "require_value": 1,
+ "stamina_cost": 1,
+ "coordinate": "-650,-650",
+ "step_count": 91,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "byd_bookmaker",
+   "position": 0,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 1,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 2,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 3,
+   "capture": 4,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 4,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 5,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 6,
+   "capture": 4,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 7,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 8,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 9,
+   "capture": 4,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 10,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 11,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 12,
+   "capture": 4,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 13,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 14,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 15,
+   "capture": 4,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 16,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 17,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 18,
+   "capture": 4,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 19,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 20,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 21,
+   "capture": 4,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 22,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 23,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 24,
+   "capture": 4,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 25,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 26,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 27,
+   "capture": 4,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 28,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 29,
+   "capture": 4
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 30,
+   "capture": 3,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 31,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 32,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 33,
+   "capture": 3,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 34,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 35,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 36,
+   "capture": 3,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 37,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 38,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 39,
+   "capture": 3,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 40,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 41,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 42,
+   "capture": 3,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 43,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 44,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 45,
+   "capture": 3,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 46,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 47,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 48,
+   "capture": 3,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 49,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 50,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 51,
+   "capture": 3,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 52,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 53,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 54,
+   "capture": 3,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 55,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 56,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 57,
+   "capture": 3,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 58,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 59,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 60,
+   "capture": 3,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 61,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 62,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 63,
+   "capture": 3,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 64,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 65,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 66,
+   "capture": 3,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 67,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 68,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 69,
+   "capture": 3,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 70,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 71,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 72,
+   "capture": 3,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 73,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 74,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 75,
+   "capture": 3,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 76,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 77,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 78,
+   "capture": 3,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 79,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 80,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 81,
+   "capture": 3,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 82,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 83,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 84,
+   "capture": 3,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 85,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 86,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 87,
+   "capture": 3,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 30
+    }
+   ]
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 88,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 89,
+   "capture": 3
+  },
+  {
+   "map_id": "byd_bookmaker",
+   "position": 90,
+   "capture": 0,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "bookmaker3"
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "bookmaker2",
+   "type": "chart_unlock"
+  }
+ ]
+}

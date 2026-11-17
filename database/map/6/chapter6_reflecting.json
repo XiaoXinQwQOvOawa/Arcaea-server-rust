@@ -1,0 +1,675 @@
+{
+ "map_id": "chapter6_reflecting",
+ "is_legacy": true,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 6,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "",
+ "require_id": "",
+ "require_value": 1,
+ "stamina_cost": 1,
+ "coordinate": "100,150",
+ "step_count": 58,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 0,
+   "capture": 15
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 1,
+   "capture": 15
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 2,
+   "capture": 15
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 3,
+   "capture": 15
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 4,
+   "capture": 15
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 5,
+   "capture": 15,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 135
+    }
+   ]
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 6,
+   "capture": 15
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 7,
+   "capture": 15
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 8,
+   "capture": 15
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 9,
+   "capture": 15
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 10,
+   "capture": 15,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 135
+    }
+   ]
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 11,
+   "capture": 15
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 12,
+   "capture": 15
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 13,
+   "capture": 15
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 14,
+   "capture": 15
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 15,
+   "capture": 15,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 135
+    }
+   ]
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 16,
+   "capture": 15
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 17,
+   "capture": 15
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 18,
+   "capture": 15
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 19,
+   "capture": 15
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 20,
+   "capture": 15,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "ddd"
+    }
+   ]
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 21,
+   "capture": 15
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 22,
+   "capture": 15,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "ddd"
+   ]
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 23,
+   "capture": 15,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "sayonarahatsukoi",
+    "lostcivilization",
+    "goodtek",
+    "rise",
+    "lucifer",
+    "fairytale",
+    "babaroque",
+    "snowwhite",
+    "shadesoflight",
+    "vexaria",
+    "qualia",
+    "dement",
+    "dandelion",
+    "anokumene",
+    "infinityheaven",
+    "brandnewworld",
+    "chronostasis",
+    "kanagawa",
+    "clotho",
+    "ignotus",
+    "harutopia",
+    "rabbitintheblackroom",
+    "dreaminattraction",
+    "redandblue",
+    "onelastdrive",
+    "syro",
+    "reinvent",
+    "blaster",
+    "cyberneciacatharsis",
+    "inkarusi",
+    "suomi",
+    "bookmaker",
+    "darakunosono",
+    "nhelv",
+    "espebranch",
+    "purgatorium",
+    "rugie",
+    "revixy",
+    "grimheart",
+    "vector",
+    "supernova",
+    "diode",
+    "freefall",
+    "monochromeprincess",
+    "senkyou",
+    "worldexecuteme",
+    "oblivia",
+    "sakurafubuki",
+    "nulctrl",
+    "avril",
+    "ddd",
+    "nekonote",
+    "sanskia",
+    "altair",
+    "mukishitsu",
+    "trapcrow",
+    "dialnote",
+    "remindthesouls",
+    "theformula",
+    "jingle",
+    "epicurus",
+    "satisfaction",
+    "dematerialized",
+    "caramelpop"
+   ]
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 24,
+   "capture": 15
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 25,
+   "capture": 15,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 135
+    }
+   ]
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 26,
+   "capture": 15
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 27,
+   "capture": 15
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 28,
+   "capture": 15
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 29,
+   "capture": 15
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 30,
+   "capture": 15,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 135
+    }
+   ]
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 31,
+   "capture": 15
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 32,
+   "capture": 15,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "ddd"
+   ]
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 33,
+   "capture": 15,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "sayonarahatsukoi",
+    "lostcivilization",
+    "goodtek",
+    "rise",
+    "lucifer",
+    "fairytale",
+    "babaroque",
+    "snowwhite",
+    "shadesoflight",
+    "vexaria",
+    "qualia",
+    "dement",
+    "dandelion",
+    "anokumene",
+    "infinityheaven",
+    "brandnewworld",
+    "chronostasis",
+    "kanagawa",
+    "clotho",
+    "ignotus",
+    "harutopia",
+    "rabbitintheblackroom",
+    "dreaminattraction",
+    "redandblue",
+    "onelastdrive",
+    "syro",
+    "reinvent",
+    "blaster",
+    "cyberneciacatharsis",
+    "inkarusi",
+    "suomi",
+    "bookmaker",
+    "darakunosono",
+    "nhelv",
+    "espebranch",
+    "purgatorium",
+    "rugie",
+    "revixy",
+    "grimheart",
+    "vector",
+    "supernova",
+    "diode",
+    "freefall",
+    "monochromeprincess",
+    "senkyou",
+    "worldexecuteme",
+    "oblivia",
+    "sakurafubuki",
+    "nulctrl",
+    "avril",
+    "ddd",
+    "nekonote",
+    "sanskia",
+    "altair",
+    "mukishitsu",
+    "trapcrow",
+    "dialnote",
+    "remindthesouls",
+    "theformula",
+    "jingle",
+    "epicurus",
+    "satisfaction",
+    "dematerialized",
+    "caramelpop"
+   ]
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 34,
+   "capture": 15
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 35,
+   "capture": 15,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 135
+    }
+   ]
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 36,
+   "capture": 15
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 37,
+   "capture": 15
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 38,
+   "capture": 15
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 39,
+   "capture": 15
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 40,
+   "capture": 15,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 135
+    }
+   ]
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 41,
+   "capture": 15
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 42,
+   "capture": 15,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "ddd"
+   ]
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 43,
+   "capture": 15,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "sayonarahatsukoi",
+    "lostcivilization",
+    "goodtek",
+    "rise",
+    "lucifer",
+    "fairytale",
+    "babaroque",
+    "snowwhite",
+    "shadesoflight",
+    "vexaria",
+    "qualia",
+    "dement",
+    "dandelion",
+    "anokumene",
+    "infinityheaven",
+    "brandnewworld",
+    "chronostasis",
+    "kanagawa",
+    "clotho",
+    "ignotus",
+    "harutopia",
+    "rabbitintheblackroom",
+    "dreaminattraction",
+    "redandblue",
+    "onelastdrive",
+    "syro",
+    "reinvent",
+    "blaster",
+    "cyberneciacatharsis",
+    "inkarusi",
+    "suomi",
+    "bookmaker",
+    "darakunosono",
+    "nhelv",
+    "espebranch",
+    "purgatorium",
+    "rugie",
+    "revixy",
+    "grimheart",
+    "vector",
+    "supernova",
+    "diode",
+    "freefall",
+    "monochromeprincess",
+    "senkyou",
+    "worldexecuteme",
+    "oblivia",
+    "sakurafubuki",
+    "nulctrl",
+    "avril",
+    "ddd",
+    "nekonote",
+    "sanskia",
+    "altair",
+    "mukishitsu",
+    "trapcrow",
+    "dialnote",
+    "remindthesouls",
+    "theformula",
+    "jingle",
+    "epicurus",
+    "satisfaction",
+    "dematerialized",
+    "caramelpop"
+   ]
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 44,
+   "capture": 15
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 45,
+   "capture": 51,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 135
+    }
+   ]
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 46,
+   "capture": 51,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "sanskia"
+    }
+   ]
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 47,
+   "capture": 51
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 48,
+   "capture": 51
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 49,
+   "capture": 51
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 50,
+   "capture": 51,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 531
+    }
+   ]
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 51,
+   "capture": 51
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 52,
+   "capture": 51,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "ddd",
+    "sanskia"
+   ]
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 53,
+   "capture": 51,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "sayonarahatsukoi",
+    "lostcivilization",
+    "goodtek",
+    "rise",
+    "lucifer",
+    "fairytale",
+    "babaroque",
+    "snowwhite",
+    "shadesoflight",
+    "vexaria",
+    "qualia",
+    "dement",
+    "dandelion",
+    "anokumene",
+    "infinityheaven",
+    "brandnewworld",
+    "chronostasis",
+    "kanagawa",
+    "clotho",
+    "ignotus",
+    "harutopia",
+    "rabbitintheblackroom",
+    "dreaminattraction",
+    "redandblue",
+    "onelastdrive",
+    "syro",
+    "reinvent",
+    "blaster",
+    "cyberneciacatharsis",
+    "inkarusi",
+    "suomi",
+    "bookmaker",
+    "darakunosono",
+    "nhelv",
+    "espebranch",
+    "purgatorium",
+    "rugie",
+    "revixy",
+    "grimheart",
+    "vector",
+    "supernova",
+    "diode",
+    "freefall",
+    "monochromeprincess",
+    "senkyou",
+    "worldexecuteme",
+    "oblivia",
+    "sakurafubuki",
+    "nulctrl",
+    "avril",
+    "ddd",
+    "nekonote",
+    "sanskia",
+    "altair",
+    "mukishitsu",
+    "trapcrow",
+    "dialnote",
+    "remindthesouls",
+    "theformula",
+    "jingle",
+    "epicurus",
+    "satisfaction",
+    "dematerialized",
+    "caramelpop"
+   ]
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 54,
+   "capture": 51
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 55,
+   "capture": 51,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 531
+    }
+   ]
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 56,
+   "capture": 51
+  },
+  {
+   "map_id": "chapter6_reflecting",
+   "position": 57,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_course_skip_purchase",
+     "amount": 1
+    }
+   ]
+  }
+ ]
+}

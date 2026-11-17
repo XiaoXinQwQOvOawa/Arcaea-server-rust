@@ -1,0 +1,183 @@
+{
+ "map_id": "chapter_3_scenery",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 3,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": true,
+ "require_type": "chapter_step",
+ "require_id": "",
+ "require_value": 205,
+ "stamina_cost": 2,
+ "coordinate": "160,-180",
+ "step_count": 17,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "chapter_3_scenery",
+   "position": 0,
+   "capture": 10
+  },
+  {
+   "map_id": "chapter_3_scenery",
+   "position": 1,
+   "capture": 10
+  },
+  {
+   "map_id": "chapter_3_scenery",
+   "position": 2,
+   "capture": 10
+  },
+  {
+   "map_id": "chapter_3_scenery",
+   "position": 3,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "suomi",
+    "rugie",
+    "bookmaker",
+    "darakunosono",
+    "espebranch",
+    "nhelv"
+   ]
+  },
+  {
+   "map_id": "chapter_3_scenery",
+   "position": 4,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "suomi",
+    "rugie",
+    "bookmaker",
+    "darakunosono",
+    "espebranch",
+    "nhelv"
+   ]
+  },
+  {
+   "map_id": "chapter_3_scenery",
+   "position": 5,
+   "capture": 1,
+   "items": [
+    {
+     "type": "world_unlock",
+     "id": "scenery_chap3"
+    }
+   ]
+  },
+  {
+   "map_id": "chapter_3_scenery",
+   "position": 6,
+   "capture": 20
+  },
+  {
+   "map_id": "chapter_3_scenery",
+   "position": 7,
+   "capture": 20
+  },
+  {
+   "map_id": "chapter_3_scenery",
+   "position": 8,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "suomi",
+    "rugie",
+    "bookmaker",
+    "darakunosono",
+    "espebranch",
+    "nhelv"
+   ]
+  },
+  {
+   "map_id": "chapter_3_scenery",
+   "position": 9,
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "suomi",
+    "rugie",
+    "bookmaker",
+    "darakunosono",
+    "espebranch",
+    "nhelv"
+   ]
+  },
+  {
+   "map_id": "chapter_3_scenery",
+   "position": 10,
+   "capture": 1
+  },
+  {
+   "map_id": "chapter_3_scenery",
+   "position": 11,
+   "capture": 30
+  },
+  {
+   "map_id": "chapter_3_scenery",
+   "position": 12,
+   "capture": 30
+  },
+  {
+   "map_id": "chapter_3_scenery",
+   "position": 13,
+   "capture": 30,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "suomi",
+    "rugie",
+    "bookmaker",
+    "darakunosono",
+    "espebranch",
+    "nhelv"
+   ]
+  },
+  {
+   "map_id": "chapter_3_scenery",
+   "position": 14,
+   "capture": 30,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "suomi",
+    "rugie",
+    "bookmaker",
+    "darakunosono",
+    "espebranch",
+    "nhelv"
+   ]
+  },
+  {
+   "map_id": "chapter_3_scenery",
+   "position": 15,
+   "capture": 1,
+   "step_type": [
+    "plusstamina"
+   ],
+   "plus_stamina_value": 4
+  },
+  {
+   "map_id": "chapter_3_scenery",
+   "position": 16,
+   "capture": 0,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 400
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "",
+   "type": "chapter_step",
+   "value": 205
+  }
+ ]
+}

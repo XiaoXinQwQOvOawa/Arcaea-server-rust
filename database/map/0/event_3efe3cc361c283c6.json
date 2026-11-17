@@ -1,0 +1,1335 @@
+{
+ "map_id": "event_3efe3cc361c283c6",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 0,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "single",
+ "require_id": "aurgelmir",
+ "requires": [
+  {
+   "type": "single",
+   "id": "aurgelmir"
+  }
+ ],
+ "stamina_cost": 2,
+ "coordinate": "-1000,-3800",
+ "step_count": 202,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 0,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin",
+    "dxfullmetal",
+    "omakeno",
+    "scarletlance",
+    "gothiveofra",
+    "ouroboros",
+    "aurgelmir",
+    "buchigireberserker"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 1,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin",
+    "dxfullmetal",
+    "omakeno",
+    "scarletlance",
+    "gothiveofra",
+    "ouroboros",
+    "aurgelmir",
+    "buchigireberserker"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 2,
+   "capture": 10
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 3,
+   "capture": 10
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 4,
+   "capture": 10
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 5,
+   "capture": 10
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 6,
+   "capture": 10
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 7,
+   "capture": 10
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 8,
+   "capture": 10
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 9,
+   "capture": 10
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 10,
+   "capture": 9,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin",
+    "dxfullmetal",
+    "omakeno",
+    "scarletlance",
+    "gothiveofra",
+    "ouroboros",
+    "aurgelmir",
+    "buchigireberserker"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 11,
+   "capture": 9,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin",
+    "dxfullmetal",
+    "omakeno",
+    "scarletlance",
+    "gothiveofra",
+    "ouroboros",
+    "aurgelmir",
+    "buchigireberserker"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 12,
+   "capture": 9
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 13,
+   "capture": 9
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 14,
+   "capture": 9
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 15,
+   "capture": 9
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 16,
+   "capture": 9
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 17,
+   "capture": 9
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 18,
+   "capture": 9
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 19,
+   "capture": 9
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 20,
+   "capture": 8,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin",
+    "dxfullmetal",
+    "omakeno",
+    "scarletlance",
+    "gothiveofra",
+    "ouroboros",
+    "aurgelmir",
+    "buchigireberserker"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 21,
+   "capture": 8,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin",
+    "dxfullmetal",
+    "omakeno",
+    "scarletlance",
+    "gothiveofra",
+    "ouroboros",
+    "aurgelmir",
+    "buchigireberserker"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 22,
+   "capture": 8
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 23,
+   "capture": 8
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 24,
+   "capture": 8
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 25,
+   "capture": 8
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 26,
+   "capture": 8
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 27,
+   "capture": 8
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 28,
+   "capture": 8
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 29,
+   "capture": 8
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 30,
+   "capture": 8
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 31,
+   "capture": 8
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 32,
+   "capture": 8
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 33,
+   "capture": 8
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 34,
+   "capture": 8
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 35,
+   "capture": 7,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin",
+    "dxfullmetal",
+    "omakeno",
+    "scarletlance",
+    "gothiveofra",
+    "ouroboros",
+    "aurgelmir",
+    "buchigireberserker"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 36,
+   "capture": 7,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin",
+    "dxfullmetal",
+    "omakeno",
+    "scarletlance",
+    "gothiveofra",
+    "ouroboros",
+    "aurgelmir",
+    "buchigireberserker"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 37,
+   "capture": 7
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 38,
+   "capture": 7
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 39,
+   "capture": 7
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 40,
+   "capture": 7
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 41,
+   "capture": 7
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 42,
+   "capture": 7
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 43,
+   "capture": 7
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 44,
+   "capture": 7
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 45,
+   "capture": 7
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 46,
+   "capture": 7
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 47,
+   "capture": 7
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 48,
+   "capture": 7
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 49,
+   "capture": 7
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 50,
+   "capture": 6,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin",
+    "dxfullmetal",
+    "omakeno",
+    "scarletlance",
+    "gothiveofra",
+    "ouroboros",
+    "aurgelmir",
+    "buchigireberserker"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 51,
+   "capture": 6,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin",
+    "dxfullmetal",
+    "omakeno",
+    "scarletlance",
+    "gothiveofra",
+    "ouroboros",
+    "aurgelmir",
+    "buchigireberserker"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 52,
+   "capture": 6
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 53,
+   "capture": 6
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 54,
+   "capture": 6
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 55,
+   "capture": 6
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 56,
+   "capture": 6
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 57,
+   "capture": 6
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 58,
+   "capture": 6
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 59,
+   "capture": 6
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 60,
+   "capture": 6
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 61,
+   "capture": 6
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 62,
+   "capture": 6
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 63,
+   "capture": 6
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 64,
+   "capture": 6
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 65,
+   "capture": 6
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 66,
+   "capture": 6
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 67,
+   "capture": 6
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 68,
+   "capture": 6
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 69,
+   "capture": 6
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 70,
+   "capture": 5,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin",
+    "dxfullmetal",
+    "omakeno",
+    "scarletlance",
+    "gothiveofra",
+    "ouroboros",
+    "aurgelmir",
+    "buchigireberserker"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 71,
+   "capture": 5,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin",
+    "dxfullmetal",
+    "omakeno",
+    "scarletlance",
+    "gothiveofra",
+    "ouroboros",
+    "aurgelmir",
+    "buchigireberserker"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 72,
+   "capture": 5
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 73,
+   "capture": 5
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 74,
+   "capture": 5
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 75,
+   "capture": 5
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 76,
+   "capture": 5
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 77,
+   "capture": 5
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 78,
+   "capture": 5
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 79,
+   "capture": 5
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 80,
+   "capture": 5,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 2000
+    }
+   ]
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 81,
+   "capture": 5
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 82,
+   "capture": 5
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 83,
+   "capture": 5
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 84,
+   "capture": 5
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 85,
+   "capture": 5
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 86,
+   "capture": 5
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 87,
+   "capture": 5
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 88,
+   "capture": 5
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 89,
+   "capture": 5
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 90,
+   "capture": 4,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin",
+    "dxfullmetal",
+    "omakeno",
+    "scarletlance",
+    "gothiveofra",
+    "ouroboros",
+    "aurgelmir",
+    "buchigireberserker"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 91,
+   "capture": 4,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin",
+    "dxfullmetal",
+    "omakeno",
+    "scarletlance",
+    "gothiveofra",
+    "ouroboros",
+    "aurgelmir",
+    "buchigireberserker"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 92,
+   "capture": 4
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 93,
+   "capture": 4
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 94,
+   "capture": 4
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 95,
+   "capture": 4
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 96,
+   "capture": 4
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 97,
+   "capture": 4
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 98,
+   "capture": 4
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 99,
+   "capture": 4
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 100,
+   "capture": 4
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 101,
+   "capture": 4
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 102,
+   "capture": 4
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 103,
+   "capture": 4
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 104,
+   "capture": 4
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 105,
+   "capture": 4
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 106,
+   "capture": 4
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 107,
+   "capture": 4
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 108,
+   "capture": 4
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 109,
+   "capture": 4
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 110,
+   "capture": 4
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 111,
+   "capture": 4
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 112,
+   "capture": 4
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 113,
+   "capture": 4
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 114,
+   "capture": 4
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 115,
+   "capture": 3,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin",
+    "dxfullmetal",
+    "omakeno",
+    "scarletlance",
+    "gothiveofra",
+    "ouroboros",
+    "aurgelmir",
+    "buchigireberserker"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 116,
+   "capture": 3,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin",
+    "dxfullmetal",
+    "omakeno",
+    "scarletlance",
+    "gothiveofra",
+    "ouroboros",
+    "aurgelmir",
+    "buchigireberserker"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 117,
+   "capture": 3
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 118,
+   "capture": 3
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 119,
+   "capture": 3
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 120,
+   "capture": 3
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 121,
+   "capture": 3
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 122,
+   "capture": 3
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 123,
+   "capture": 3
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 124,
+   "capture": 3
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 125,
+   "capture": 3
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 126,
+   "capture": 3
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 127,
+   "capture": 3
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 128,
+   "capture": 3
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 129,
+   "capture": 3
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 130,
+   "capture": 3
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 131,
+   "capture": 3
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 132,
+   "capture": 3
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 133,
+   "capture": 3
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 134,
+   "capture": 3
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 135,
+   "capture": 3
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 136,
+   "capture": 3
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 137,
+   "capture": 3
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 138,
+   "capture": 3
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 139,
+   "capture": 3
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 140,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin",
+    "dxfullmetal",
+    "omakeno",
+    "scarletlance",
+    "gothiveofra",
+    "ouroboros",
+    "aurgelmir",
+    "buchigireberserker"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 141,
+   "capture": 2,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin",
+    "dxfullmetal",
+    "omakeno",
+    "scarletlance",
+    "gothiveofra",
+    "ouroboros",
+    "aurgelmir",
+    "buchigireberserker"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 142,
+   "capture": 2
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 143,
+   "capture": 2
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 144,
+   "capture": 2
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 145,
+   "capture": 2
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 146,
+   "capture": 2
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 147,
+   "capture": 2
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 148,
+   "capture": 2
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 149,
+   "capture": 2
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 150,
+   "capture": 2
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 151,
+   "capture": 2
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 152,
+   "capture": 2
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 153,
+   "capture": 2
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 154,
+   "capture": 2
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 155,
+   "capture": 2
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 156,
+   "capture": 2
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 157,
+   "capture": 2
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 158,
+   "capture": 2
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 159,
+   "capture": 2
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 160,
+   "capture": 2
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 161,
+   "capture": 2
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 162,
+   "capture": 2
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 163,
+   "capture": 2
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 164,
+   "capture": 2
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 165,
+   "capture": 2
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 166,
+   "capture": 2
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 167,
+   "capture": 2
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 168,
+   "capture": 2
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 169,
+   "capture": 2
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 170,
+   "capture": 1,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin",
+    "dxfullmetal",
+    "omakeno",
+    "scarletlance",
+    "gothiveofra",
+    "ouroboros",
+    "aurgelmir",
+    "buchigireberserker"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 171,
+   "capture": 1,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "merlin",
+    "dxfullmetal",
+    "omakeno",
+    "scarletlance",
+    "gothiveofra",
+    "ouroboros",
+    "aurgelmir",
+    "buchigireberserker"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 172,
+   "capture": 1
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 173,
+   "capture": 1
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 174,
+   "capture": 1
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 175,
+   "capture": 1
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 176,
+   "capture": 1
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 177,
+   "capture": 1
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 178,
+   "capture": 1
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 179,
+   "capture": 1
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 180,
+   "capture": 1
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 181,
+   "capture": 1
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 182,
+   "capture": 1
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 183,
+   "capture": 1
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 184,
+   "capture": 1
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 185,
+   "capture": 1
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 186,
+   "capture": 1
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 187,
+   "capture": 1
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 188,
+   "capture": 1
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 189,
+   "capture": 1
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 190,
+   "capture": 1
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 191,
+   "capture": 1
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 192,
+   "capture": 1
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 193,
+   "capture": 1
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 194,
+   "capture": 1
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 195,
+   "capture": 1
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 196,
+   "capture": 1
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 197,
+   "capture": 1
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 198,
+   "capture": 1
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 199,
+   "capture": 1
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 200,
+   "capture": 100,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "map_id": "event_3efe3cc361c283c6",
+   "position": 201,
+   "capture": 0,
+   "items": [
+    {
+     "type": "character",
+     "id": "46"
+    }
+   ]
+  }
+ ]
+}

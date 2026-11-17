@@ -1,0 +1,59 @@
+{
+ "map_id": "byd_scenery",
+ "is_legacy": false,
+ "is_beyond": true,
+ "beyond_health": 100,
+ "character_affinity": [
+  35,
+  55
+ ],
+ "affinity_multiplier": [
+  3,
+  1.1
+ ],
+ "chapter": 1001,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "chapter_maps",
+ "require_id": "",
+ "require_value": 16,
+ "stamina_cost": 3,
+ "coordinate": "0,-10",
+ "step_count": 3,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "byd_scenery",
+   "position": 0,
+   "capture": 50,
+   "restrict_difficulty": 3
+  },
+  {
+   "map_id": "byd_scenery",
+   "position": 1,
+   "capture": 50,
+   "restrict_difficulty": 3,
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "byd_scenery",
+   "position": 2,
+   "capture": 0,
+   "items": [
+    {
+     "type": "world_unlock",
+     "id": "scenery_beyond"
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "type": "chapter_maps",
+   "value": 16
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+# runtime secrets / user config
+config.toml
+
+# build
+target/
+
+# logs
+log/
+
+# runtime data dirs (deploy fills these)
+database/songs/*
+database/bundle/*
+!database/songs/README.md
+!database/bundle/README.md
+
+# md5 cache
+database/song_md5_cache.json

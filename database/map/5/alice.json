@@ -1,0 +1,148 @@
+{
+ "map_id": "alice",
+ "is_legacy": true,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 5,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "pack",
+ "require_id": "alice",
+ "require_value": 1,
+ "stamina_cost": 1,
+ "coordinate": "-350,-200",
+ "step_count": 13,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "alice",
+   "position": 0,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "alicealamode",
+    "eccentrictale",
+    "alicessuitcase",
+    "jump",
+    "felis"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "alice",
+   "position": 1,
+   "capture": 11
+  },
+  {
+   "map_id": "alice",
+   "position": 2,
+   "capture": 12
+  },
+  {
+   "map_id": "alice",
+   "position": 3,
+   "capture": 13,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "alicealamode",
+    "eccentrictale",
+    "alicessuitcase",
+    "jump",
+    "felis"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "alice",
+   "position": 4,
+   "capture": 14
+  },
+  {
+   "map_id": "alice",
+   "position": 5,
+   "capture": 15
+  },
+  {
+   "map_id": "alice",
+   "position": 6,
+   "capture": 16,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "alicealamode",
+    "eccentrictale",
+    "alicessuitcase",
+    "jump",
+    "felis"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "alice",
+   "position": 7,
+   "capture": 17
+  },
+  {
+   "map_id": "alice",
+   "position": 8,
+   "capture": 18
+  },
+  {
+   "map_id": "alice",
+   "position": 9,
+   "capture": 19,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "alicealamode",
+    "eccentrictale",
+    "alicessuitcase",
+    "jump",
+    "felis"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "alice",
+   "position": 10,
+   "capture": 20,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 200
+    }
+   ]
+  },
+  {
+   "map_id": "alice",
+   "position": 11,
+   "capture": 50
+  },
+  {
+   "map_id": "alice",
+   "position": 12,
+   "capture": 0,
+   "items": [
+    {
+     "type": "character",
+     "id": "39"
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "alice",
+   "type": "pack"
+  }
+ ]
+}

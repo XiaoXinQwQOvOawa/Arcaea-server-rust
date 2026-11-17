@@ -1,0 +1,253 @@
+{
+ "map_id": "djmax",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 9,
+ "available_from": -1,
+ "available_to": 2106124800000,
+ "is_repeatable": false,
+ "require_type": "pack",
+ "require_id": "djmax",
+ "require_value": 1,
+ "stamina_cost": 2,
+ "coordinate": "-240,140",
+ "step_count": 27,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "djmax",
+   "position": 0,
+   "capture": 3
+  },
+  {
+   "map_id": "djmax",
+   "position": 1,
+   "capture": 3
+  },
+  {
+   "map_id": "djmax",
+   "position": 2,
+   "capture": 6
+  },
+  {
+   "map_id": "djmax",
+   "position": 3,
+   "capture": 6
+  },
+  {
+   "map_id": "djmax",
+   "position": 4,
+   "capture": 9,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "wontbackdown",
+    "ladymadestar",
+    "endmoonlight",
+    "oblivion",
+    "uad",
+    "nightmare",
+    "tictactoe",
+    "dontdie"
+   ]
+  },
+  {
+   "map_id": "djmax",
+   "position": 5,
+   "capture": 9,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 200
+    }
+   ]
+  },
+  {
+   "map_id": "djmax",
+   "position": 6,
+   "capture": 6
+  },
+  {
+   "map_id": "djmax",
+   "position": 7,
+   "capture": 6
+  },
+  {
+   "map_id": "djmax",
+   "position": 8,
+   "capture": 3
+  },
+  {
+   "map_id": "djmax",
+   "position": 9,
+   "capture": 3,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "wontbackdown",
+    "ladymadestar",
+    "endmoonlight",
+    "oblivion",
+    "uad",
+    "nightmare",
+    "tictactoe",
+    "dontdie"
+   ]
+  },
+  {
+   "map_id": "djmax",
+   "position": 10,
+   "capture": 6,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "djmax",
+   "position": 11,
+   "capture": 6
+  },
+  {
+   "map_id": "djmax",
+   "position": 12,
+   "capture": 9
+  },
+  {
+   "map_id": "djmax",
+   "position": 13,
+   "capture": 9
+  },
+  {
+   "map_id": "djmax",
+   "position": 14,
+   "capture": 12,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "wontbackdown",
+    "ladymadestar",
+    "endmoonlight",
+    "oblivion",
+    "uad",
+    "nightmare",
+    "tictactoe",
+    "dontdie"
+   ]
+  },
+  {
+   "map_id": "djmax",
+   "position": 15,
+   "capture": 12,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "djmax",
+   "position": 16,
+   "capture": 9
+  },
+  {
+   "map_id": "djmax",
+   "position": 17,
+   "capture": 9
+  },
+  {
+   "map_id": "djmax",
+   "position": 18,
+   "capture": 6
+  },
+  {
+   "map_id": "djmax",
+   "position": 19,
+   "capture": 6,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "wontbackdown",
+    "ladymadestar",
+    "endmoonlight",
+    "oblivion",
+    "uad",
+    "nightmare",
+    "tictactoe",
+    "dontdie"
+   ]
+  },
+  {
+   "map_id": "djmax",
+   "position": 20,
+   "capture": 9,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "djmax",
+   "position": 21,
+   "capture": 9
+  },
+  {
+   "map_id": "djmax",
+   "position": 22,
+   "capture": 12
+  },
+  {
+   "map_id": "djmax",
+   "position": 23,
+   "capture": 12
+  },
+  {
+   "map_id": "djmax",
+   "position": 24,
+   "capture": 15
+  },
+  {
+   "map_id": "djmax",
+   "position": 25,
+   "capture": 15,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "wontbackdown",
+    "ladymadestar",
+    "endmoonlight",
+    "oblivion",
+    "uad",
+    "nightmare",
+    "tictactoe",
+    "dontdie"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "djmax",
+   "position": 26,
+   "capture": 0,
+   "items": [
+    {
+     "type": "character",
+     "id": "86"
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "djmax",
+   "type": "pack"
+  }
+ ]
+}

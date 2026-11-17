@@ -1,0 +1,463 @@
+{
+ "map_id": "event_b2671c79187f8167",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 0,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "single",
+ "require_id": "freemyself",
+ "requires": [
+  {
+   "type": "single",
+   "id": "freemyself"
+  }
+ ],
+ "stamina_cost": 2,
+ "coordinate": "1000,-8800",
+ "step_count": 66,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 0,
+   "capture": 25,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "freemyself",
+    "cocorocosmetic"
+   ]
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 1,
+   "capture": 25
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 2,
+   "capture": 25
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 3,
+   "capture": 25
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 4,
+   "capture": 25
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 5,
+   "capture": 24,
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 6,
+   "capture": 24
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 7,
+   "capture": 24
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 8,
+   "capture": 24
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 9,
+   "capture": 24
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 10,
+   "capture": 23,
+   "step_type": [
+    "speedlimit"
+   ],
+   "speed_limit_value": 40
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 11,
+   "capture": 23
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 12,
+   "capture": 23
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 13,
+   "capture": 23
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 14,
+   "capture": 23
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 15,
+   "capture": 22,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 750
+    }
+   ]
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 16,
+   "capture": 22
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 17,
+   "capture": 22
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 18,
+   "capture": 22
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 19,
+   "capture": 22
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 20,
+   "capture": 21,
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 21,
+   "capture": 21
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 22,
+   "capture": 21
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 23,
+   "capture": 21
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 24,
+   "capture": 21
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 25,
+   "capture": 20,
+   "step_type": [
+    "speedlimit"
+   ],
+   "speed_limit_value": 40
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 26,
+   "capture": 20
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 27,
+   "capture": 20
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 28,
+   "capture": 20
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 29,
+   "capture": 20
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 30,
+   "capture": 19,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 31,
+   "capture": 19
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 32,
+   "capture": 19
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 33,
+   "capture": 19
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 34,
+   "capture": 19
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 35,
+   "capture": 18,
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 36,
+   "capture": 18
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 37,
+   "capture": 18
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 38,
+   "capture": 18
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 39,
+   "capture": 18
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 40,
+   "capture": 17,
+   "step_type": [
+    "speedlimit"
+   ],
+   "speed_limit_value": 40
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 41,
+   "capture": 17
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 42,
+   "capture": 17
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 43,
+   "capture": 17
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 44,
+   "capture": 17
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 45,
+   "capture": 16,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 750
+    }
+   ]
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 46,
+   "capture": 15
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 47,
+   "capture": 14
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 48,
+   "capture": 13
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 49,
+   "capture": 12
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 50,
+   "capture": 11,
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 51,
+   "capture": 10
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 52,
+   "capture": 9
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 53,
+   "capture": 8
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 54,
+   "capture": 7
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 55,
+   "capture": 6,
+   "step_type": [
+    "speedlimit"
+   ],
+   "speed_limit_value": 40
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 56,
+   "capture": 5
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 57,
+   "capture": 4
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 58,
+   "capture": 3
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 59,
+   "capture": 2
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 60,
+   "capture": 1,
+   "items": [
+    {
+     "type": "character",
+     "id": "58"
+    }
+   ]
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 61,
+   "capture": 25,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ],
+   "step_type": [
+    "speedlimit"
+   ],
+   "speed_limit_value": 20
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 62,
+   "capture": 25,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 500
+    }
+   ],
+   "step_type": [
+    "speedlimit"
+   ],
+   "speed_limit_value": 20
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 63,
+   "capture": 25,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ],
+   "step_type": [
+    "speedlimit"
+   ],
+   "speed_limit_value": 20
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 64,
+   "capture": 25,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 500
+    }
+   ],
+   "step_type": [
+    "speedlimit"
+   ],
+   "speed_limit_value": 20
+  },
+  {
+   "map_id": "event_b2671c79187f8167",
+   "position": 65,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  }
+ ]
+}

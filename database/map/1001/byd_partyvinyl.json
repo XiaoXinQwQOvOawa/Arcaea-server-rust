@@ -1,0 +1,117 @@
+{
+ "map_id": "byd_partyvinyl",
+ "is_legacy": false,
+ "is_beyond": true,
+ "beyond_health": 250,
+ "character_affinity": [
+  59,
+  2,
+  20
+ ],
+ "affinity_multiplier": [
+  3,
+  3.1,
+  2.3
+ ],
+ "chapter": 1001,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "chart_unlock",
+ "require_id": "partyvinyl2",
+ "require_value": 1,
+ "stamina_cost": 1,
+ "coordinate": "650,-650",
+ "step_count": 5,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "byd_partyvinyl",
+   "position": 0,
+   "capture": 50,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "paradise",
+    "bluecomet",
+    "diode",
+    "flashback",
+    "journey",
+    "flyburg",
+    "partyvinyl",
+    "capella",
+    "gloryroad",
+    "nirvluce"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "byd_partyvinyl",
+   "position": 1,
+   "capture": 75,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 700
+    }
+   ]
+  },
+  {
+   "map_id": "byd_partyvinyl",
+   "position": 2,
+   "capture": 75,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 4
+    }
+   ]
+  },
+  {
+   "map_id": "byd_partyvinyl",
+   "position": 3,
+   "capture": 50,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "paradise",
+    "bluecomet",
+    "diode",
+    "flashback",
+    "journey",
+    "flyburg",
+    "partyvinyl",
+    "capella",
+    "gloryroad",
+    "nirvluce"
+   ],
+   "step_type": [
+    "randomsong"
+   ],
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 700
+    }
+   ]
+  },
+  {
+   "map_id": "byd_partyvinyl",
+   "position": 4,
+   "capture": 0,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "partyvinyl3"
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "partyvinyl2",
+   "type": "chart_unlock"
+  }
+ ]
+}

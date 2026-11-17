@@ -1,0 +1,188 @@
+{
+ "map_id": "byd_chain_3_2",
+ "is_legacy": false,
+ "is_beyond": true,
+ "beyond_health": 250,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 2002,
+ "available_from": -1,
+ "available_to": 9999999999999,
+ "is_repeatable": false,
+ "require_type": "chart_unlock",
+ "require_id": [
+  "altale2",
+  "snowwhite3"
+ ],
+ "require_value": 1,
+ "stamina_cost": 3,
+ "coordinate": "-300,100",
+ "step_count": 26,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "byd_chain_3_2",
+   "position": 0,
+   "capture": 10
+  },
+  {
+   "map_id": "byd_chain_3_2",
+   "position": 1,
+   "capture": 10
+  },
+  {
+   "map_id": "byd_chain_3_2",
+   "position": 2,
+   "capture": 10
+  },
+  {
+   "map_id": "byd_chain_3_2",
+   "position": 3,
+   "capture": 10
+  },
+  {
+   "map_id": "byd_chain_3_2",
+   "position": 4,
+   "capture": 10
+  },
+  {
+   "map_id": "byd_chain_3_2",
+   "position": 5,
+   "capture": 10
+  },
+  {
+   "map_id": "byd_chain_3_2",
+   "position": 6,
+   "capture": 10
+  },
+  {
+   "map_id": "byd_chain_3_2",
+   "position": 7,
+   "capture": 10
+  },
+  {
+   "map_id": "byd_chain_3_2",
+   "position": 8,
+   "capture": 10
+  },
+  {
+   "map_id": "byd_chain_3_2",
+   "position": 9,
+   "capture": 10,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 3
+    }
+   ]
+  },
+  {
+   "map_id": "byd_chain_3_2",
+   "position": 10,
+   "capture": 10
+  },
+  {
+   "map_id": "byd_chain_3_2",
+   "position": 11,
+   "capture": 10,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 330
+    }
+   ]
+  },
+  {
+   "map_id": "byd_chain_3_2",
+   "position": 12,
+   "capture": 10
+  },
+  {
+   "map_id": "byd_chain_3_2",
+   "position": 13,
+   "capture": 10
+  },
+  {
+   "map_id": "byd_chain_3_2",
+   "position": 14,
+   "capture": 10
+  },
+  {
+   "map_id": "byd_chain_3_2",
+   "position": 15,
+   "capture": 10
+  },
+  {
+   "map_id": "byd_chain_3_2",
+   "position": 16,
+   "capture": 10
+  },
+  {
+   "map_id": "byd_chain_3_2",
+   "position": 17,
+   "capture": 10
+  },
+  {
+   "map_id": "byd_chain_3_2",
+   "position": 18,
+   "capture": 10
+  },
+  {
+   "map_id": "byd_chain_3_2",
+   "position": 19,
+   "capture": 10
+  },
+  {
+   "map_id": "byd_chain_3_2",
+   "position": 20,
+   "capture": 10
+  },
+  {
+   "map_id": "byd_chain_3_2",
+   "position": 21,
+   "capture": 10
+  },
+  {
+   "map_id": "byd_chain_3_2",
+   "position": 22,
+   "capture": 10
+  },
+  {
+   "map_id": "byd_chain_3_2",
+   "position": 23,
+   "capture": 10
+  },
+  {
+   "map_id": "byd_chain_3_2",
+   "position": 24,
+   "capture": 10
+  },
+  {
+   "map_id": "byd_chain_3_2",
+   "position": 25,
+   "capture": 0,
+   "items": [
+    {
+     "type": "world_song",
+     "id": "altale3"
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "altale2",
+   "type": "chart_unlock"
+  },
+  {
+   "id": "snowwhite3",
+   "type": "chart_unlock"
+  }
+ ],
+ "chain_info": {
+  "id": "beyond_chain_3",
+  "index": 2
+ },
+ "new_law": "non_support_damage400"
+}
