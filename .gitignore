@@ -3,6 +3,9 @@ config.toml
 
 # build
 target/
+release/
+dist/
+/arcaea-server
 
 # logs
 log/

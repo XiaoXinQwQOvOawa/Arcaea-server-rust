@@ -33,3 +33,8 @@ tower-http = { version = "0.6", features = ["cors"] }
 
 [profile.release]
 opt-level = 2
+
+# Local sqlx-mysql patch: decode utf8mb4_bin (BINARY-flagged) textual
+# columns as String instead of VARBINARY.
+[patch.crates-io]
+sqlx-mysql = { path = "vendor/sqlx-mysql" }

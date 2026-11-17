@@ -18,6 +18,10 @@ cargo build --release
 
 需要 Rust stable（本机通过 rustup 安装）与 MSVC Build Tools。
 
+构建 Linux x86_64 静态二进制（无需 WSL）：安装 `zig`（`winget install zig.zig`）与
+`cargo-zigbuild` 后双击/运行根目录的 `build-linux.bat`，产物会复制到根目录
+`arcaea-server`（musl 静态链接，可直接上传 Debian）。
+
 ## 运行
 
 1. 复制 `config.example.toml` 为 `config.toml`，按需修改（字段与 Python 版 Config 同名）。
@@ -71,6 +75,15 @@ cargo build --release
 管理 API（`/api/v1`，Header `Token` + 角色权限）：`token`、`users`（b30/best/r30/role/rating）、
 `songs`（含排行榜）、`system/operations`、`items`、`purchases`（含 items PATCH）、`presents`、
 `redeems`、`characters`（含 cores PATCH）、`bot`（by-code/recent/score-history）、`bot/bind`、`multiplay/rooms`。
+
+## 本地 sqlx-mysql 补丁（重要）
+
+数据库 schema 中大量标识符列使用 `collate utf8mb4_bin`。MySQL 会给这类列打上
+`BINARY` 标志，upstream sqlx-mysql 会把它当作 `VARBINARY` 而拒绝解码成 `String`。
+项目在 `vendor/sqlx-mysql` 放置了原版 0.8.6 的单点补丁（`src/types/str.rs`
+的 `compatible()`：允许 VarChar/String/VarString/Enum 带 BINARY 标志，仍拒绝真正的
+BLOB），并通过根 `Cargo.toml` 的 `[patch.crates-io]` 生效。升级 sqlx 后需要同步
+更新该 vendored 目录并重新打补丁。
 
 ## 开发验证
 
