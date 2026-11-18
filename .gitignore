@@ -18,3 +18,10 @@ database/bundle/*
 
 # md5 cache
 database/song_md5_cache.json
+
+# local debug helpers
+config.local.toml
+.diag/
+/arcaea-server.exe
+database/test_songlist
+.prod_marker_backup

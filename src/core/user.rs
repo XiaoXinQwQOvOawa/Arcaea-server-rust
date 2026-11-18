@@ -1059,8 +1059,8 @@ impl UserInfo {
             "is_skill_sealed": self.is_skill_sealed,
             "current_map": self.current_map.map.map_id,
             "prog_boost": self.prog_boost,
-            "beyond_boost_gauge": self.beyond_boost_gauge,
-            "kanae_stored_prog": self.kanae_stored_prog,
+            "beyond_boost_gauge": py_number(self.beyond_boost_gauge),
+            "kanae_stored_prog": py_number(self.kanae_stored_prog),
             "next_fragstam_ts": self.next_fragstam_ts,
             "max_stamina_ts": self.stamina.max_stamina_ts,
             "stamina": self.stamina.stamina(),
@@ -1087,6 +1087,16 @@ impl UserInfo {
             "is_profile_public": self.is_profile_public,
             "showcase_characters": self.showcase_characters,
         }))
+    }
+}
+
+/// Python emits the int 0 (not 0.0) when a DB double column is falsy:
+/// `x if x else 0` in UserInfo.from_list.
+fn py_number(v: f64) -> Value {
+    if v == 0.0 {
+        serde_json::json!(0)
+    } else {
+        serde_json::json!(v)
     }
 }
 

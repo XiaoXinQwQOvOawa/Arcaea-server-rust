@@ -291,12 +291,16 @@ impl Step {
             );
         }
         if let Some(rt) = &self.restrict_type {
-            r.insert("restrict_type".into(), json!(rt));
-            if let Some(rid) = &self.restrict_id {
-                r.insert("restrict_id".into(), json!(rid));
-            }
-            if !self.restrict_ids.is_empty() {
-                r.insert("restrict_ids".into(), json!(self.restrict_ids));
+            if !rt.is_empty() {
+                r.insert("restrict_type".into(), json!(rt));
+                if let Some(rid) = &self.restrict_id {
+                    if !rid.is_empty() {
+                        r.insert("restrict_id".into(), json!(rid));
+                    }
+                }
+                if !self.restrict_ids.is_empty() {
+                    r.insert("restrict_ids".into(), json!(self.restrict_ids));
+                }
             }
         }
         if let Some(rd) = self.restrict_difficulty {
@@ -306,10 +310,14 @@ impl Step {
             r.insert("step_type".into(), json!(self.step_type));
         }
         if let Some(v) = self.speed_limit_value {
-            r.insert("speed_limit_value".into(), json!(v));
+            if v != 0 {
+                r.insert("speed_limit_value".into(), json!(v));
+            }
         }
         if let Some(v) = self.plus_stamina_value {
-            r.insert("plus_stamina_value".into(), json!(v));
+            if v != 0 {
+                r.insert("plus_stamina_value".into(), json!(v));
+            }
         }
         Value::Object(r)
     }
@@ -372,7 +380,7 @@ pub struct Map {
     pub chapter: Option<i64>,
     pub available_from: i64,
     pub available_to: i64,
-    pub is_repeatable: bool,
+    pub is_repeatable: Option<bool>,
     pub require_id: Value,
     pub require_type: Option<String>,
     pub require_value: i64,
@@ -405,16 +413,16 @@ impl Default for Map {
             chapter: None,
             available_from: -1,
             available_to: 9_999_999_999_999,
-            is_repeatable: false,
+            is_repeatable: None,
             require_id: json!(""),
-            require_type: None,
+            require_type: Some(String::new()),
             require_value: 1,
             coordinate: None,
             custom_bg: None,
             stamina_cost: None,
             steps: vec![],
-            require_localunlock_songid: None,
-            require_localunlock_challengeid: None,
+            require_localunlock_songid: Some(String::new()),
+            require_localunlock_challengeid: Some(String::new()),
             chain_info: None,
             requires: None,
             requires_any: None,
@@ -423,6 +431,17 @@ impl Default for Map {
             is_linkplay_allowed: false,
             rewards_cache: None,
         }
+    }
+}
+
+fn is_truthy(v: &Value) -> bool {
+    match v {
+        Value::Null => false,
+        Value::Bool(b) => *b,
+        Value::Number(n) => n.as_f64().map(|f| f != 0.0).unwrap_or(true),
+        Value::String(s) => !s.is_empty(),
+        Value::Array(a) => !a.is_empty(),
+        Value::Object(o) => !o.is_empty(),
     }
 }
 
@@ -493,7 +512,9 @@ impl Map {
             json!(self.steps.iter().map(|s| s.to_dict()).collect::<Vec<_>>()),
         );
         if let Some(c) = &self.chain_info {
-            r.insert("chain_info".into(), c.clone());
+            if *c != Value::Null {
+                r.insert("chain_info".into(), c.clone());
+            }
         }
         if let Some(true) = self.disable_over {
             r.insert("disable_over".into(), json!(true));
@@ -504,10 +525,14 @@ impl Map {
             }
         }
         if let Some(v) = &self.requires_any {
-            r.insert("requires_any".into(), v.clone());
+            if is_truthy(v) {
+                r.insert("requires_any".into(), v.clone());
+            }
         }
         if let Some(v) = &self.requires {
-            r.insert("requires".into(), v.clone());
+            if is_truthy(v) {
+                r.insert("requires".into(), v.clone());
+            }
         }
         if self.is_linkplay_allowed {
             r.insert("is_linkplay_allowed".into(), json!(true));
@@ -540,16 +565,13 @@ impl Map {
             .get("available_to")
             .and_then(|v| v.as_i64())
             .unwrap_or(9_999_999_999_999);
-        self.is_repeatable = raw
-            .get("is_repeatable")
-            .and_then(|v| v.as_bool())
-            .unwrap_or(false);
+        self.is_repeatable = raw.get("is_repeatable").and_then(|v| v.as_bool());
         self.require_id = raw.get("require_id").cloned().unwrap_or(json!(""));
-        self.require_type = raw
-            .get("require_type")
-            .and_then(|v| v.as_str())
-            .map(str::to_string)
-            .filter(|s| !s.is_empty());
+        self.require_type = match raw.get("require_type") {
+            None => Some(String::new()),
+            Some(Value::Null) => None,
+            Some(v) => v.as_str().map(str::to_string),
+        };
         self.require_value = raw
             .get("require_value")
             .and_then(|v| v.as_i64())
@@ -563,14 +585,16 @@ impl Map {
             .and_then(|v| v.as_str())
             .map(str::to_string);
         self.stamina_cost = raw.get("stamina_cost").and_then(|v| v.as_i64());
-        self.require_localunlock_songid = raw
-            .get("require_localunlock_songid")
-            .and_then(|v| v.as_str())
-            .map(str::to_string);
-        self.require_localunlock_challengeid = raw
-            .get("require_localunlock_challengeid")
-            .and_then(|v| v.as_str())
-            .map(str::to_string);
+        self.require_localunlock_songid = match raw.get("require_localunlock_songid") {
+            None => Some(String::new()),
+            Some(Value::Null) => None,
+            Some(v) => v.as_str().map(str::to_string),
+        };
+        self.require_localunlock_challengeid = match raw.get("require_localunlock_challengeid") {
+            None => Some(String::new()),
+            Some(Value::Null) => None,
+            Some(v) => v.as_str().map(str::to_string),
+        };
         self.chain_info = raw.get("chain_info").cloned();
         self.is_linkplay_allowed = b("is_linkplay_allowed", false);
         self.disable_over = raw.get("disable_over").and_then(|v| v.as_bool());
@@ -1246,7 +1270,7 @@ impl WorldPlay {
         // repeatable map wrap
         let step_count = user.current_map.map.step_count();
         if user.current_map.curr_position == Some(step_count - 1)
-            && user.current_map.map.is_repeatable
+            && user.current_map.map.is_repeatable.unwrap_or(false)
         {
             user.current_map.curr_position = Some(0);
         }
