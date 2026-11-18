@@ -397,6 +397,13 @@ impl UserPlay {
 
     /// UserPlay.get_invalid_reason with hash verification.
     pub fn get_invalid_reason(&self, force: bool) -> Option<String> {
+        // `allow_all_score` means "accept everything": when it is enabled the
+        // caller passes `force = false` and only logs the reason returned by
+        // `force = true`. Without this early return the chart-hash and
+        // submission-hash checks below would still reject every upload.
+        if config().allow_all_score && !force {
+            return None;
+        }
         let base = self.score.get_invalid_reason(force);
         if base.is_some() {
             return base;

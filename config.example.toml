@@ -48,7 +48,8 @@ ssl_key = ""
 is_aprilfools = true
 enable_world_rank = false
 world_rank_max = 200
-available_map = []  # World 模式当前活动图，例如 ["extend4_voyagetofuture"]
+available_map = []  # World 模式当前活动图，例如 ["extend4_voyagetofuture", "arknights_event"]
+                    # 地图是否显示同时由 JSON 的 available_from/available_to 决定：过期后自动隐藏。
 
 # ============================================================
 # 七、管理后台与 API 安全

@@ -1,0 +1,51 @@
+{
+ "map_id": "astralquantization",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 9,
+ "available_from": -1,
+ "available_to": 2106124800000,
+ "is_repeatable": false,
+ "require_type": "",
+ "require_id": "",
+ "require_value": 1,
+ "stamina_cost": 2,
+ "coordinate": "0,80",
+ "step_count": 3,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "astralquantization",
+   "position": 0,
+   "capture": 0,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "astralquantization"
+   ]
+  },
+  {
+   "map_id": "astralquantization",
+   "position": 1,
+   "capture": 100,
+   "restrict_type": "pack_id",
+   "restrict_id": "lucenthistoria",
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "astralquantization",
+   "position": 2,
+   "capture": 0,
+   "items": [
+    {
+     "type": "character",
+     "id": "30"
+    }
+   ]
+  }
+ ]
+}

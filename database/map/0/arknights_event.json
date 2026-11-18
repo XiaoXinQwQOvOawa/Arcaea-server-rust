@@ -1,0 +1,111 @@
+{
+ "map_id": "arknights_event",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 0,
+ "available_from": 1794873600000,
+ "available_to": 1836918000000,
+ "is_repeatable": false,
+ "require_type": "",
+ "require_id": "",
+ "require_value": 1,
+ "stamina_cost": 2,
+ "coordinate": "1000,0",
+ "step_count": 14,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "arknights_event",
+   "position": 0,
+   "capture": 20
+  },
+  {
+   "map_id": "arknights_event",
+   "position": 1,
+   "capture": 26
+  },
+  {
+   "map_id": "arknights_event",
+   "position": 2,
+   "capture": 11
+  },
+  {
+   "map_id": "arknights_event",
+   "position": 3,
+   "capture": 17
+  },
+  {
+   "map_id": "arknights_event",
+   "position": 4,
+   "capture": 1,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 500
+    }
+   ]
+  },
+  {
+   "map_id": "arknights_event",
+   "position": 5,
+   "capture": 18
+  },
+  {
+   "map_id": "arknights_event",
+   "position": 6,
+   "capture": 11
+  },
+  {
+   "map_id": "arknights_event",
+   "position": 7,
+   "capture": 14,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 5
+    }
+   ]
+  },
+  {
+   "map_id": "arknights_event",
+   "position": 8,
+   "capture": 9
+  },
+  {
+   "map_id": "arknights_event",
+   "position": 9,
+   "capture": 7
+  },
+  {
+   "map_id": "arknights_event",
+   "position": 10,
+   "capture": 8
+  },
+  {
+   "map_id": "arknights_event",
+   "position": 11,
+   "capture": 20
+  },
+  {
+   "map_id": "arknights_event",
+   "position": 12,
+   "capture": 19
+  },
+  {
+   "map_id": "arknights_event",
+   "position": 13,
+   "capture": 0,
+   "items": [
+    {
+     "type": "pick_ticket",
+     "id": "pick_ticket",
+     "amount": 1
+    }
+   ]
+  }
+ ]
+}

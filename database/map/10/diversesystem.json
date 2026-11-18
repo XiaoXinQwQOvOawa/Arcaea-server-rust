@@ -20,58 +20,80 @@
   {
    "map_id": "diversesystem",
    "position": 0,
-   "capture": 10
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "ran"
+   ]
   },
   {
    "map_id": "diversesystem",
    "position": 1,
-   "capture": 10
+   "capture": 15
   },
   {
    "map_id": "diversesystem",
    "position": 2,
-   "capture": 10
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "etherdrive"
+   ]
   },
   {
    "map_id": "diversesystem",
    "position": 3,
-   "capture": 10
+   "capture": 24
   },
   {
    "map_id": "diversesystem",
    "position": 4,
-   "capture": 10
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "fatality"
+   ]
   },
   {
    "map_id": "diversesystem",
    "position": 5,
-   "capture": 10
+   "capture": 25
   },
   {
    "map_id": "diversesystem",
    "position": 6,
-   "capture": 10
+   "capture": 20,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "schrago"
+   ]
   },
   {
    "map_id": "diversesystem",
    "position": 7,
-   "capture": 10
+   "capture": 26
   },
   {
    "map_id": "diversesystem",
    "position": 8,
-   "capture": 10,
+   "capture": 20,
    "items": [
     {
      "type": "fragment",
      "amount": 250
     }
+   ],
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "parallax"
    ]
   },
   {
    "map_id": "diversesystem",
    "position": 9,
-   "capture": 10
+   "capture": 26,
+   "restrict_type": "pack_id",
+   "restrict_id": "diversesystem"
   },
   {
    "map_id": "diversesystem",

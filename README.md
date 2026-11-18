@@ -58,6 +58,9 @@ cargo build --release
   （1MB 轮转、保留 1 份备份），控制台按 `allow_info_log`/`allow_warning_log` 调整级别。
 - `public/` PHP 管理后台不变；它直接读写 MySQL，并通过 `config` 表中的
   `admin_cache_refresh_*` 标记触发本服务的缓存刷新（轮询间隔 `cache_refresh_poll_interval`）。
+- 世界模式地图按 JSON 中的 `available_from` / `available_to` 过滤：过期或尚未开始的
+  限时活动图不会出现在 `/world/map/me` 与 `/user/me` 的 `curr_available_maps` 中，
+  也不能通过 `/world/map/me` POST 进入；常驻图（`-1` / `9999999999999`）不受影响。
 - HTTPS 直连未内置：请用 nginx/CDN 终止 TLS（`ssl_cert`/`ssl_key` 仅保留兼容）。
 
 ## API 一览（与 Python 版逐路由对齐）

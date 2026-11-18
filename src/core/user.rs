@@ -681,8 +681,10 @@ impl UserInfo {
             kvd.set("chapter_complete_count", &n.to_string(), chapter_id)
                 .await?;
         }
+        // SUM() over an INT column is DECIMAL in MySQL/MariaDB, so cast it
+        // back to an integer before decoding into i64.
         let row: Option<(Option<i64>,)> = sqlx::query_as(
-            "select sum(curr_position) + count(*) from user_world where user_id = ?",
+            "select cast(sum(curr_position) + count(*) as signed) from user_world where user_id = ?",
         )
         .bind(self.user_id)
         .fetch_optional(&mut **conn)
@@ -1032,6 +1034,9 @@ impl UserInfo {
 
         let mut curr_available_maps = Vec::new();
         for m in &config().available_map {
+            if !crate::core::world::MapParser::is_map_available(m) {
+                continue;
+            }
             let mut map = Map::new(m.clone());
             let _ = map.select_map_info();
             curr_available_maps.push(map.to_dict());

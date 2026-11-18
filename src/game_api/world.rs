@@ -44,7 +44,7 @@ pub async fn world_all_inner(data: &RequestData, user_id: Option<i64>) -> ArcRes
             user.select_user_about_current_map(tx).await?;
 
             let mut maps = Vec::new();
-            for map_id in MapParser::map_ids() {
+            for map_id in MapParser::available_map_ids() {
                 let mut um = UserMap::new(map_id, user_id);
                 um.select(tx).await?;
                 maps.push(um.to_dict(true, false, true));
@@ -62,6 +62,9 @@ pub async fn world_all_inner(data: &RequestData, user_id: Option<i64>) -> ArcRes
 pub async fn world_in(req: Request) -> Response {
     handle(req, |data| async move {
         let map_id = data.form_req("map_id")?.to_string();
+        if !MapParser::is_map_available(&map_id) {
+            return Err(ArcError::map_locked("The event map is not available."));
+        }
         with_user(&data, move |tx, user_id| {
             Box::pin(async move {
                 let mut arcmap = UserMap::new(map_id.clone(), user_id);
@@ -81,6 +84,9 @@ pub async fn world_in(req: Request) -> Response {
 pub async fn world_one(Path(params): Path<HashMap<String, String>>, req: Request) -> Response {
     handle_path(Path(params), req, |data| async move {
         let map_id = super::user::path_segment(&data, "map_id")?;
+        if !MapParser::is_map_available(&map_id) {
+            return Err(ArcError::map_locked("The event map is not available."));
+        }
         with_user(&data, move |tx, user_id| {
             Box::pin(async move {
                 let mut arcmap = UserMap::new(map_id.clone(), user_id);

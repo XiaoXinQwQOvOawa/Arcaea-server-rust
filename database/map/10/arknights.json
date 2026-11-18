@@ -1,0 +1,317 @@
+{
+ "map_id": "arknights",
+ "is_legacy": false,
+ "is_beyond": false,
+ "beyond_health": 100,
+ "character_affinity": [],
+ "affinity_multiplier": [],
+ "chapter": 10,
+ "available_from": -1,
+ "available_to": 2106124800000,
+ "is_repeatable": false,
+ "require_type": "pack",
+ "require_id": "arknights",
+ "require_value": 1,
+ "stamina_cost": 2,
+ "coordinate": "200,-150",
+ "step_count": 30,
+ "custom_bg": "",
+ "steps": [
+  {
+   "map_id": "arknights",
+   "position": 0,
+   "capture": 30
+  },
+  {
+   "map_id": "arknights",
+   "position": 1,
+   "capture": 30
+  },
+  {
+   "map_id": "arknights",
+   "position": 2,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "hascome",
+    "alive",
+    "fadingsky",
+    "missyou",
+    "opspectheme",
+    "radiant",
+    "renegadeark",
+    "somniomancer",
+    "speedoflight"
+   ]
+  },
+  {
+   "map_id": "arknights",
+   "position": 3,
+   "capture": 10
+  },
+  {
+   "map_id": "arknights",
+   "position": 4,
+   "capture": 40,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 300
+    }
+   ]
+  },
+  {
+   "map_id": "arknights",
+   "position": 5,
+   "capture": 40
+  },
+  {
+   "map_id": "arknights",
+   "position": 6,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "hascome",
+    "alive",
+    "fadingsky",
+    "missyou",
+    "opspectheme",
+    "radiant",
+    "renegadeark",
+    "somniomancer",
+    "speedoflight"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "arknights",
+   "position": 7,
+   "capture": 10
+  },
+  {
+   "map_id": "arknights",
+   "position": 8,
+   "capture": 50,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "arknights",
+   "position": 9,
+   "capture": 50
+  },
+  {
+   "map_id": "arknights",
+   "position": 10,
+   "capture": 10
+  },
+  {
+   "map_id": "arknights",
+   "position": 11,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "hascome",
+    "alive",
+    "fadingsky",
+    "missyou",
+    "opspectheme",
+    "radiant",
+    "renegadeark",
+    "somniomancer",
+    "speedoflight"
+   ]
+  },
+  {
+   "map_id": "arknights",
+   "position": 12,
+   "capture": 60,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 1
+    }
+   ]
+  },
+  {
+   "map_id": "arknights",
+   "position": 13,
+   "capture": 60
+  },
+  {
+   "map_id": "arknights",
+   "position": 14,
+   "capture": 10
+  },
+  {
+   "map_id": "arknights",
+   "position": 15,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "hascome",
+    "alive",
+    "fadingsky",
+    "missyou",
+    "opspectheme",
+    "radiant",
+    "renegadeark",
+    "somniomancer",
+    "speedoflight"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "arknights",
+   "position": 16,
+   "capture": 70,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_arknights",
+     "amount": 5
+    }
+   ]
+  },
+  {
+   "map_id": "arknights",
+   "position": 17,
+   "capture": 70
+  },
+  {
+   "map_id": "arknights",
+   "position": 18,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "hascome",
+    "alive",
+    "fadingsky",
+    "missyou",
+    "opspectheme",
+    "radiant",
+    "renegadeark",
+    "somniomancer",
+    "speedoflight"
+   ]
+  },
+  {
+   "map_id": "arknights",
+   "position": 19,
+   "capture": 10
+  },
+  {
+   "map_id": "arknights",
+   "position": 20,
+   "capture": 80,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_generic",
+     "amount": 2
+    }
+   ]
+  },
+  {
+   "map_id": "arknights",
+   "position": 21,
+   "capture": 80
+  },
+  {
+   "map_id": "arknights",
+   "position": 22,
+   "capture": 10,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "hascome",
+    "alive",
+    "fadingsky",
+    "missyou",
+    "opspectheme",
+    "radiant",
+    "renegadeark",
+    "somniomancer",
+    "speedoflight"
+   ],
+   "step_type": [
+    "randomsong"
+   ]
+  },
+  {
+   "map_id": "arknights",
+   "position": 23,
+   "capture": 10
+  },
+  {
+   "map_id": "arknights",
+   "position": 24,
+   "capture": 90,
+   "items": [
+    {
+     "type": "fragment",
+     "amount": 800
+    }
+   ]
+  },
+  {
+   "map_id": "arknights",
+   "position": 25,
+   "capture": 90
+  },
+  {
+   "map_id": "arknights",
+   "position": 26,
+   "capture": 10
+  },
+  {
+   "map_id": "arknights",
+   "position": 27,
+   "capture": 10
+  },
+  {
+   "map_id": "arknights",
+   "position": 28,
+   "capture": 100,
+   "restrict_type": "song_id",
+   "restrict_ids": [
+    "hascome",
+    "alive",
+    "fadingsky",
+    "missyou",
+    "opspectheme",
+    "radiant",
+    "renegadeark",
+    "somniomancer",
+    "speedoflight"
+   ]
+  },
+  {
+   "map_id": "arknights",
+   "position": 29,
+   "capture": 0,
+   "items": [
+    {
+     "type": "core",
+     "id": "core_arknights",
+     "amount": 10
+    }
+   ]
+  }
+ ],
+ "requires": [
+  {
+   "id": "arknights",
+   "type": "pack"
+  }
+ ]
+}

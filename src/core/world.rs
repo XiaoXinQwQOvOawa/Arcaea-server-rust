@@ -107,6 +107,200 @@ pub struct WorldInfo {
     pub is_beyond: bool,
     pub is_legacy: bool,
     pub step_count: i64,
+    /// Start of the map's availability window (ms). `<= 0` means "always open".
+    pub available_from: i64,
+    /// End of the map's availability window (ms). `<= 0` means "never expires".
+    pub available_to: i64,
+}
+
+/// Whether a map is inside its availability window at `now_ms`.
+///
+/// Event maps close by setting `available_to` to the event's end timestamp;
+/// an expired map must disappear from the world map list and cannot be
+/// entered anymore. `available_from <= 0` / `available_to <= 0` mean the
+/// corresponding bound is unset (the maps in `database/map` mostly use
+/// `-1` / `9999999999999` for permanent maps).
+pub fn is_map_available_at(available_from: i64, available_to: i64, now_ms: i64) -> bool {
+    let started = available_from <= 0 || now_ms >= available_from;
+    let not_ended = available_to <= 0 || now_ms <= available_to;
+    started && not_ended
+}
+
+#[cfg(test)]
+mod availability_tests {
+    use super::is_map_available_at;
+
+    #[test]
+    fn permanent_maps_stay_available() {
+        assert!(is_map_available_at(
+            -1,
+            9_999_999_999_999,
+            1_795_000_000_000
+        ));
+        assert!(is_map_available_at(
+            -1,
+            2_106_124_800_000,
+            1_795_000_000_000
+        ));
+        assert!(is_map_available_at(-1, -1, 1_795_000_000_000));
+    }
+
+    #[test]
+    fn event_maps_expire_at_available_to() {
+        // extend4_voyagetofuture: 2026-10-29 .. 2026-11-19 15:00 UTC
+        let (from, to) = (1_793_232_000_000, 1_795_100_400_000);
+        assert!(is_map_available_at(from, to, from));
+        assert!(is_map_available_at(from, to, to));
+        assert!(!is_map_available_at(from, to, to + 1));
+        assert!(!is_map_available_at(from, to, from - 1));
+    }
+
+    #[test]
+    fn open_ended_windows() {
+        assert!(is_map_available_at(0, 0, 1_795_000_000_000));
+        assert!(!is_map_available_at(
+            1_795_100_400_001,
+            0,
+            1_795_000_000_000
+        ));
+    }
+
+    /// The two newest limited maps, checked against the wiki detail tables.
+    #[test]
+    fn bundled_event_maps_match_wiki() {
+        let mut voyage = super::Map::new("extend4_voyagetofuture".into());
+        voyage.from_dict(
+            &serde_json::from_str(include_str!(
+                "../../database/map/0/extend4_voyagetofuture.json"
+            ))
+            .unwrap(),
+        );
+        assert_eq!(voyage.step_count(), 26);
+        assert_eq!(voyage.steps.iter().map(|s| s.capture).sum::<i64>(), 750);
+        assert_eq!(voyage.available_to, 1_795_100_400_000);
+        assert_eq!(voyage.steps[15].items[0].item_type.as_str(), "world_song");
+        assert_eq!(voyage.steps[15].items[0].item_id, "voyagetofuture");
+        assert_eq!(
+            voyage.steps[25].items[0].item_id,
+            "core_course_skip_purchase"
+        );
+
+        let mut arknights = super::Map::new("arknights_event".into());
+        arknights.from_dict(
+            &serde_json::from_str(include_str!("../../database/map/0/arknights_event.json"))
+                .unwrap(),
+        );
+        assert_eq!(arknights.step_count(), 14);
+        assert_eq!(arknights.steps.iter().map(|s| s.capture).sum::<i64>(), 181);
+        assert_eq!(arknights.available_from, 1_794_873_600_000);
+        assert_eq!(arknights.available_to, 1_836_918_000_000);
+        assert_eq!(arknights.steps[4].items[0].amount, 500);
+        assert_eq!(arknights.steps[7].items[0].item_id, "core_generic");
+        assert_eq!(arknights.steps[7].items[0].amount, 5);
+        assert_eq!(
+            arknights.steps[13].items[0].item_type.as_str(),
+            "pick_ticket"
+        );
+    }
+
+    /// The chapter 9/10 maps added from the wiki detail tables.
+    #[test]
+    fn bundled_chapter_9_10_maps_match_wiki() {
+        let mut astral = super::Map::new("astralquantization".into());
+        astral.from_dict(
+            &serde_json::from_str(include_str!("../../database/map/9/astralquantization.json"))
+                .unwrap(),
+        );
+        assert_eq!(astral.step_count(), 3);
+        assert_eq!(astral.steps.iter().map(|s| s.capture).sum::<i64>(), 100);
+        assert_eq!(astral.steps[2].items[0].item_type.as_str(), "character");
+        assert_eq!(astral.steps[2].items[0].item_id, "30");
+
+        let mut renegade = super::Map::new("renegade".into());
+        renegade.from_dict(
+            &serde_json::from_str(include_str!("../../database/map/10/renegade.json")).unwrap(),
+        );
+        assert_eq!(renegade.step_count(), 19);
+        assert_eq!(renegade.steps.iter().map(|s| s.capture).sum::<i64>(), 214);
+        assert_eq!(renegade.steps[9].plus_stamina_value, Some(2));
+        assert_eq!(renegade.steps[18].items[0].item_id, "renegadeark");
+
+        let mut arknights = super::Map::new("arknights".into());
+        arknights.from_dict(
+            &serde_json::from_str(include_str!("../../database/map/10/arknights.json")).unwrap(),
+        );
+        assert_eq!(arknights.step_count(), 30);
+        assert_eq!(arknights.steps.iter().map(|s| s.capture).sum::<i64>(), 1080);
+        assert_eq!(arknights.require_type.as_deref(), Some("pack"));
+        assert_eq!(arknights.require_id, serde_json::json!("arknights"));
+        let arknights_cores: i64 = arknights
+            .steps
+            .iter()
+            .flat_map(|s| &s.items)
+            .filter(|i| i.item_id == "core_arknights")
+            .map(|i| i.amount)
+            .sum();
+        assert_eq!(arknights_cores, 15);
+
+        let mut ds = super::Map::new("diversesystem".into());
+        ds.from_dict(
+            &serde_json::from_str(include_str!("../../database/map/10/diversesystem.json"))
+                .unwrap(),
+        );
+        assert_eq!(ds.step_count(), 11);
+        assert_eq!(ds.steps.iter().map(|s| s.capture).sum::<i64>(), 216);
+    }
+
+    #[test]
+    fn list_filter_hides_expired_and_future_maps() {
+        use std::path::PathBuf;
+
+        let now = 1_795_000_000_000;
+        let info = |available_from: i64, available_to: i64| super::WorldInfo {
+            chapter: 0,
+            available_from,
+            available_to,
+            ..Default::default()
+        };
+
+        let mut data = super::MapParserData {
+            map_id_path: ["perm", "expired", "future", "unindexed"]
+                .iter()
+                .map(|id| (id.to_string(), PathBuf::new()))
+                .collect(),
+            ..Default::default()
+        };
+        data.world_info
+            .insert("perm".into(), info(-1, 9_999_999_999_999));
+        data.world_info.insert("expired".into(), info(-1, now - 1));
+        data.world_info
+            .insert("future".into(), info(now + 1, 9_999_999_999_999));
+
+        assert_eq!(super::available_ids_at(&data, now), vec!["perm"]);
+    }
+
+    /// The parser must index both new event maps (and their availability).
+    #[tokio::test]
+    async fn parser_indexes_bundled_event_maps() {
+        if !std::path::Path::new("database/map").is_dir()
+            || !std::path::Path::new("config.toml").is_file()
+        {
+            return;
+        }
+        let _ = crate::config::load_config("config.toml");
+        super::MapParser::parse().await.unwrap();
+        assert_eq!(super::map_parser_step_count("arknights_event"), Some(14));
+        assert_eq!(
+            super::map_parser_step_count("extend4_voyagetofuture"),
+            Some(26)
+        );
+        assert_eq!(super::map_parser_step_count("astralquantization"), Some(3));
+        assert_eq!(super::map_parser_step_count("renegade"), Some(19));
+        assert_eq!(super::map_parser_step_count("arknights"), Some(30));
+        let info = super::MapParser::get_world_info("arknights_event").unwrap();
+        assert_eq!(info["available_from"], 1_794_873_600_000i64);
+        assert_eq!(info["available_to"], 1_836_918_000_000i64);
+    }
 }
 
 #[derive(Default)]
@@ -123,6 +317,20 @@ static MAP_PARSER: OnceLock<RwLock<MapParserData>> = OnceLock::new();
 
 fn map_parser() -> &'static RwLock<MapParserData> {
     MAP_PARSER.get_or_init(|| RwLock::new(MapParserData::default()))
+}
+
+/// Filter indexed map ids down to those open at `now_ms`.
+fn available_ids_at(data: &MapParserData, now_ms: i64) -> Vec<String> {
+    data.map_id_path
+        .iter()
+        .filter(|(id, _)| {
+            data.world_info
+                .get(id)
+                .map(|w| is_map_available_at(w.available_from, w.available_to, now_ms))
+                .unwrap_or(false)
+        })
+        .map(|(id, _)| id.clone())
+        .collect()
 }
 
 pub struct MapParser;
@@ -192,6 +400,14 @@ impl MapParser {
                     .and_then(|v| v.as_array())
                     .cloned()
                     .unwrap_or_default();
+                let available_from = map_data
+                    .get("available_from")
+                    .and_then(|v| v.as_i64())
+                    .unwrap_or(-1);
+                let available_to = map_data
+                    .get("available_to")
+                    .and_then(|v| v.as_i64())
+                    .unwrap_or(9_999_999_999_999);
                 data.world_info.insert(
                     map_id.clone(),
                     WorldInfo {
@@ -206,6 +422,8 @@ impl MapParser {
                             .and_then(|v| v.as_bool())
                             .unwrap_or(false),
                         step_count: steps.len() as i64,
+                        available_from,
+                        available_to,
                     },
                 );
                 for step in &steps {
@@ -239,6 +457,25 @@ impl MapParser {
             .iter()
             .map(|(id, _)| id.clone())
             .collect()
+    }
+
+    /// Map IDs that are currently inside their availability window.
+    ///
+    /// Expired (or not-yet-started) event maps are skipped, so they never
+    /// reach `/world/map/me`. Permanent maps (`available_from = -1`,
+    /// `available_to = 9999999999999`) are always kept.
+    pub fn available_map_ids() -> Vec<String> {
+        available_ids_at(&map_parser().read(), now_millis())
+    }
+
+    /// Whether `map_id` is currently inside its availability window.
+    pub fn is_map_available(map_id: &str) -> bool {
+        let now = now_millis();
+        let data = map_parser().read();
+        data.world_info
+            .get(map_id)
+            .map(|w| is_map_available_at(w.available_from, w.available_to, now))
+            .unwrap_or(false)
     }
 }
 
@@ -1381,8 +1618,10 @@ impl WorldPlay {
             self.prog_tempest = Some(60.0);
             return Ok(());
         }
+        // SUM() over the INT `level` column yields DECIMAL; cast it to a
+        // signed integer so it decodes into i64.
         let row: Option<(Option<i64>,)> =
-            sqlx::query_as("select sum(level) from user_char where user_id=?")
+            sqlx::query_as("select cast(sum(level) as signed) from user_char where user_id=?")
                 .bind(user.user_id)
                 .fetch_optional(&mut **conn)
                 .await?;
