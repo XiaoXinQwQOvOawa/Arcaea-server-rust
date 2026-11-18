@@ -18,7 +18,7 @@ pub struct SortSpec {
     pub order: String, // ASC | DESC
 }
 
-#[derive(Debug, Clone, Default)]
+#[derive(Debug, Clone)]
 pub struct Query {
     /// columns allowed for exact-match query; None = unrestricted
     pub query_able: Option<Vec<String>>,
@@ -36,6 +36,23 @@ pub struct Query {
 pub enum QueryValue {
     Single(String),
     List(Vec<String>),
+}
+
+impl Default for Query {
+    fn default() -> Self {
+        Self {
+            query_able: None,
+            fuzzy_query_able: None,
+            sort_able: None,
+            // Python `Query` defaults to limit = -1 (unbounded); 0 would make
+            // every caller that omits `limit` select zero rows.
+            limit: -1,
+            offset: 0,
+            query: Vec::new(),
+            fuzzy_query: Vec::new(),
+            sort: Vec::new(),
+        }
+    }
 }
 
 impl Query {
