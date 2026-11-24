@@ -1,6 +1,7 @@
 //! Content bundles (hot update), ported from core/bundle.py.
 
 use std::path::PathBuf;
+use std::sync::atomic::{AtomicI64, Ordering};
 use std::sync::OnceLock;
 
 use parking_lot::RwLock;
@@ -424,6 +425,17 @@ impl<'a> BundleDownload<'a> {
     }
 
     pub async fn clear_expired_token(&mut self) -> ArcResult<()> {
+        static LAST_CLEANUP_SECS: AtomicI64 = AtomicI64::new(0);
+        const CLEANUP_INTERVAL_SECS: i64 = 60;
+        let now = now_secs();
+        let last = LAST_CLEANUP_SECS.load(Ordering::Relaxed);
+        if now - last < CLEANUP_INTERVAL_SECS
+            || LAST_CLEANUP_SECS
+                .compare_exchange(last, now, Ordering::Relaxed, Ordering::Relaxed)
+                .is_err()
+        {
+            return Ok(());
+        }
         sqlx::query("delete from bundle_download_token where time < ?")
             .bind(now_secs() - config().bundle_download_time_gap_limit)
             .execute(&mut **self.conn)

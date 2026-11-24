@@ -479,7 +479,8 @@ create table if not exists download_token(
     token varchar(255) collate utf8mb4_bin,
     time bigint,
     primary key (user_id, song_id, file_name),
-    key download_token_1 (song_id, file_name)
+    key download_token_1 (song_id, file_name),
+    key download_token_time (time)
 );
 
 -- 内容包下载 token（原内存库）
@@ -487,7 +488,8 @@ create table if not exists bundle_download_token(
     token varchar(255) collate utf8mb4_bin primary key,
     file_path varchar(512),
     time bigint,
-    device_id varchar(128)
+    device_id varchar(128),
+    key bundle_download_token_time (time)
 );
 
 -- Link Play 邀请通知（原内存库）

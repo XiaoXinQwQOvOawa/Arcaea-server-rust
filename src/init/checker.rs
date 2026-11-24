@@ -80,6 +80,7 @@ impl FileChecker {
         }
 
         let pool = crate::state::db_pool();
+        crate::init::schema::ensure_indexes(&pool).await?;
         let (version, log_version) = {
             let mut tx = pool.begin().await?;
             let v = crate::init::schema::get_main_version(&mut tx).await?;

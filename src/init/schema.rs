@@ -3,6 +3,7 @@
 //! (_split_statements): splits on `;` while skipping string literals,
 //! backtick identifiers and comments.
 
+use sqlx::mysql::{MySqlDatabaseError, MySqlPool};
 use sqlx::{MySql, Transaction};
 
 use crate::error::{ArcError, ArcResult};
@@ -136,6 +137,51 @@ pub async fn create_tables(tx: &mut Transaction<'static, MySql>) -> ArcResult<()
         }
     }
     Ok(())
+}
+
+/// Add indexes that `create table if not exists` cannot add to existing tables.
+/// Runs outside a transaction: MySQL DDL causes an implicit commit.
+pub async fn ensure_indexes(pool: &MySqlPool) -> ArcResult<()> {
+    const INDEXES: &[(&str, &str)] = &[
+        ("download_token", "download_token_time"),
+        ("bundle_download_token", "bundle_download_token_time"),
+    ];
+    let mut conn = pool.acquire().await?;
+    // Don't let a concurrent long transaction block startup indefinitely.
+    let _ = sqlx::query("set session lock_wait_timeout = 60")
+        .execute(&mut *conn)
+        .await;
+    for (table, index) in INDEXES {
+        let (count,): (i64,) = sqlx::query_as(
+            "select count(*) from information_schema.statistics \
+             where table_schema = database() and table_name = ? and index_name = ?",
+        )
+        .bind(table)
+        .bind(index)
+        .fetch_one(&mut *conn)
+        .await?;
+        if count > 0 {
+            continue;
+        }
+        let stmt = format!("alter table `{table}` add index `{index}` (`time`)");
+        match sqlx::query(&stmt).execute(&mut *conn).await {
+            Ok(_) => log::info!("Created index `{index}` on `{table}`."),
+            // 1061 = duplicate key name: another instance created it just now.
+            Err(e) if mysql_errno(&e) == Some(1061) => {}
+            Err(e) => log::warn!(
+                "Failed to create index `{index}` on `{table}`: {e}. \
+                 Add it manually or grant ALTER privilege; cleanup queries stay slow until then."
+            ),
+        }
+    }
+    drop(conn);
+    Ok(())
+}
+
+fn mysql_errno(e: &sqlx::Error) -> Option<u16> {
+    e.as_database_error()
+        .and_then(|d| d.try_downcast_ref::<MySqlDatabaseError>())
+        .map(|d| d.number())
 }
 
 pub async fn get_main_version(tx: &mut Transaction<'static, MySql>) -> ArcResult<Option<String>> {

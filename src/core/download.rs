@@ -3,6 +3,7 @@
 
 use std::collections::{HashMap, HashSet};
 use std::path::PathBuf;
+use std::sync::atomic::{AtomicI64, Ordering};
 use std::sync::OnceLock;
 
 use parking_lot::RwLock;
@@ -511,18 +512,6 @@ impl UserDownload {
         self.token = Some(md5_str(&input));
     }
 
-    pub async fn insert_download_token(&self, conn: Conn<'_>) -> ArcResult<()> {
-        sqlx::query("REPLACE INTO download_token values(?,?,?,?,?)")
-            .bind(self.user_id)
-            .bind(&self.song_id)
-            .bind(&self.file_name)
-            .bind(self.token.clone().unwrap_or_default())
-            .bind(self.token_time.unwrap_or(0))
-            .execute(&mut **conn)
-            .await?;
-        Ok(())
-    }
-
     /// UserDownload.url
     pub fn url(&mut self, base_url: &str) -> String {
         if self.token.is_none() {
@@ -558,6 +547,18 @@ impl UserDownload {
 
 // ============================ DownloadList ============================
 
+static LAST_CLEANUP_SECS: AtomicI64 = AtomicI64::new(0);
+const CLEANUP_INTERVAL_SECS: i64 = 60;
+
+fn take_cleanup_slot() -> bool {
+    let now = now_secs();
+    let last = LAST_CLEANUP_SECS.load(Ordering::Relaxed);
+    now - last >= CLEANUP_INTERVAL_SECS
+        && LAST_CLEANUP_SECS
+            .compare_exchange(last, now, Ordering::Relaxed, Ordering::Relaxed)
+            .is_ok()
+}
+
 #[derive(Debug, Default)]
 pub struct DownloadList {
     pub user_id: i64,
@@ -569,6 +570,12 @@ pub struct DownloadList {
 
 impl DownloadList {
     pub async fn clear_download_token(&self, conn: Conn<'_>) -> ArcResult<()> {
+        // Cleanup is housekeeping only (expiry is enforced on read), so it is
+        // throttled: concurrent download requests would otherwise all scan the
+        // same expired range and serialize on each other's row locks.
+        if !take_cleanup_slot() {
+            return Ok(());
+        }
         sqlx::query("delete from download_token where time<?")
             .bind(now_secs() - config().download_time_gap_limit)
             .execute(&mut **conn)
@@ -577,8 +584,23 @@ impl DownloadList {
     }
 
     pub async fn insert_download_tokens(&self, conn: Conn<'_>) -> ArcResult<()> {
-        for x in &self.downloads {
-            x.insert_download_token(conn).await?;
+        // One multi-row REPLACE per chunk instead of one round-trip per file:
+        // a full-songlist request produces thousands of rows, and this runs
+        // inside the same transaction as the cleanup DELETE.
+        const CHUNK: usize = 200;
+        for chunk in self.downloads.chunks(CHUNK) {
+            let placeholders = vec!["(?,?,?,?,?)"; chunk.len()].join(",");
+            let sql = format!("replace into download_token values{placeholders}");
+            let mut q = sqlx::query(&sql);
+            for x in chunk {
+                q = q
+                    .bind(x.user_id)
+                    .bind(&x.song_id)
+                    .bind(&x.file_name)
+                    .bind(x.token.clone().unwrap_or_default())
+                    .bind(x.token_time.unwrap_or(0));
+            }
+            q.execute(&mut **conn).await?;
         }
         Ok(())
     }
