@@ -84,7 +84,7 @@ pub struct Player {
     pub key: Vec<u8>,
     pub song_unlock: Vec<u8>,
 
-    pub match_times: i64,
+    pub match_times: Option<i64>,
     pub last_match_timestamp: f64,
     pub match_room: Option<Room>,
 }
@@ -246,15 +246,18 @@ impl RemoteMultiPlayer {
             share_token: x
                 .get("share_token")
                 .and_then(|v| v.as_str())
-                .unwrap_or("")
+                .unwrap_or("abcde12345")
                 .to_string(),
         };
-        self.user.token = x
-            .get("token")
-            .and_then(|v| v.as_str())
-            .and_then(|s| s.parse().ok())
-            .or_else(|| x.get("token").and_then(|v| v.as_i64()))
-            .unwrap_or(0);
+        // update_room's reply has no `token`; the original keeps the token it
+        // sent instead of resetting it to 0.
+        if let Some(token) = x.get("token").and_then(|v| {
+            v.as_str()
+                .and_then(|s| s.parse().ok())
+                .or_else(|| v.as_i64())
+        }) {
+            self.user.token = token;
+        }
         self.user.key = x
             .get("key")
             .and_then(|v| v.as_str())
@@ -410,7 +413,7 @@ impl MatchStore {
     pub fn init_player(player: Player) {
         let mut state = match_state().lock();
         let mut p = player;
-        p.match_times = 0;
+        p.match_times = Some(0);
         p.last_match_timestamp = now_f64();
         state.player_queue.insert(p.user_id, p);
     }
@@ -483,7 +486,7 @@ impl MatchStore {
             state.last_get_rooms_timestamp = now;
         }
 
-        let rule = (player.match_times as usize)
+        let rule = (player.match_times.unwrap_or(0).max(0) as usize)
             .min(LINKPLAY_MATCH_PTT_ABS.len() - 1)
             .min(LINKPLAY_MATCH_UNLOCK_MIN.len() - 1);
         let ptt_abs = LINKPLAY_MATCH_PTT_ABS[rule];
@@ -565,7 +568,7 @@ impl MatchStore {
             if p.user_id == user_id || now_f64() - p.last_match_timestamp > timeout {
                 continue;
             }
-            let new_rule = (rule as i64).min(p.match_times).max(0) as usize;
+            let new_rule = (rule as i64).min(p.match_times.unwrap_or(0)).max(0) as usize;
             if (player.rating_ptt() - p.rating_ptt()).abs() < LINKPLAY_MATCH_PTT_ABS[new_rule]
                 && player.calc_available_chart_num(&p.song_unlock)
                     >= LINKPLAY_MATCH_UNLOCK_MIN[new_rule] as usize
@@ -586,7 +589,7 @@ impl MatchStore {
         {
             let mut state = match_state().lock();
             if let Some(p) = state.player_queue.get_mut(&user_id) {
-                p.match_times += 1;
+                p.match_times = Some(p.match_times.unwrap_or(0) + 1);
                 p.last_match_timestamp = now_f64();
             }
         }

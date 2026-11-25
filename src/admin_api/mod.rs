@@ -99,7 +99,14 @@ pub(crate) async fn resolve_auth(data: &RequestData, powers: &[&str]) -> ArcResu
     let powers: Vec<String> = powers.iter().map(|p| p.to_string()).collect();
     crate::db::with_conn(move |tx| {
         Box::pin(async move {
-            let user_id = APIUser::from_api_token(tx, &token).await?;
+            let user_id = match APIUser::from_api_token(tx, &token).await {
+                Ok(u) => u,
+                // api_auth.role_required wraps token lookup failures as 401.
+                Err(mut e) => {
+                    e.status = 401;
+                    return Err(e);
+                }
+            };
             let role = APIUser::role_of_user(tx, user_id).await?;
             let allowed = if powers.is_empty() {
                 true

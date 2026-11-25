@@ -165,6 +165,17 @@ impl Item {
         Err(ArcError::input("The string of item is wrong."))
     }
 
+    /// Python item `__str__` for course reward strings:
+    /// Fragment -> `fragment{amount}`, ItemCore -> `{id}_{amount}`,
+    /// banners -> item id.
+    pub fn display_str(&self) -> String {
+        match self.item_type {
+            ItemType::Fragment => format!("fragment{}", self.amount),
+            ItemType::Core => format!("{}_{}", self.item_id, self.amount),
+            _ => self.item_id.clone(),
+        }
+    }
+
     pub fn to_dict(&self, has_is_available: bool, has_amount: bool) -> Value {
         let mut r = json!({
             "id": self.item_id,

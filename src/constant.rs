@@ -4,7 +4,7 @@ use std::collections::HashMap;
 use std::sync::OnceLock;
 
 pub const ARCAEA_SERVER_VERSION: &str = "v2.12.1.20";
-pub const ARCAEA_DATABASE_VERSION: &str = "v2.12.1.23";
+pub const ARCAEA_DATABASE_VERSION: &str = "v2.12.1.24";
 pub const ARCAEA_LOG_DATABASE_VERSION: &str = "v1.3";
 
 pub const BAN_TIME: &[i64] = &[1, 3, 7, 15, 31];

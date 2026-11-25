@@ -90,7 +90,7 @@ impl Course {
                 Some(chart) => chart.to_dict(),
                 None => Value::Null,
             }).collect::<Vec<_>>(),
-            "rewards": self.items.iter().map(|i| i.item_id.clone() + "").collect::<Vec<_>>(),
+            "rewards": self.items.iter().map(|i| i.display_str()).collect::<Vec<_>>(),
         })
     }
 

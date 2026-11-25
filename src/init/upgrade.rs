@@ -35,6 +35,14 @@ impl DatabaseUpgrade {
             crate::db::kv::remove_user_data(tx, crate::db::kv::DEFAULT_ADMIN_USER_ID).await?;
             crate::db::kv::remove_user_data_log(tx, crate::db::kv::DEFAULT_ADMIN_USER_ID).await?;
         }
+        if version_cmp(&old, &parse_version("2.12.1.24")) == std::cmp::Ordering::Less {
+            // v2.12.1.24: Arknights Collaboration pack price corrected to 1000.
+            sqlx::query(
+                "update purchase set price = 1000, orig_price = 1000 where purchase_name = 'arknights'",
+            )
+            .execute(&mut **tx)
+            .await?;
+        }
 
         self.sync_content(tx).await?;
         self.rebuild_user_char_full(tx).await?;

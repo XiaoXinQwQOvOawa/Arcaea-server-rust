@@ -48,15 +48,16 @@ pub fn parse_limit(s: &str) -> Option<Limit> {
 }
 
 pub fn parse_many(s: &str) -> Vec<Limit> {
-    // limits allows space-separated multiple limits; our configs use one.
-    s.split_whitespace()
-        .collect::<Vec<_>>()
-        .chunks(2)
-        .filter_map(|c| {
-            if c.len() == 2 {
-                parse_limit(&format!("{}/{}", c[0], c[1]))
+    // `limits.parse_many` separates limits with ';', and a single limit keeps
+    // its spaces ("30/5 minutes"), so splitting on whitespace here would break
+    // every multi-token limit string.
+    s.split(';')
+        .filter_map(|part| {
+            let part = part.trim();
+            if part.is_empty() {
+                None
             } else {
-                parse_limit(c[0])
+                parse_limit(part)
             }
         })
         .collect()
@@ -141,5 +142,39 @@ impl ArcLimiter {
         self.limits
             .iter()
             .all(|l| test_one(l, &self.namespace, key))
+    }
+}
+
+#[cfg(test)]
+mod parse_tests {
+    use super::{parse_limit, parse_many};
+
+    #[test]
+    fn parses_single_spaced_limit() {
+        let l = parse_limit("30/5 minutes").expect("limit must parse");
+        assert_eq!(l.amount, 30);
+        assert_eq!(l.window_secs, 300);
+
+        let l = parse_limit("10/1 day").expect("limit must parse");
+        assert_eq!(l.amount, 10);
+        assert_eq!(l.window_secs, 86400);
+
+        let l = parse_limit("1000/60 minutes").expect("limit must parse");
+        assert_eq!(l.amount, 1000);
+        assert_eq!(l.window_secs, 3600);
+    }
+
+    #[test]
+    fn parses_many_and_plain_limits() {
+        assert_eq!(parse_many("3000/day").len(), 1);
+
+        let limits = parse_many("30/5 minutes");
+        assert_eq!(limits.len(), 1);
+        assert_eq!(limits[0].amount, 30);
+        assert_eq!(limits[0].window_secs, 300);
+
+        let limits = parse_many("10/second; 100/minute");
+        assert_eq!(limits.len(), 2);
+        assert_eq!(limits[1].window_secs, 60);
     }
 }

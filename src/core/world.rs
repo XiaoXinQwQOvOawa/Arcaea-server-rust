@@ -733,7 +733,10 @@ impl Map {
         r.insert("require_type".into(), json!(self.require_type));
         r.insert("require_value".into(), json!(self.require_value));
         r.insert("coordinate".into(), json!(self.coordinate));
-        r.insert("custom_bg".into(), json!(self.custom_bg));
+        r.insert(
+            "custom_bg".into(),
+            json!(self.custom_bg.as_deref().unwrap_or("")),
+        );
         r.insert("stamina_cost".into(), json!(self.stamina_cost));
         r.insert("step_count".into(), json!(self.step_count()));
         r.insert(
@@ -1496,8 +1499,9 @@ impl WorldPlay {
             }
         }
 
-        // character upgrade (only for real user_char)
-        if !self.full_unlock_character {
+        // character upgrade (only for a real user_char roster entry; sealed
+        // skills and full-unlock use a virtual character with no exp path)
+        if !user.is_skill_sealed && !self.full_unlock_character {
             let exp = self.exp_times(up) * up.score.rating * 6.0;
             self.character_used
                 .upgrade(conn, user.user_id, self.full_unlock_character, exp)
@@ -1639,10 +1643,14 @@ impl WorldPlay {
     }
 
     fn has_fragment_reward(user: &UserInfo) -> bool {
-        for reward in &user.current_map.map.steps {
-            for item in &reward.items {
-                if item.item_type == super::item::ItemType::Fragment {
-                    return true;
+        // Only the steps covered by this climb count (UserMap.rewards_for_climbing),
+        // not every reward present anywhere in the map.
+        for reward in user.current_map.rewards_for_climbing() {
+            if let Some(items) = reward.get("items").and_then(|v| v.as_array()) {
+                for item in items {
+                    if item.get("type").and_then(|v| v.as_str()) == Some("fragment") {
+                        return true;
+                    }
                 }
             }
         }

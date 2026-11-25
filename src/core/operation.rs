@@ -622,11 +622,16 @@ async fn unlock_user_item(
     method: &str,
     item_types: &[String],
 ) -> ArcResult<()> {
-    let item_types: Vec<String> = item_types
+    // Python keeps the caller's list only when every type is allowed, and
+    // otherwise falls back to the default ["single", "pack"].
+    let item_types: Vec<String> = if item_types
         .iter()
-        .filter(|t| ALLOW_ITEM_TYPES.contains(&t.as_str()))
-        .cloned()
-        .collect();
+        .all(|t| ALLOW_ITEM_TYPES.contains(&t.as_str()))
+    {
+        item_types.to_vec()
+    } else {
+        vec!["single".into(), "pack".into()]
+    };
     let unlock = method != "lock";
 
     crate::db::with_conn(|tx| {

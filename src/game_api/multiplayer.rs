@@ -113,7 +113,11 @@ pub async fn multiplayer_update(req: Request) -> Response {
             .json
             .as_ref()
             .and_then(|v| v.get("token"))
-            .and_then(|v| v.as_i64())
+            .and_then(|v| match v {
+                Value::Number(n) => n.as_i64(),
+                Value::String(s) => s.parse().ok(),
+                _ => None,
+            })
             .unwrap_or(0);
         let end_point = endpoint_of(&data);
         crate::db::with_conn(move |tx| {

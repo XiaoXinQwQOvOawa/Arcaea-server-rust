@@ -778,7 +778,11 @@ pub fn nginx_secure_link_url(file_path: &str, is_bundle: bool) -> ArcResult<Stri
     let path = join_url_path(&prefix, file_path);
     let raw = format!("{expires}|{path} {secret}", secret = options.secret_key);
     let md5 = crate::util::secure_link_md5(&raw);
-    Ok(format!("{host}{path}?md5={md5}&expires={expires}"))
+    Ok(format!(
+        "{}{}?md5={md5}&expires={expires}",
+        host.trim_end_matches('/'),
+        path
+    ))
 }
 
 /// S3 is intentionally unsupported in the Rust port.

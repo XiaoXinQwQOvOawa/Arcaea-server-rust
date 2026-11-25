@@ -219,7 +219,7 @@ fn endpoint_create_room(data: &Value) -> Value {
         .get("is_hide_rating")
         .and_then(|v| v.as_bool())
         .unwrap_or(false);
-    let match_times = data.get("match_times").cloned();
+    let match_times = data.get("match_times").filter(|v| !v.is_null()).cloned();
 
     let key = rand_bytes(16);
     let mut store = store().lock();
@@ -298,7 +298,7 @@ fn endpoint_join_room(data: &Value) -> Value {
         .get("is_hide_rating")
         .and_then(|v| v.as_bool())
         .unwrap_or(false);
-    let match_times = data.get("match_times").cloned();
+    let match_times = data.get("match_times").filter(|v| !v.is_null()).cloned();
 
     let mut store = store().lock();
     let Some(&room_id) = store.room_code_index.get(&room_code) else {

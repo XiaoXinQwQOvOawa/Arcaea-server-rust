@@ -194,10 +194,15 @@ impl Redeem {
             self.select(conn).await?;
         }
         if !self.is_available(conn, user_id).await? {
-            return Err(ArcError::redeem_unavailable(format!(
+            let mut err = ArcError::redeem_unavailable(format!(
                 "The redeem `{}` is unavailable.",
                 self.code
-            )));
+            ));
+            // RedeemUnavailable(msg, 506) for per-player codes in the original.
+            if self.redeem_type == 1 {
+                err = err.with_code(506);
+            }
+            return Err(err);
         }
         if self.items.is_empty() {
             self.select_items(conn).await?;

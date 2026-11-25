@@ -51,9 +51,10 @@ pub async fn initialize_cache_refresh_state() {
     let mut state = STATE.lock().unwrap();
     state.0.clear();
     for (task, config_id) in TASK_CONFIG_IDS {
-        state
-            .0
-            .insert(task.to_string(), markers.get(*config_id).cloned());
+        state.0.insert(
+            task.to_string(),
+            Some(markers.get(*config_id).cloned().unwrap_or_default()),
+        );
     }
     state.1 = monotonic_secs();
 }
@@ -82,7 +83,7 @@ pub async fn poll_cache_refresh_requests() {
         }
     };
 
-    let mut tasks_to_run: Vec<String> = Vec::new();
+    let mut tasks_to_run: Vec<(String, String)> = Vec::new();
     {
         let mut state = STATE.lock().unwrap();
         state.1 = monotonic_secs();
@@ -93,16 +94,24 @@ pub async fn poll_cache_refresh_requests() {
                     state.0.insert(task.to_string(), Some(current));
                 }
                 Some(previous) => {
-                    if previous.as_deref() != Some(current.as_str()) {
-                        tasks_to_run.push(task.to_string());
-                        state.0.insert(task.to_string(), Some(current));
+                    let previous = previous.clone().unwrap_or_default();
+                    if previous != current {
+                        if current.is_empty() {
+                            // Clearing a marker is not a refresh request; the
+                            // Python original only runs non-empty markers.
+                            state.0.insert(task.to_string(), Some(current));
+                        } else {
+                            // Do not record the marker yet: a failed task must
+                            // stay pending and be retried on the next poll.
+                            tasks_to_run.push((task.to_string(), current));
+                        }
                     }
                 }
             }
         }
     }
 
-    for task in tasks_to_run {
+    for (task, marker) in tasks_to_run {
         let result = match task.as_str() {
             "songhash" => {
                 crate::core::operation::run_operation(
@@ -119,7 +128,14 @@ pub async fn poll_cache_refresh_requests() {
             _ => Ok(()),
         };
         match result {
-            Ok(()) => log::info!("Cache refresh task `{task}` finished."),
+            Ok(()) => {
+                log::info!("Cache refresh task `{task}` finished.");
+                STATE
+                    .lock()
+                    .unwrap()
+                    .0
+                    .insert(task, Some(marker));
+            }
             Err(e) => log::error!("Cache refresh task `{task}` failed: {e}"),
         }
     }
