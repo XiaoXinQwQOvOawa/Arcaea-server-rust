@@ -69,6 +69,8 @@ pub struct Config {
     pub song_file_hash_pre_calculate: bool,
     pub cache_refresh_poll_interval: f64,
     pub set_linkplay_server_as_sub_process: bool,
+    /// 日志级别（info / debug / trace）；debug 会输出 Link Play 报文级日志
+    pub log_level: String,
 
     // ---- 三、游戏 API 路由配置 ----
     pub game_api_prefix: Vec<String>,
@@ -205,6 +207,7 @@ impl Default for Config {
             song_file_hash_pre_calculate: true,
             cache_refresh_poll_interval: 1.0,
             set_linkplay_server_as_sub_process: true,
+            log_level: "info".into(),
 
             game_api_prefix: vec!["/brieflywingtip/41".into(), "/".into()],
             old_game_api_prefix: vec![],

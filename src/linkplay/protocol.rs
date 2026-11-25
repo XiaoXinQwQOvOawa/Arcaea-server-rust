@@ -641,26 +641,6 @@ impl Room {
 
 // ============================ CommandSender ============================
 
-const PADDING: [&[u8]; 17] = [
-    b"",
-    b"\x00",
-    b"\x00\x00",
-    b"\x00\x00\x00",
-    b"\x00\x00\x00\x00",
-    b"\x00\x00\x00\x00\x00",
-    b"\x00\x00\x00\x00\x00\x00",
-    b"\x00\x00\x00\x00\x00\x00\x00",
-    b"\x00\x00\x00\x00\x00\x00\x00\x00",
-    b"\x00\x00\x00\x00\x00\x00\x00\x00\x00",
-    b"\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00",
-    b"\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00",
-    b"\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00",
-    b"\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00",
-    b"\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00",
-    b"\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00",
-    b"",
-];
-
 pub const PROTOCOL_NAME: &[u8] = b"\x06\x16";
 pub const PROTOCOL_VERSION: u8 = 0x0e;
 
@@ -689,13 +669,17 @@ impl CommandSender {
         })
     }
 
+    // Python pads to 16 bytes with `bytes([n]) * n` where n = 16 - len%16
+    // (and appends nothing when the length is already aligned).
     pub fn command_encode(parts: &[&[u8]]) -> Vec<u8> {
         let mut r = Vec::new();
         for p in parts {
             r.extend_from_slice(p);
         }
         let pad = 16 - (r.len() % 16);
-        r.extend_from_slice(PADDING[pad]);
+        if pad != 16 {
+            r.extend(std::iter::repeat_n(pad as u8, pad));
+        }
         r
     }
 

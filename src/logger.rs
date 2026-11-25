@@ -17,7 +17,17 @@ pub fn init_logger(cfg: &crate::config::Config) -> Result<(), String> {
         Duplicate::Error
     };
 
-    Logger::try_with_str("info")
+    // For debug/trace, keep sqlx at info so its per-statement logs do not
+    // drown the application's own packet-level logs.
+    let level = cfg.log_level.trim().to_ascii_lowercase();
+    let filter = match level.as_str() {
+        "debug" => "info,arcaea_server=debug".to_string(),
+        "trace" => "info,arcaea_server=trace".to_string(),
+        "" => "info".to_string(),
+        _ => level,
+    };
+    Logger::try_with_str(&filter)
+        .or_else(|_| Logger::try_with_str("info"))
         .map_err(|e| e.to_string())?
         .format(|w, _now, record| {
             writeln!(

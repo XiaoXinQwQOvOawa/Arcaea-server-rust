@@ -255,6 +255,8 @@ fn endpoint_create_room(data: &Value) -> Value {
 
     let token = room_id;
     let room_code = room.room_code.clone();
+    let share_token = room.share_token.clone();
+    let unlock_bits: usize = room.song_unlock.iter().map(|b| b.count_ones() as usize).sum();
     store.link_play_data.insert(
         token,
         LinkPlayUser {
@@ -266,13 +268,18 @@ fn endpoint_create_room(data: &Value) -> Value {
     );
     drop(store);
 
-    log::info!("TCP-Create room `{room_code}` by player `{name}`");
+    log::info!(
+        "TCP-Create room `{room_code}` by player `{name}` \
+         (room_id {room_id}, player_id {player_id}, public={}, unlock_bits={unlock_bits})",
+        match_times.is_some()
+    );
     json!({
         "room_code": room_code,
         "room_id": room_id,
         "token": token,
         "key": b64_encode(&key),
         "player_id": player_id,
+        "share_token": share_token,
     })
 }
 
@@ -350,6 +357,9 @@ fn endpoint_join_room(data: &Value) -> Value {
     let song_unlock_room = room.song_unlock.clone();
     let room_code_actual = room.room_code.clone();
     let room_id_out = room.room_id;
+    let share_token_room = room.share_token.clone();
+    let room_state = room.state();
+    let unlock_bits: usize = song_unlock_room.iter().map(|b| b.count_ones() as usize).sum();
     store.link_play_data.insert(
         token,
         LinkPlayUser {
@@ -361,7 +371,10 @@ fn endpoint_join_room(data: &Value) -> Value {
     );
     drop(store);
 
-    log::info!("TCP-Player `{name}` joins room `{room_code}`");
+    log::info!(
+        "TCP-Player `{name}` joins room `{room_code_actual}` \
+         (player_id {player_id}, index {index}, token {token}, state {room_state}, unlock_bits={unlock_bits})"
+    );
     json!({
         "room_code": room_code_actual,
         "room_id": room_id_out,
@@ -369,6 +382,7 @@ fn endpoint_join_room(data: &Value) -> Value {
         "key": b64_encode(&key),
         "player_id": player_id,
         "song_unlock": b64_encode(&song_unlock_room),
+        "share_token": share_token_room,
     })
 }
 
@@ -406,13 +420,18 @@ fn endpoint_update_room(data: &Value) -> Value {
     let c12 = sender.command_12(room, player_index);
     room.command_queue.push(c12);
 
-    log::info!("TCP-Room `{}` info update", room.room_code);
+    log::info!(
+        "TCP-Room `{}` info update (player_id {}, index {player_index}, rating_ptt {rating_ptt})",
+        room.room_code,
+        user.player_id
+    );
     let resp = json!({
         "room_code": room.room_code,
         "room_id": room.room_id,
         "key": b64_encode(&user.key),
         "player_id": user.player_id,
         "song_unlock": b64_encode(&room.song_unlock),
+        "share_token": room.share_token,
     });
     resp
 }
@@ -544,9 +563,11 @@ fn endpoint_get_match_rooms() -> Value {
 pub fn tcp_router(raw_data: &Value) -> Value {
     clean_check();
     let Some(endpoint) = raw_data.get("endpoint").and_then(|v| v.as_str()) else {
+        log::warn!("TCP-LinkPlay request without endpoint: {raw_data}");
         return json!({"code": 999});
     };
     let data = raw_data.get("data").cloned().unwrap_or(Value::Null);
+    log::debug!("TCP-LinkPlay request `{endpoint}`: {}", summarize_data(&data));
     let result = match endpoint {
         "debug" => json!({"hello_world": "ok"}),
         "create_room" => endpoint_create_room(&data),
@@ -558,10 +579,47 @@ pub fn tcp_router(raw_data: &Value) -> Value {
         _ => return json!({"code": 999}),
     };
     if result.is_number() {
+        if result.as_i64() != Some(0) {
+            log::warn!("TCP-LinkPlay `{endpoint}` returned error code {result}");
+        }
         json!({"code": result})
     } else {
+        log::debug!("TCP-LinkPlay `{endpoint}` ok");
         json!({"code": 0, "data": result})
     }
+}
+
+fn panic_message(p: &Box<dyn std::any::Any + Send>) -> String {
+    if let Some(s) = p.downcast_ref::<&str>() {
+        (*s).to_string()
+    } else if let Some(s) = p.downcast_ref::<String>() {
+        s.clone()
+    } else {
+        "unknown panic".to_string()
+    }
+}
+
+fn summarize_data(data: &Value) -> String {
+    let mut parts = Vec::new();
+    if let Some(v) = data.get("name").and_then(|v| v.as_str()) {
+        parts.push(format!("name={v:?}"));
+    }
+    if let Some(v) = data.get("room_code").and_then(|v| v.as_str()) {
+        parts.push(format!("room_code={v}"));
+    }
+    if let Some(v) = data.get("share_token").and_then(|v| v.as_str()) {
+        parts.push(format!("share_token={v}"));
+    }
+    if let Some(v) = parse_token(data) {
+        parts.push(format!("token={v}"));
+    }
+    if let Some(v) = data.get("match_times") {
+        parts.push(format!("match_times={v}"));
+    }
+    if let Some(v) = data.get("song_unlock").and_then(|v| v.as_str()) {
+        parts.push(format!("song_unlock_b64={}", v.len()));
+    }
+    parts.join(" ")
 }
 
 // ============================ UDP / TCP servers ============================
@@ -585,6 +643,10 @@ async fn udp_loop(socket: tokio::net::UdpSocket) {
         };
         let msg = &buf[..len];
         if msg.len() < 36 {
+            log::warn!(
+                "UDP-LinkPlay short packet ({} bytes) from {peer}",
+                msg.len()
+            );
             continue;
         }
         let token = bi(&msg[0..8]);
@@ -594,27 +656,78 @@ async fn udp_loop(socket: tokio::net::UdpSocket) {
 
         let user = match store().lock().link_play_data.get(&token).cloned() {
             Some(u) => u,
-            None => continue,
+            None => {
+                log::warn!(
+                    "UDP-LinkPlay unknown token {token} from {peer} ({} bytes)",
+                    msg.len()
+                );
+                continue;
+            }
         };
         let key = user.key.clone();
         let plaintext = match aes_gcm_128_decrypt(&key, b"", iv, ciphertext, tag) {
             Ok(p) => p,
             Err(e) => {
-                log::error!("UDP decrypt error: {e}");
+                log::error!("UDP-LinkPlay decrypt error (token {token}): {e}");
                 continue;
             }
         };
+        let command_id = plaintext.get(2).copied().unwrap_or(0);
 
         let commands = {
             let mut store = store().lock();
             let Some(room) = store.rooms.get_mut(&user.room_id) else {
+                log::warn!(
+                    "UDP-LinkPlay room {} for token {token} no longer exists",
+                    user.room_id
+                );
                 continue;
             };
-            let mut commands = handle_command(room, user.player_index, &plaintext);
+            let old_state = room.state();
+            let room_code = room.room_code.clone();
+            let player_name = room
+                .players
+                .get(user.player_index)
+                .map(|p| p.name())
+                .unwrap_or_default();
+            let was_online = room
+                .players
+                .get(user.player_index)
+                .map(|p| p.online)
+                .unwrap_or(0);
+            if was_online == 0 {
+                log::info!(
+                    "UDP-LinkPlay packet from `{player_name}` (room `{room_code}`, cmd 0x{command_id:02x})"
+                );
+            }
+            log::debug!(
+                "UDP-LinkPlay cmd 0x{command_id:02x} from `{player_name}` \
+                 (room `{room_code}`, idx {}, state {old_state})",
+                user.player_index
+            );
+            let mut commands = match std::panic::catch_unwind(std::panic::AssertUnwindSafe(|| {
+                handle_command(room, user.player_index, &plaintext)
+            })) {
+                Ok(c) => c,
+                Err(p) => {
+                    log::error!(
+                        "UDP-LinkPlay command dispatch panicked (cmd 0x{command_id:02x}, room `{room_code}`): {}",
+                        panic_message(&p)
+                    );
+                    Vec::new()
+                }
+            };
+            if room.state() != old_state {
+                log::info!(
+                    "Room `{room_code}` state {old_state} -> {}",
+                    room.state()
+                );
+            }
 
             if room.players[user.player_index].player_id == 0 {
                 let player_num = room.player_num();
                 let room_id = room.room_id;
+                log::info!("UDP-LinkPlay player `{player_name}` removed from room `{room_code}`");
                 drop(store);
                 clear_player(token);
                 if player_num == 0 {
@@ -626,6 +739,10 @@ async fn udp_loop(socket: tokio::net::UdpSocket) {
                 commands
             }
         };
+        log::debug!(
+            "UDP-LinkPlay sent {} response packet(s) to {peer}",
+            commands.len()
+        );
 
         for command in commands {
             let encrypted = aes_gcm_128_encrypt(&key, &command, b"");
@@ -706,7 +823,13 @@ async fn tcp_connection(mut stream: tokio::net::TcpStream) {
         }
     };
 
-    let result = tcp_router(&data);
+    let result = match std::panic::catch_unwind(std::panic::AssertUnwindSafe(|| tcp_router(&data))) {
+        Ok(v) => v,
+        Err(p) => {
+            log::error!("TCP-LinkPlay handler panicked: {}", panic_message(&p));
+            json!({"code": 999})
+        }
+    };
     let body = result.to_string();
     let encrypted = aes_gcm_128_encrypt(&tcp_aes_key(), body.as_bytes(), b"");
     let mut out = Vec::new();

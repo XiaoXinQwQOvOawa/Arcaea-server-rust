@@ -28,7 +28,7 @@ pub fn handle_command(room: &mut Room, player_index: usize, command: &[u8]) -> V
     let mut sender = CommandSender::new(room);
     let result = match command[2] {
         0x01 => command_01(room, &mut sender, command),
-        0x02 => command_02(room, &mut sender, command),
+        0x02 => command_02(room, &mut sender, command, player_index),
         0x03 => command_03(room, &mut sender, command, player_index),
         0x04 => command_04(room, &mut sender, command, player_index),
         0x06 => command_06(room, &mut sender, command),
@@ -76,7 +76,7 @@ pub fn handle_command(room: &mut Room, player_index: usize, command: &[u8]) -> V
 }
 
 fn set_random_code(sender: &mut CommandSender, command: &[u8]) {
-    sender.random_code = Some(command[16..24].to_vec());
+    sender.random_code = Some(command.get(16..24).unwrap_or(&[]).to_vec());
 }
 
 fn command_01(room: &mut Room, sender: &mut CommandSender, command: &[u8]) -> Vec<Vec<u8>> {
@@ -97,7 +97,12 @@ fn command_01(room: &mut Room, sender: &mut CommandSender, command: &[u8]) -> Ve
     Vec::new()
 }
 
-fn command_02(room: &mut Room, sender: &mut CommandSender, command: &[u8]) -> Vec<Vec<u8>> {
+fn command_02(
+    room: &mut Room,
+    sender: &mut CommandSender,
+    command: &[u8],
+    player_index: usize,
+) -> Vec<Vec<u8>> {
     if room.round_mode == 3 {
         log::warn!("Error: round_mode == 3 in command 02");
         return Vec::new();
@@ -110,10 +115,20 @@ fn command_02(room: &mut Room, sender: &mut CommandSender, command: &[u8]) -> Ve
         flag = 0;
         room.set_state(3);
         room.song_idx = song_idx;
+        log::info!(
+            "Room `{}` song selected: idx {song_idx} (player index {player_index})",
+            room.room_code
+        );
         let c11 = sender.command_11(room);
         room.command_queue.push(c11);
         let c13 = sender.command_13(room);
         room.command_queue.push(c13);
+    } else {
+        log::info!(
+            "Room `{}` song selection rejected in state {} (player index {player_index})",
+            room.room_code,
+            room.state()
+        );
     }
     vec![sender.command_0d(room, flag)]
 }
@@ -167,6 +182,10 @@ fn command_04(
         for i in 0..4 {
             if room.players[i].player_id == player_id {
                 flag = 1;
+                log::info!(
+                    "Room `{}` player {player_id} kicked by player index {player_index}",
+                    room.room_code
+                );
                 room.delete_player(i);
                 let c12 = sender.command_12(room, i);
                 room.command_queue.push(c12);
@@ -495,6 +514,13 @@ fn command_22(room: &mut Room, sender: &mut CommandSender, command: &[u8]) -> Ve
         room.timed_mode = 1;
         room.set_state(1);
     }
+    log::info!(
+        "Room `{}` settings changed: public={}, round_mode={}, timed_mode={}",
+        room.room_code,
+        room.is_public,
+        room.round_mode,
+        room.timed_mode
+    );
     let c11 = sender.command_11(room);
     room.command_queue.push(c11);
     let c13 = sender.command_13(room);
@@ -531,4 +557,86 @@ fn command_23(
         room.command_queue.push(c13);
     }
     vec![sender.command_0d(room, 1)]
+}
+
+#[cfg(test)]
+mod flow_tests {
+    use super::handle_command;
+    use crate::linkplay::protocol::{Player, Room};
+
+    fn pkt(cmd: u8, client_index: u32, fields: &[u8]) -> Vec<u8> {
+        let mut raw = vec![0x06, 0x16, cmd, 0x0e];
+        raw.extend_from_slice(&0u64.to_le_bytes());
+        raw.extend_from_slice(&client_index.to_le_bytes());
+        raw.extend_from_slice(&[0, 1, 2, 3, 4, 5, 6, 7]);
+        raw.extend_from_slice(fields);
+        let pad = 16 - raw.len() % 16;
+        raw.extend(std::iter::repeat_n(0u8, pad));
+        raw
+    }
+
+    fn cmd09(client_index: u32, player_state: u8) -> Vec<u8> {
+        let mut f = Vec::new();
+        f.extend_from_slice(&0u32.to_le_bytes()); // score
+        f.extend_from_slice(&0u32.to_le_bytes()); // timer
+        f.extend_from_slice(&[player_state, 0xff, 0, 100, 0, 0]);
+        pkt(0x09, client_index, &f)
+    }
+
+    fn out_ids(commands: &[Vec<u8>]) -> Vec<u8> {
+        commands.iter().map(|c| c[2]).collect()
+    }
+
+    fn two_player_private_room() -> Room {
+        let mut room = Room::default();
+        room.room_id = 1;
+        room.room_code = "TEST01".into();
+        let mut host = Player::new(0);
+        host.player_id = 111;
+        host.set_player_name("host");
+        let mut guest = Player::new(1);
+        guest.player_id = 222;
+        guest.set_player_name("guest");
+        room.players[0] = host;
+        room.players[1] = guest;
+        room.host_id = 111;
+        room.song_unlock = vec![0xff; crate::constant::LINKPLAY_UNLOCK_LENGTH];
+        room.update_song_unlock();
+        room
+    }
+
+    #[test]
+    fn private_room_reaches_song_select_and_ready() {
+        let mut room = two_player_private_room();
+
+        // host / guest first packets
+        let out = handle_command(&mut room, 0, &cmd09(0, 1));
+        assert_eq!(room.state(), 1);
+        assert_eq!(out_ids(&out), vec![0x15]);
+
+        let out = handle_command(&mut room, 1, &cmd09(0, 1));
+        assert_eq!(room.state(), 1);
+        assert_eq!(out_ids(&out), vec![0x15]);
+
+        // both online & ready in a private room -> state 2 (song select)
+        let out = handle_command(&mut room, 0, &cmd09(1, 1));
+        assert_eq!(room.state(), 2, "room should enter song-select state");
+        assert_eq!(out_ids(&out), vec![0x15, 0x12, 0x13, 0x0c]);
+
+        // host selects song idx 10
+        let mut f = Vec::new();
+        f.extend_from_slice(&10u16.to_le_bytes());
+        let out = handle_command(&mut room, 0, &pkt(0x02, 2, &f));
+        assert_eq!(room.state(), 3);
+        assert_eq!(room.song_idx, 10);
+        let last = out.last().expect("reply");
+        assert_eq!(last[2], 0x0d);
+        assert_eq!(last[24], 0, "song select should be accepted");
+
+        // both ready -> state 4
+        let _ = handle_command(&mut room, 0, &cmd09(3, 4));
+        assert_eq!(room.state(), 3);
+        let _ = handle_command(&mut room, 1, &cmd09(3, 4));
+        assert_eq!(room.state(), 4, "both ready should start the song");
+    }
 }

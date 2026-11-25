@@ -17,6 +17,7 @@ use_cors = false      # 是否允许跨域（管理 API 前端跨域时开启）
 song_file_hash_pre_calculate = true  # 启动时预先计算歌曲文件 md5
 cache_refresh_poll_interval = 1.0    # 轮询 PHP 后台刷新标记的间隔（秒）
 set_linkplay_server_as_sub_process = true  # 随主进程启动 Link Play 服务器
+log_level = "info"                   # 日志级别：info/debug/trace，debug 输出 Link Play 报文级日志
 
 # ============================================================
 # 三、游戏 API 路由

@@ -42,6 +42,17 @@ fn client_song_map(data: &RequestData) -> Value {
         .unwrap_or(Value::Null)
 }
 
+/// Copy of a room response without the session key / 1KB song bitmap,
+/// suitable for debug logging.
+fn sanitized_response(r: &Value) -> Value {
+    let mut v = r.clone();
+    if let Some(obj) = v.as_object_mut() {
+        obj.remove("key");
+        obj.remove("orderedAllowedSongs");
+    }
+    v
+}
+
 pub async fn room_create(req: Request) -> Response {
     handle(req, |data| async move {
         if config().linkplay_host.is_empty() {
@@ -49,7 +60,11 @@ pub async fn room_create(req: Request) -> Response {
         }
         let user_id = auth_user(&data).await?;
         let song_map = client_song_map(&data);
+        let song_map_entries = song_map.as_object().map(|m| m.len()).unwrap_or(0);
         let end_point = endpoint_of(&data);
+        log::info!(
+            "Multiplayer room create requested by user {user_id} (clientSongMap entries {song_map_entries})"
+        );
         crate::db::with_conn(move |tx| {
             Box::pin(async move {
                 let mut player = Player::from_user(tx, user_id).await?;
@@ -59,6 +74,10 @@ pub async fn room_create(req: Request) -> Response {
                 let mut r = remote.to_dict();
                 r["endPoint"] = json!(end_point);
                 r["port"] = json!(config().linkplay_udp_port);
+                log::debug!(
+                    "Multiplayer room create response: {}",
+                    sanitized_response(&r)
+                );
                 Ok(Some(r))
             })
         })
@@ -85,7 +104,11 @@ pub async fn room_join(
         }
         let user_id = auth_user(&data).await?;
         let song_map = client_song_map(&data);
+        let song_map_entries = song_map.as_object().map(|m| m.len()).unwrap_or(0);
         let end_point = endpoint_of(&data);
+        log::info!(
+            "Multiplayer room join `{room_code}` requested by user {user_id} (clientSongMap entries {song_map_entries})"
+        );
         crate::db::with_conn(move |tx| {
             Box::pin(async move {
                 let mut player = Player::from_user(tx, user_id).await?;
@@ -95,6 +118,10 @@ pub async fn room_join(
                 let mut r = remote.to_dict();
                 r["endPoint"] = json!(end_point);
                 r["port"] = json!(config().linkplay_udp_port);
+                log::debug!(
+                    "Multiplayer room join response: {}",
+                    sanitized_response(&r)
+                );
                 Ok(Some(r))
             })
         })
@@ -120,6 +147,7 @@ pub async fn multiplayer_update(req: Request) -> Response {
             })
             .unwrap_or(0);
         let end_point = endpoint_of(&data);
+        log::debug!("Multiplayer room update requested by user {user_id} (token {token})");
         crate::db::with_conn(move |tx| {
             Box::pin(async move {
                 let mut player = Player::from_user(tx, user_id).await?;
@@ -129,6 +157,10 @@ pub async fn multiplayer_update(req: Request) -> Response {
                 let mut r = remote.to_dict();
                 r["endPoint"] = json!(end_point);
                 r["port"] = json!(config().linkplay_udp_port);
+                log::debug!(
+                    "Multiplayer room update response: {}",
+                    sanitized_response(&r)
+                );
                 Ok(Some(r))
             })
         })
@@ -148,6 +180,9 @@ pub async fn room_invite(
         let room_code = super::user::path_segment(&data, "room_code")?;
         let user_id = auth_user(&data).await?;
         let other_user_id = data.form_i64("to", None).unwrap_or(0);
+        log::info!(
+            "Multiplayer invite in room `{room_code}` from user {user_id} to {other_user_id}"
+        );
 
         let mut remote = RemoteMultiPlayer::default();
         let room = remote.select_room(Some(&room_code), None).await?;
@@ -183,8 +218,9 @@ pub async fn room_status(req: Request) -> Response {
         if config().linkplay_host.is_empty() {
             return Err(linkplay_unavailable());
         }
-        let _ = auth_user(&data).await?;
+        let user_id = auth_user(&data).await?;
         let share_token = data.form_opt("shareToken").unwrap_or("").to_string();
+        log::debug!("Multiplayer room status lookup by user {user_id} (shareToken {share_token})");
         let mut remote = RemoteMultiPlayer::default();
         let room = remote.select_room(None, Some(&share_token)).await?;
         let room_code = room
@@ -205,6 +241,7 @@ pub async fn matchmaking_join(req: Request) -> Response {
         let user_id = auth_user(&data).await?;
         let song_map = client_song_map(&data);
         let end_point = endpoint_of(&data);
+        log::info!("Matchmaking join requested by user {user_id}");
 
         let player = crate::db::with_conn(move |tx| {
             Box::pin(async move {
@@ -236,6 +273,7 @@ pub async fn matchmaking_status(req: Request) -> Response {
         }
         let user_id = auth_user(&data).await?;
         let end_point = endpoint_of(&data);
+        log::debug!("Matchmaking status poll by user {user_id}");
         match MatchStore::match_player(user_id).await? {
             None => Ok(Some(json!({"userId": user_id, "status": 0}))),
             Some(mut r) => {

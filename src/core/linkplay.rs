@@ -53,6 +53,10 @@ pub fn get_song_unlock(client_song_map: &Value) -> Vec<u8> {
     unlock
 }
 
+pub fn unlock_bits(unlock: &[u8]) -> usize {
+    unlock.iter().map(|b| b.count_ones() as usize).sum()
+}
+
 #[derive(Debug, Clone, Default)]
 pub struct Room {
     pub room_id: i64,
@@ -108,7 +112,12 @@ impl Player {
     }
 
     pub fn set_client_song_map(&mut self, client_song_map: &Value) {
+        let entries = client_song_map.as_object().map(|m| m.len()).unwrap_or(0);
         self.song_unlock = get_song_unlock(client_song_map);
+        log::debug!(
+            "LinkPlay clientSongMap entries={entries}, unlock_bits={}",
+            unlock_bits(&self.song_unlock)
+        );
     }
 
     pub fn calc_available_chart_num(&self, song_unlock: &[u8]) -> usize {
@@ -204,6 +213,12 @@ impl RemoteMultiPlayer {
 
     /// data_swap: encrypt JSON, send auth + frame, parse reply envelope.
     pub async fn data_swap(&mut self, data: Value) -> ArcResult<Value> {
+        let endpoint = data
+            .get("endpoint")
+            .and_then(|v| v.as_str())
+            .unwrap_or("")
+            .to_string();
+        log::debug!("LinkPlay request `{endpoint}`: {}", Self::summarize_payload(&data));
         let plaintext = serde_json::to_vec(&data)?;
         let encrypted = aes_gcm_128_encrypt(&tcp_aes_key(), &plaintext, b"");
         let mut send = config().linkplay_authentication.as_bytes().to_vec();
@@ -218,11 +233,34 @@ impl RemoteMultiPlayer {
 
         let code = recv.get("code").and_then(|v| v.as_i64()).unwrap_or(0);
         if code != 0 {
+            log::warn!("LinkPlay request `{endpoint}` failed with code {code}");
             return Err(ArcError::new("Link Play error")
                 .with_code(code as i32)
                 .status(400));
         }
+        log::debug!("LinkPlay request `{endpoint}` ok");
         Ok(recv)
+    }
+
+    fn summarize_payload(data: &Value) -> String {
+        let mut parts = Vec::new();
+        for key in ["name", "room_code", "share_token"] {
+            if let Some(v) = data.get("data").and_then(|d| d.get(key)) {
+                parts.push(format!("{key}={v}"));
+            }
+        }
+        if let Some(v) = data.get("data").and_then(|d| d.get("token")) {
+            parts.push(format!("token={v}"));
+        }
+        if let Some(v) = data.get("data").and_then(|d| d.get("match_times")) {
+            parts.push(format!("match_times={v}"));
+        }
+        if let Some(v) = data.get("data").and_then(|d| d.get("song_unlock")) {
+            if let Some(s) = v.as_str() {
+                parts.push(format!("song_unlock_b64={}", s.len()));
+            }
+        }
+        parts.join(" ")
     }
 
     fn apply_room_response(&mut self, x: &Value, keep_song_unlock: Vec<u8>) {
@@ -289,6 +327,14 @@ impl RemoteMultiPlayer {
         let data = resp.get("data").cloned().unwrap_or(Value::Null);
         let song_unlock = self.user.song_unlock.clone();
         self.apply_room_response(&data, song_unlock);
+        log::info!(
+            "LinkPlay create_room ok: room `{}` (id {}), player {} token {}, unlock_bits {}",
+            self.room.room_code,
+            self.room.room_id,
+            self.user.player_id,
+            self.user.token,
+            unlock_bits(&self.room.song_unlock)
+        );
         Ok(())
     }
 
@@ -310,6 +356,14 @@ impl RemoteMultiPlayer {
             .await?;
         let data = resp.get("data").cloned().unwrap_or(Value::Null);
         self.apply_room_response(&data, Vec::new());
+        log::info!(
+            "LinkPlay join_room ok: room `{}` (id {}), player {} token {}, unlock_bits {}",
+            self.room.room_code,
+            self.room.room_id,
+            self.user.player_id,
+            self.user.token,
+            unlock_bits(&self.room.song_unlock)
+        );
         Ok(())
     }
 
@@ -328,6 +382,13 @@ impl RemoteMultiPlayer {
             .await?;
         let data = resp.get("data").cloned().unwrap_or(Value::Null);
         self.apply_room_response(&data, Vec::new());
+        log::debug!(
+            "LinkPlay update_room ok: room `{}` (id {}), player {} token {}",
+            self.room.room_code,
+            self.room.room_id,
+            self.user.player_id,
+            self.user.token
+        );
         Ok(())
     }
 
