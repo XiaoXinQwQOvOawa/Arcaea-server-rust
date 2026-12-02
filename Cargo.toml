@@ -3,6 +3,7 @@ name = "arcaea-server"
 version = "2.12.1"
 edition = "2021"
 description = "Arcaea private server (Rust port of arcaea-server Python edition)"
+license = "GPL-3.0-only"
 
 [[bin]]
 name = "arcaea-server"
